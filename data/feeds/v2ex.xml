@@ -4,85 +4,112 @@
 <title>Trending Pages — V2EX</title>
 <link>https://xatlaz-com.github.io/trending/#v2ex</link>
 <description>V2EX, refreshed every 30 minutes.</description>
-<lastBuildDate>Sat, 28 Nov 2026 23:54:34 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 06:22:59 +0000</lastBuildDate>
 <atom:link href="https://xatlaz-com.github.io/trending/#v2ex" rel="self" type="application/rss+xml" />
 <item>
 <title>Antigravity 被封号了</title>
 <link>https://www.v2ex.com/t/1260571</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1260571</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#1 | 52 回复 | 今天使用 Antigravity 的时候突然报
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#1 | 62 回复 | 今天使用 Antigravity 的时候突然报
 This service has been disabled in this account for violation of Terms of Service. Please submit an appeal to continue using this product.
 顿时心里一紧，联想到有使用 magpie 接入其他 agent，赶紧关停并谷歌解决方案。提交了申诉表也在开发社区提交了申请，目前还没结果。有老哥遇到过这种情况吗？有没有出结果的？能够申诉回来吗？自用了好几年的主账号，刚入手了黑五年费套餐</description>
-</item>
-<item>
-<title>按照 NVIDIA 的迭代速度，是不是现在投入买算力越狠的，后面淘汰的越快</title>
-<link>https://www.v2ex.com/t/1260493</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1260493</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#2 | 42 回复 | 24 年的 B200 比 23 年的 H200 算力高两倍
-25 年的 B300 比 24 年的 B200 算力高 1.6 倍
-26 年的 R100 比 25 年的旗舰 算力高 3 倍  比三年前的 H200 理论算力要高 18～25 倍了
-那再过两年，花大价钱部署的 H200 B200 直接淘汰的级别，卖二手都不一定有人接，卖出去可能也是骨折骨灰价格
-或者说过两三年，这些卡会掉价进入普通用户市场
-到时候不追求最新模型的普通用户，就能本地跑当前版本模型的无限 token
-大家怎么看，预计无限 token 要多久进入家家户户</description>
-</item>
-<item>
-<title>谷歌订阅 AI PRO 黑五提前买歪打正着</title>
-<link>https://www.v2ex.com/t/1260494</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1260494</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#3 | 41 回复 | 前情提要：https://www.v2ex.com/t/1258863
-没想到谷谷歌歌对老用户还挺好，老用户订阅五折，新用户六折
-本来只是想早点用，没想到歪打正着，终于不是老用户是狗时间了</description>
-</item>
-<item>
-<title>各位还会买 JetBrains 全家桶吗</title>
-<link>https://www.v2ex.com/t/1260504</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1260504</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#4 | 34 回复 | JetBrains 中国地区官网 在 12 月 12 日之前全系列半价，各位这次还会续费吗。</description>
-</item>
-<item>
-<title>用闪极充电头充电导致 MacBook Pro 损坏</title>
-<link>https://www.v2ex.com/t/1260509</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1260509</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#5 | 33 回复 | 有一段时间持续用闪极充电头给 M 芯片的 MacBook Pro 充电，有一天电脑突然黑屏断电，然后再也无法开机，用原装磁吸充电也没反应了。天才吧说主板已无任何响应，需要更换主板，最后找第三方把主板上的电源芯片换了就好了。再也不敢用第三方的充电头了，用了很久都没问题，但是一出问题就是大问题。</description>
-</item>
-<item>
-<title>译哥 Poly：Mac 本机把视频换成另一种语言，并用原片音色配音（v 站用户送 10 个买断码）</title>
-<link>https://www.v2ex.com/t/1260512</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1260512</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#6 | 32 回复 | 我平时做视频，经常要把一条视频换成另一种语言：要么把中文视频发到海外，要么把生肉英文教程转成中文看。只翻字幕准确率堪忧，云端 AI 配音按分钟收费、声音还是那几个熟悉的「傲娇大姐孤独小帅」，自己手搓「扒词 → 翻译 → TTS → 对轨 → 压字幕」一条 5 分钟的片子能耗掉一下午。
-所以我用原生 Swift 写了个 macOS 应用：译哥 Poly。视频拖进去点开始，不到 1 分钟出成片：换了语言、保留原片音色，双语字幕一并压好（目前中 ↔ 英）。
-效果（47 秒中文口播 → 英文配音成片），官网首页能直接看视频：https://poly.uulili</description>
 </item>
 <item>
 <title>指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法</title>
 <link>https://www.v2ex.com/t/1260584</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1260584</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#7 | 29 回复 | 正常不应该是叫反指纹或者反追踪, 或者什么隔离之类的吗? 
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#2 | 34 回复 | 正常不应该是叫反指纹或者反追踪, 或者什么隔离之类的吗? 
 怎么搞下来指纹浏览器是避免被指纹追踪的..
 好奇怪的叫法</description>
-</item>
-<item>
-<title>作为一名普通程序员，好像看不到未来了</title>
-<link>https://www.v2ex.com/t/1260547</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1260547</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#8 | 28 回复 | 转行过来的，在小公司蹲了 4 年。第一年通过自学 dotnet wpf 开发扎紧了上位机的岗位，然后 gpt 横空出世之后开发效率提高了很多，到现在直接 vibe coding 可以解决 99%的上位机问题。回想当年天天下班还要看教程学框架觉得自己像个原始人一样。但如今下位机（嵌入式）的同事在工作中定了通讯协议其实也可以 vibe 上位机出来，之前做过一点互联网后端的，看到隔壁组的现在都是 ai 全栈开发。好像找不到任何可以继续努力的方向了，如今公司业务也疲惫，客户拿不出钱和订单，转行也不知道还有什么机会。</description>
 </item>
 <item>
 <title>买了 gemini pro 年会员，我后悔了。</title>
 <link>https://www.v2ex.com/t/1260623</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1260623</guid>
-<pubDate>Sat, 28 Nov 2026 23:54:34 +0000</pubDate>
-<description>#9 | 27 回复 | 受到了一些评分账号的诱惑开通的，然后又受到了黑色星期五的促销诱惑。
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#3 | 31 回复 | 受到了一些评分账号的诱惑开通的，然后又受到了黑色星期五的促销诱惑。
 现在我后悔了，还是 gpt 和 claude 好用。</description>
+</item>
+<item>
+<title>我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版</title>
+<link>https://www.v2ex.com/t/1260659</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1260659</guid>
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#4 | 28 回复</description>
+</item>
+<item>
+<title>AI 开发前端感觉电脑 32G 内存都不太够用，日常 90%+以上，大佬们有哪些使用优化经验可以分享吗？</title>
+<link>https://www.v2ex.com/t/1260562</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1260562</guid>
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#5 | 18 回复 | 工作电脑，32G 内存，主要使用 AI 开发前端。
+看了下任务管理器，内存占用如下：
+
+
+
+软件大类
+包含软件
+估算实际物理内存 (GB)
+占已用物理内存比例
+
+
+
+
+浏览器
+Tabbit Browser（约 7.1 GB）、Google Chrome（约 2.9 GB）
+~10.0 GB
+~35.0%
+
+
+开发与编程工具
+VS Code（约 4.9 GB）、Node.js（约 1.5 GB）、Python、Fork、终端及构建工具等
+~7.8 GB
+~27.3%
+
+
+系统与其它
+Windows 内核与驱动池（约 3.0 GB）、系统服务/界面进程（约 </description>
+</item>
+<item>
+<title>最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？</title>
+<link>https://www.v2ex.com/t/1260636</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1260636</guid>
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#6 | 15 回复 | 最近的 codex 经常出现这种情况，是吗？
+
+没有整体规划
+上下文似乎丢失或者失焦
+越改越错(越纠偏越失去任务目标)</description>
+</item>
+<item>
+<title>几个月没关注，GPT 已经跟国模坐一桌了吗？</title>
+<link>https://www.v2ex.com/t/1260648</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1260648</guid>
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#7 | 14 回复 | 今天看到大家的讨论，有不少人的意思是 GPT 已经不行了，这是真的假的？我一直开着 Pro 100 刀在用。如果真的不行了，除了 Claude 以外，现在的平替方案是啥？</description>
+</item>
+<item>
+<title>Codex 还有 3 次重置，明天订阅到期不再续订，三次重置用不完怎么办？</title>
+<link>https://www.v2ex.com/t/1260591</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1260591</guid>
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#8 | 12 回复 | 这个月玩魔兽，没有折腾代码，100 刀的订阅明天到期，不再准备续订 GPT，换了 Gemini 。还有 3 次重置怎么办？
+完全重置
+将于 12 月 2 日 GMT+8 06:53 到期
+完全重置
+将于 12 月 13 日 GMT+8 06:50 到期
+完全重置
+将于 12 月 26 日 GMT+8 14:21 到期</description>
+</item>
+<item>
+<title>iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么</title>
+<link>https://www.v2ex.com/t/1260661</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1260661</guid>
+<pubDate>Sun, 29 Nov 2026 06:22:59 +0000</pubDate>
+<description>#9 | 12 回复 | 有在用 TAG 机场的没有，为什么在手机端的小火箭里所有的 US 节点打开谷歌都不开（ping 测速正常），其中 5X 家宽 2、5X 家宽 3 的节点 ping 不通。但是在 win 电脑端全部正常，这是为什么。是没装它的模块的原因么。看了下模块，似乎也只是 host 重定向。有大佬能看一下么。不爱装不懂的模块。
+另外除了 us 节点无法使用外，hk 节点在手机端正常使用。</description>
 </item>
 </channel>
 </rss>
