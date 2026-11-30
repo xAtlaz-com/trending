@@ -1,118 +1,118 @@
 {
   "source": "v2ex",
-  "updated_at": "2026-11-29T22:34:41+00:00",
+  "updated_at": "2026-11-30T04:01:55+00:00",
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
-      "url": "https://www.v2ex.com/t/1260659",
-      "description": "",
-      "metric": "51 回复",
-      "metric_value": 51,
-      "extra": {
-        "node": "Google",
-        "node_name": "google",
-        "author": "superdotcom",
-        "last_touched": 1795977970
-      }
-    },
-    {
-      "rank": 2,
-      "title": "Claude 现在封号封到杀红眼，但说实话真不怪它......",
-      "url": "https://www.v2ex.com/t/1260684",
-      "description": "最近身边被误封的人越来越多，正常写代码也照封不误。换以前我肯定跟着一起骂，但进了这个圈子以后，我是真骂不出口了。换我是 Claude 老板，我也急眼。\n先说我自己看到的。很多人以为封号严是因为反代、拼车卖给散户，其实根本不是。很多跑付的号，最终用户就是国内大厂和模型厂。我见过有团队每天产出几百个 ultra，而国内这样的团队有一堆。散户那点用量跟它们比，九牛一毛。\n一开始我也觉得 Anthropic 的博客是在甩锅，后来发现它写的东西跟我看到的完全对得上。2 月那篇点名了 DeepSeek、月之暗面、MiniMax，说三家用了约 2.4 万个假号，跑了 1600 多万轮对话拿去蒸馏。里面提到一",
-      "metric": "42 回复",
-      "metric_value": 42,
-      "extra": {
-        "node": "Claude",
-        "node_name": "claude",
-        "author": "Ryanzlab",
-        "last_touched": 1795867159
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Remote Buddy 现在功能变得越来越完善了",
-      "url": "https://www.v2ex.com/t/1260668",
-      "description": "之前一直是使用无线麦的，但是这个软件现在的发展，感觉跟我期望的越来越远了。\n遥控搭子的目标很清晰：简单 + 够用。\n最近给遥控搭子（Remote Buddy）更新了几项日常能用上的功能。最想分享的是：同一只遥控器，换个 App，按键就能换一套用法。\n① 在 Chrome 滚网页，切到聊天就回消息\nG9N9N 现在内置 Safari 和 Chrome 的按键预设：上下键滚动，左右键前进后退，YouTube 键刷新，Netflix 键关闭当前标签页或窗口。切到聊天 App，同一颗键也可以设成发送消息，或一键填入常用语。\n设置入口就在 「按键映射 → 适用应用」。选好 App，再给想改的按键设置单击",
-      "metric": "38 回复",
-      "metric_value": 38,
-      "extra": {
-        "node": "macOS",
-        "node_name": "macos",
-        "author": "dantifer",
-        "last_touched": 1795960422
-      }
-    },
-    {
-      "rank": 4,
-      "title": "Claude 付完款就弹 kyc～",
-      "url": "https://www.v2ex.com/t/1260687",
-      "description": "被 Google 耍猴，错过了 99 的活动，一狠心上了 Claude；\n虽然上次 Claude 风波后痛失了两个号，但是后来又注册了两个，免费的一直跑了这好几个月了。\n今天 Apple 订阅付完款就弹验证～大佬们都是拿签证过的吗？",
-      "metric": "33 回复",
-      "metric_value": 33,
-      "extra": {
-        "node": "Claude",
-        "node_name": "claude",
-        "author": "bbxx11",
-        "last_touched": 1795970145
-      }
-    },
-    {
-      "rank": 5,
-      "title": "mac 有必要更新系统吗",
-      "url": "https://www.v2ex.com/t/1260701",
-      "description": "",
-      "metric": "33 回复",
-      "metric_value": 33,
-      "extra": {
-        "node": "Apple",
-        "node_name": "apple",
-        "author": "obtain",
-        "last_touched": 1795971648
-      }
-    },
-    {
-      "rank": 6,
       "title": "想知道现在大学软件工程专业还教编程吗",
       "url": "https://www.v2ex.com/t/1260719",
       "description": "上学那会（15 年左右），学的 java 课程还是落后于工作中真实运用技术好几年的内容，不知道现在都用 ai 写了，大学课程有没有发生什么变化",
-      "metric": "31 回复",
-      "metric_value": 31,
+      "metric": "60 回复",
+      "metric_value": 60,
       "extra": {
         "node": "程序员",
         "node_name": "programmer",
         "author": "zhddd",
-        "last_touched": 1795973614
+        "last_touched": 1796009802
+      }
+    },
+    {
+      "rank": 2,
+      "title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
+      "url": "https://www.v2ex.com/t/1260812",
+      "description": "以前古法编程的时候，时间过得很快。现在时间尤其难熬，更重要的是，效率越来越高，反而越感受不到输出的价值。每天翻很多遍论坛、摸鱼、做自己的事，也是索然无味。\n看着其他较传统部门同事忙忙碌碌的样子，虽然我也很忙，但是我们的忙碌是不一样的。我的软件职业生涯不会就在这种索然无味中走完吧？\n各位 V 友有同样的感觉吗？",
+      "metric": "59 回复",
+      "metric_value": 59,
+      "extra": {
+        "node": "职场话题",
+        "node_name": "career",
+        "author": "ninjaJ",
+        "last_touched": 1796011252
+      }
+    },
+    {
+      "rank": 3,
+      "title": "失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
+      "url": "https://www.v2ex.com/t/1260803",
+      "description": "失业了，闲着没事，继续做自嗨游戏，看微信的套圈游戏有点粗糙，自己弄一个，也说不算好，但自我感觉良好吧。\n看你们能玩到哪些隐藏剧情哈哈\n能切换方言的，看有没有你们那边的语言\n下方有二维码哈\n\n\n如果觉得能玩，希望多多分享吧，谢谢",
+      "metric": "57 回复",
+      "metric_value": 57,
+      "extra": {
+        "node": "分享创造",
+        "node_name": "create",
+        "author": "renyiqiu",
+        "last_touched": 1796011030
+      }
+    },
+    {
+      "rank": 4,
+      "title": "关于“婚姻和性义务”",
+      "url": "https://www.v2ex.com/t/1260825",
+      "description": "今早看到个报道：法国议会两院就“婚姻不构成性义务”法案达成一致\n想看看 v 友怎么看待婚姻和性义务之间的关系\n理性讨论！！！理性讨论！！！理性讨论！！！",
+      "metric": "57 回复",
+      "metric_value": 57,
+      "extra": {
+        "node": "生活",
+        "node_name": "life",
+        "author": "Softml",
+        "last_touched": 1796010567
+      }
+    },
+    {
+      "rank": 5,
+      "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+      "url": "https://www.v2ex.com/t/1260817",
+      "description": "观点：黎曼猜想的解决，表明在大模型算力比拼中，西大获得了压倒性胜利。\n补充：我认为这是第一阶段结束的标志性事件，也算是大模型厂商对前期海量资源投入后，得到的非常完美的结果。\n我的疑惑：第二阶段的战场在哪里？第二阶段的完美成果是什么？高潮后就会陷入空虚，是否对于着资本市场挤泡沫？",
+      "metric": "55 回复",
+      "metric_value": 55,
+      "extra": {
+        "node": "问与答",
+        "node_name": "qna",
+        "author": "dsw0719",
+        "last_touched": 1796011043
+      }
+    },
+    {
+      "rank": 6,
+      "title": "开智以后绝对不会买的衣服是什么",
+      "url": "https://www.v2ex.com/t/1260826",
+      "description": "",
+      "metric": "54 回复",
+      "metric_value": 54,
+      "extra": {
+        "node": "生活",
+        "node_name": "life",
+        "author": "nomore001",
+        "last_touched": 1796011222
       }
     },
     {
       "rank": 7,
-      "title": "我用 agy 和 codex cli , 我如何一个问题让他们两个来回讨论? 现在是 来回 paste 好累",
-      "url": "https://www.v2ex.com/t/1260689",
+      "title": "mac 有必要更新系统吗",
+      "url": "https://www.v2ex.com/t/1260701",
       "description": "",
-      "metric": "30 回复",
-      "metric_value": 30,
+      "metric": "51 回复",
+      "metric_value": 51,
       "extra": {
-        "node": "🤖Vibe Coding",
-        "node_name": "vibecoding",
-        "author": "admirez",
-        "last_touched": 1795983031
+        "node": "Apple",
+        "node_name": "apple",
+        "author": "obtain",
+        "last_touched": 1796009313
       }
     },
     {
       "rank": 8,
-      "title": "现在买年费 google ai pro 值吗？",
-      "url": "https://www.v2ex.com/t/1260688",
-      "description": "一年算下来 1200，好像还可以。一直用 gptpro，还买用过谷歌的 agy。有点纠结。gpt 最近好傻，还动不动思考一小时啥也不干。🤣",
-      "metric": "29 回复",
-      "metric_value": 29,
+      "title": "[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
+      "url": "https://www.v2ex.com/t/1260821",
+      "description": "站点： https://hyperapi.cc\n欢迎加 QQ 群：1095326876",
+      "metric": "44 回复",
+      "metric_value": 44,
       "extra": {
-        "node": "问与答",
-        "node_name": "qna",
-        "author": "iwh718",
-        "last_touched": 1795976551
+        "node": "推广",
+        "node_name": "promotions",
+        "author": "WinterLord",
+        "last_touched": 1796010478
       }
     },
     {
@@ -120,27 +120,27 @@
       "title": "折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看",
       "url": "https://www.v2ex.com/t/1260691",
       "description": "花了很多 token，让 AI 手动一个个刮削，适配 Jellyfin 的格式，然后去 B 站一搜，发现人家已经上传了，而且版本甚至和我下载的都是同一个字幕组的，真是白折腾了",
-      "metric": "28 回复",
-      "metric_value": 28,
+      "metric": "44 回复",
+      "metric_value": 44,
       "extra": {
         "node": "NAS",
         "node_name": "nas",
         "author": "zisen",
-        "last_touched": 1795987170
+        "last_touched": 1796009422
       }
     },
     {
       "rank": 10,
-      "title": "iPhone 上小火箭里的节点不可用，在 WIN 电脑端却可用，这是为什么",
-      "url": "https://www.v2ex.com/t/1260661",
-      "description": "有在用 TAG 机场的没有，为什么在手机端的小火箭里所有的 US 节点打开谷歌都不开（ping 测速正常），其中 5X 家宽 2、5X 家宽 3 的节点 ping 不通。但是在 win 电脑端全部正常，这是为什么。是没装它的模块的原因么。看了下模块，似乎也只是 host 重定向。有大佬能看一下么。不爱装不懂的模块。\n另外除了 us 节点无法使用外，hk 节点在手机端正常使用。",
-      "metric": "22 回复",
-      "metric_value": 22,
+      "title": "Claude 付完款就弹 kyc～",
+      "url": "https://www.v2ex.com/t/1260687",
+      "description": "被 Google 耍猴，错过了 99 的活动，一狠心上了 Claude；\n虽然上次 Claude 风波后痛失了两个号，但是后来又注册了两个，免费的一直跑了这好几个月了。\n今天 Apple 订阅付完款就弹验证～大佬们都是拿签证过的吗？",
+      "metric": "43 回复",
+      "metric_value": 43,
       "extra": {
-        "node": "Apple",
-        "node_name": "apple",
-        "author": "socc",
-        "last_touched": 1795964891
+        "node": "Claude",
+        "node_name": "claude",
+        "author": "bbxx11",
+        "last_touched": 1796009606
       }
     }
   ]
