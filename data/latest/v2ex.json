@@ -1,146 +1,118 @@
 {
   "source": "v2ex",
-  "updated_at": "2026-11-30T04:01:55+00:00",
-  "count": 10,
+  "updated_at": "2026-11-30T15:13:53+00:00",
+  "count": 8,
   "items": [
     {
       "rank": 1,
-      "title": "想知道现在大学软件工程专业还教编程吗",
-      "url": "https://www.v2ex.com/t/1260719",
-      "description": "上学那会（15 年左右），学的 java 课程还是落后于工作中真实运用技术好几年的内容，不知道现在都用 ai 写了，大学课程有没有发生什么变化",
-      "metric": "60 回复",
-      "metric_value": 60,
+      "title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
+      "url": "https://www.v2ex.com/t/1260856",
+      "description": "在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了，心里还是膈应；折腾 Rime 系吧，干净是干净，但皮肤和按键手感怎么调都跟原生差一口气。前阵子看到苹果自带键盘灰名单的新闻，干脆自己动手写了一个，叫 Lokey，1.0.1 刚过审上架。\n做它的时候我就盯着两件事：真的连不上网，和手感贴近原生。\n联网这块没写什么空头承诺，主 App 和键盘扩展直接没引 Network、CFNetwork、WebKit 这些网络框架，编译出来的二进制里 socket、connect、URLSession",
+      "metric": "179 回复",
+      "metric_value": 179,
       "extra": {
-        "node": "程序员",
-        "node_name": "programmer",
-        "author": "zhddd",
-        "last_touched": 1796009802
+        "node": "分享创造",
+        "node_name": "create",
+        "author": "lengond",
+        "last_touched": 1796051201
       }
     },
     {
       "rank": 2,
-      "title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
-      "url": "https://www.v2ex.com/t/1260812",
-      "description": "以前古法编程的时候，时间过得很快。现在时间尤其难熬，更重要的是，效率越来越高，反而越感受不到输出的价值。每天翻很多遍论坛、摸鱼、做自己的事，也是索然无味。\n看着其他较传统部门同事忙忙碌碌的样子，虽然我也很忙，但是我们的忙碌是不一样的。我的软件职业生涯不会就在这种索然无味中走完吧？\n各位 V 友有同样的感觉吗？",
-      "metric": "59 回复",
-      "metric_value": 59,
+      "title": "工作快十年了，才攒了不到 20 个，是不是拉完了",
+      "url": "https://www.v2ex.com/t/1260954",
+      "description": "看到一个老哥，工作四五年攒了一百多个，想想自己工资一万出头，工作快十年了，才攒了不到 20 个。无房、无车、无不良爱好、无购置任何资产，除了谈对象估计花了也有个大几万、健身买课花了五六万，偶尔旅个游，买个电子产品大几万，其他想不起来花哪儿了，平时吃喝方面还算比较舍得，一个月吃饭两三千估计有的。",
+      "metric": "122 回复",
+      "metric_value": 122,
       "extra": {
         "node": "职场话题",
         "node_name": "career",
-        "author": "ninjaJ",
-        "last_touched": 1796011252
+        "author": "left7410",
+        "last_touched": 1796049165
       }
     },
     {
       "rank": 3,
-      "title": "失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
-      "url": "https://www.v2ex.com/t/1260803",
-      "description": "失业了，闲着没事，继续做自嗨游戏，看微信的套圈游戏有点粗糙，自己弄一个，也说不算好，但自我感觉良好吧。\n看你们能玩到哪些隐藏剧情哈哈\n能切换方言的，看有没有你们那边的语言\n下方有二维码哈\n\n\n如果觉得能玩，希望多多分享吧，谢谢",
-      "metric": "57 回复",
-      "metric_value": 57,
+      "title": "gemini 怎么读？",
+      "url": "https://www.v2ex.com/t/1260881",
+      "description": "",
+      "metric": "121 回复",
+      "metric_value": 121,
       "extra": {
-        "node": "分享创造",
-        "node_name": "create",
-        "author": "renyiqiu",
-        "last_touched": 1796011030
+        "node": "发音",
+        "node_name": "pronunciation",
+        "author": "zgsi",
+        "last_touched": 1796051582
       }
     },
     {
       "rank": 4,
-      "title": "关于“婚姻和性义务”",
-      "url": "https://www.v2ex.com/t/1260825",
-      "description": "今早看到个报道：法国议会两院就“婚姻不构成性义务”法案达成一致\n想看看 v 友怎么看待婚姻和性义务之间的关系\n理性讨论！！！理性讨论！！！理性讨论！！！",
-      "metric": "57 回复",
-      "metric_value": 57,
-      "extra": {
-        "node": "生活",
-        "node_name": "life",
-        "author": "Softml",
-        "last_touched": 1796010567
-      }
-    },
-    {
-      "rank": 5,
-      "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
-      "url": "https://www.v2ex.com/t/1260817",
-      "description": "观点：黎曼猜想的解决，表明在大模型算力比拼中，西大获得了压倒性胜利。\n补充：我认为这是第一阶段结束的标志性事件，也算是大模型厂商对前期海量资源投入后，得到的非常完美的结果。\n我的疑惑：第二阶段的战场在哪里？第二阶段的完美成果是什么？高潮后就会陷入空虚，是否对于着资本市场挤泡沫？",
-      "metric": "55 回复",
-      "metric_value": 55,
-      "extra": {
-        "node": "问与答",
-        "node_name": "qna",
-        "author": "dsw0719",
-        "last_touched": 1796011043
-      }
-    },
-    {
-      "rank": 6,
       "title": "开智以后绝对不会买的衣服是什么",
       "url": "https://www.v2ex.com/t/1260826",
       "description": "",
-      "metric": "54 回复",
-      "metric_value": 54,
+      "metric": "114 回复",
+      "metric_value": 114,
       "extra": {
         "node": "生活",
         "node_name": "life",
         "author": "nomore001",
-        "last_touched": 1796011222
+        "last_touched": 1796050865
       }
     },
     {
-      "rank": 7,
-      "title": "mac 有必要更新系统吗",
-      "url": "https://www.v2ex.com/t/1260701",
-      "description": "",
-      "metric": "51 回复",
-      "metric_value": 51,
-      "extra": {
-        "node": "Apple",
-        "node_name": "apple",
-        "author": "obtain",
-        "last_touched": 1796009313
-      }
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "title": "[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
       "url": "https://www.v2ex.com/t/1260821",
       "description": "站点： https://hyperapi.cc\n欢迎加 QQ 群：1095326876",
-      "metric": "44 回复",
-      "metric_value": 44,
+      "metric": "107 回复",
+      "metric_value": 107,
       "extra": {
         "node": "推广",
         "node_name": "promotions",
         "author": "WinterLord",
-        "last_touched": 1796010478
+        "last_touched": 1796051536
       }
     },
     {
-      "rank": 9,
-      "title": "折腾了半天 Jellyfin 动漫刮削，发现我要看的动漫直接 B 站就能搜到，而且还不用会员直接就能看",
-      "url": "https://www.v2ex.com/t/1260691",
-      "description": "花了很多 token，让 AI 手动一个个刮削，适配 Jellyfin 的格式，然后去 B 站一搜，发现人家已经上传了，而且版本甚至和我下载的都是同一个字幕组的，真是白折腾了",
-      "metric": "44 回复",
-      "metric_value": 44,
+      "rank": 6,
+      "title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
+      "url": "https://www.v2ex.com/t/1260812",
+      "description": "以前古法编程的时候，时间过得很快。现在时间尤其难熬，更重要的是，效率越来越高，反而越感受不到输出的价值。每天翻很多遍论坛、摸鱼、做自己的事，也是索然无味。\n看着其他较传统部门同事忙忙碌碌的样子，虽然我也很忙，但是我们的忙碌是不一样的。我的软件职业生涯不会就在这种索然无味中走完吧？\n各位 V 友有同样的感觉吗？",
+      "metric": "103 回复",
+      "metric_value": 103,
       "extra": {
-        "node": "NAS",
-        "node_name": "nas",
-        "author": "zisen",
-        "last_touched": 1796009422
+        "node": "职场话题",
+        "node_name": "career",
+        "author": "ninjaJ",
+        "last_touched": 1796048449
       }
     },
     {
-      "rank": 10,
-      "title": "Claude 付完款就弹 kyc～",
-      "url": "https://www.v2ex.com/t/1260687",
-      "description": "被 Google 耍猴，错过了 99 的活动，一狠心上了 Claude；\n虽然上次 Claude 风波后痛失了两个号，但是后来又注册了两个，免费的一直跑了这好几个月了。\n今天 Apple 订阅付完款就弹验证～大佬们都是拿签证过的吗？",
-      "metric": "43 回复",
-      "metric_value": 43,
+      "rank": 7,
+      "title": "失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
+      "url": "https://www.v2ex.com/t/1260803",
+      "description": "失业了，闲着没事，继续做自嗨游戏，看微信的套圈游戏有点粗糙，自己弄一个，也说不算好，但自我感觉良好吧。\n看你们能玩到哪些隐藏剧情哈哈\n能切换方言的，看有没有你们那边的语言\n下方有二维码哈\n\n\n如果觉得能玩，希望多多分享吧，谢谢",
+      "metric": "89 回复",
+      "metric_value": 89,
       "extra": {
-        "node": "Claude",
-        "node_name": "claude",
-        "author": "bbxx11",
-        "last_touched": 1796009606
+        "node": "分享创造",
+        "node_name": "create",
+        "author": "renyiqiu",
+        "last_touched": 1796050873
+      }
+    },
+    {
+      "rank": 8,
+      "title": "今天通知裁员",
+      "url": "https://www.v2ex.com/t/1260936",
+      "description": "坐标：深圳福田 前端开发 34 岁\n大佬们给点建议，是拿失业金适应日后的下行日子还是，转 AI",
+      "metric": "78 回复",
+      "metric_value": 78,
+      "extra": {
+        "node": "职场话题",
+        "node_name": "career",
+        "author": "peng7534211",
+        "last_touched": 1796046270
       }
     }
   ]
