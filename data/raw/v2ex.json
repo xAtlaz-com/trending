@@ -1,128 +1,114 @@
 [
   {
     "rank": 1,
-    "title": "工作了 16 年第一次税前百万",
-    "url": "https://www.v2ex.com/t/1261174",
-    "description": "受益于一笔到期的股权，也算实现了一个小成就。\n最近几年身边每个季度都在裁人换新，有时焦虑有时认命有时不甘，最近每天到工位第一件事读一遍滕王阁序，渐渐有了宿命论的倾向。",
-    "metric": "135 回复",
-    "metric_value": 135,
+    "title": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点",
+    "url": "https://www.v2ex.com/t/1261517",
+    "description": "前言\n支持的平台：macOS、Windows、Android / Android TV\n支持的媒体源：Emby、Jellyfin、Plex、WebDAV、SMB、NFS、FTP\nVidzer 发布后一直在根据用户的反馈进行功能开发和 bug 修复，其中大部分是 v 友提出的，非常感谢！v1.2.2 对比 v1.2.0 新增了如下功能：\n\n\n支持杜比视界和 HDR，解决画面发紫、发灰问题。\n\n\n网络代理：应用设置中添加 系统代理、自定义代理、关闭代理 选项，支持为服务器和文件源单独设置代理。\n\n\n免费版媒体服务器数量上限由 1 个提升至 3 个。\n\n\nAndroid TV 支持（第一个版本，遇到",
+    "metric": "133 回复",
+    "metric_value": 133,
     "extra": {
-      "node": "职场话题",
-      "node_name": "career",
-      "author": "fxxkgw",
-      "last_touched": 1796049991
+      "node": "分享创造",
+      "node_name": "create",
+      "author": "trumpmaga",
+      "last_touched": 1796258721
     }
   },
   {
     "rank": 2,
-    "title": "闭源软件还有未来吗",
-    "url": "https://www.v2ex.com/t/1261179",
-    "description": "今天下载试用了下 OpenIdea\n发现整体的体验和 IntelliJ Idea 很接近了，甚至都还有插件系统\n加上 Tauri + Rust 的优势，相信取代 IntelliJ Idea 指日可待\n\n但是在喜迎开源平替以及看乐子的同时\n我突然意识到 AI 极大增强了这样的软件迭代模式\n让开源社区来分摊软件测试的成本\n软件开发者只需要让 AI 不断地生成代码，社区就会自动帮忙测试并提 issue \n相比之下，闭源软件因为没有社区只能自己承担测试成本，而复杂软件的测试成本是巨大的\n开源软件开发者只需要花费一定的 token (我甚至觉得这已经像 《后 AI 时代最重要的问题》所说的: \"倒贴月费",
-    "metric": "99 回复",
-    "metric_value": 99,
+    "title": "AI 带来平权还是极权？",
+    "url": "https://www.v2ex.com/t/1261465",
+    "description": "比尔盖茨曾言：“In terms of equity, AI will either be the greatest equaliser ever invented, or the worst source of injustice.”\n翻译过来：“从公平性的角度来看，人工智能要么将成为有史以来最伟大的均衡器，要么会成为不公正的最大源头。”\n大家怎么看？我现在越来越倾向于带来极权。",
+    "metric": "101 回复",
+    "metric_value": 101,
     "extra": {
-      "node": "程序员",
-      "node_name": "programmer",
-      "author": "night5inger",
-      "last_touched": 1796148755
+      "node": "人工智能",
+      "node_name": "aigc",
+      "author": "Joedevelop",
+      "last_touched": 1796259286
     }
   },
   {
     "rank": 3,
-    "title": "减少开支，家里宽带电信换了联通有感",
-    "url": "https://www.v2ex.com/t/1261204",
-    "description": "原来是 59 元的江苏电信 50g 流量 1000 分钟通话，宽带 500mbps，上行 70mbps，（不是主卡）\n换了一个限定的联通套餐 19 元 70g 流量 900 通话和免费 300mbps,上行 30mbps。体感上晚高峰的时候，上行会有点限速，然后跨网使用 cn2 或者使用 9929 感觉抖动和延迟都比电信的略高，有点后悔了。。。",
-    "metric": "86 回复",
-    "metric_value": 86,
+    "title": "资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？",
+    "url": "https://www.v2ex.com/t/1261435",
+    "description": "RT，最近断断续续写了个开源的个人资产管理工具（叫 Mokubo / 默簿），覆盖 Web、桌面 App 和手机 App 多端，现在雏形已经能跑了，但越往深做越有点不确定，想发上来请教下各位 V 友：这个方向到底有没有意义？拍砖越狠越好。\n先说我自己的痛点\n我的钱和资产放得非常分散：几张储蓄卡、支付宝、微信、信用卡欠款、券商里的股票基金、还有一些定期/黄金之类的。每次想知道自己现在到底有多少钱、欠多少钱，就得把手机里七八个 App 挨个点开，心算或者拿计算器加一遍，有时候翻完一圈自己还是糊涂的。\n试过一圈现成的方案，总觉得差点意思：\n\n日常记账 App（钱迹、鲨鱼、一木这类）：更偏向记每顿饭花",
+    "metric": "94 回复",
+    "metric_value": 94,
     "extra": {
-      "node": "宽带症候群",
-      "node_name": "bb",
-      "author": "summerhot",
-      "last_touched": 1796156822
+      "node": "分享创造",
+      "node_name": "create",
+      "author": "murongxdb",
+      "last_touched": 1796224496
     }
   },
   {
     "rank": 4,
-    "title": "独立开发做了个 NAS 播放器 AuraPlayer，已正式上架，送 20 个终身码",
-    "url": "https://www.v2ex.com/t/1261381",
-    "description": "大家好，我是 AuraPlayer 的作者。\n家里 NAS 用了好几年，一直有几个不痛快的地方：文件名乱七八糟，刮削经常翻车，海报墙没法看；看电影用一个 App，听歌又要换一个 App，来回切很烦。市面上的播放器各有各的好，但总有几处不合自己的习惯，索性自己动手写了一个。\nApp Store 直达：https://apps.apple.com/cn/app/id6819907024 （搜 AuraPlayer 也能找到）\n\n🎬 刮削是我下力气最多的地方\n文件名再乱基本都能识别，海报、评分、简介自动配好，整个片库刮完就是一面像样的海报墙。\n▶️ 播放上该有的都有\nMKV、HEVC、4K、杜比视界",
-    "metric": "84 回复",
-    "metric_value": 84,
+    "title": "国模要不是自己用 我差点就信了 Deepseek 能胜 grok??",
+    "url": "https://www.v2ex.com/t/1261485",
+    "description": "刷到 grok 比不过 deepseek 的帖子 \n让 ai 装系统\ndeepseek v4 pro 折腾了好几个小时 ，中间频繁提问 ，最后安装失败\ngrok 0 人工干预直接到登录界面",
+    "metric": "91 回复",
+    "metric_value": 91,
     "extra": {
-      "node": "分享创造",
-      "node_name": "create",
-      "author": "TommyBoy",
-      "last_touched": 1796176852
+      "node": "人工智能",
+      "node_name": "aigc",
+      "author": "vopsoft",
+      "last_touched": 1796256402
     }
   },
   {
     "rank": 5,
-    "title": "把笔记本电脑当台式机用的朋友多么？",
-    "url": "https://www.v2ex.com/t/1261219",
-    "description": "听说不少码农笔记本 24 小时开机，笔记本散热没台式机好，这么用，是不是会降低笔记本电脑的使用寿命？",
-    "metric": "76 回复",
-    "metric_value": 76,
+    "title": "假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点",
+    "url": "https://www.v2ex.com/t/1261442",
+    "description": "前段时间有一个小伙伴私信问我，自己计算机专业，感觉现在 AI 可以完全代替他们的作业和论文，问我这个行业还有没有前景，以及对未来的一些建议。\n我在想假如现在是刚毕业的那一年，我会怎么做让自己未来之路少踩坑，走得顺一点，当然自己见识浅薄有限，欢迎交流。\n\n\n肯定还是会选择计算机方向，然后选择自己最感兴趣的子方向，借助 AI 协作极大放大这一块的效果，好比一毕业就有一种带团队干活的感觉。\n\n\n选择北上深杭这样技术氛围好，科技行业多的城市，假如学历和技术足够厉害，就去北京清华以南北大以东学院路以西大钟寺以北这个区域内找一个合适的 AI 公司工作，这样对于 AI 大模型的敏锐度会远高于其他的地方。\n\n",
+    "metric": "69 回复",
+    "metric_value": 69,
     "extra": {
-      "node": "程序员",
-      "node_name": "programmer",
-      "author": "plasticee",
-      "last_touched": 1796158526
+      "node": "职场话题",
+      "node_name": "career",
+      "author": "tw93",
+      "last_touched": 1796210075
     }
   },
   {
     "rank": 6,
-    "title": "分享一个你买到智商税的东西或者好用的东西",
-    "url": "https://www.v2ex.com/t/1261156",
-    "description": "昨天有个老哥提了个主题《开智以后绝对不会买的衣服是什么》\n今天我想把范围增广一点，不限制衣服，也包括好用的",
-    "metric": "74 回复",
-    "metric_value": 74,
+    "title": "3、2、1 晒出你右下角的托盘软件！看看有哪些软件沉淀在你的电脑里面了？",
+    "url": "https://www.v2ex.com/t/1261504",
+    "description": "推荐大家直接截图，然后交给 AI 生成\n\n1.电脑灵动岛，快速提醒电量天气提醒我喝水站起来活动\n2.性能监控面板\n3.Arke 第三方文件管理器 速度快，而且提供了很多实用功能\n4.梯子\n5.过\n6.鼠标手势软件\n7.Lertaro 选择文件的时候快速转跳+全局搜索\n8.orca AI 编排工具，与图形界面，快速管理多个 AI 以及美化等实用功能\n9.gpt 过\n10. UniGetUI 全局管理 Windows 软件与更新\n11. PixPin 截图、长截图、贴图、OCR 文字识别\n12. TranslucentTB 任务栏透明美化\n13. wallpaper engine 过\n14. Ev",
+    "metric": "61 回复",
+    "metric_value": 61,
     "extra": {
-      "node": "买买买",
-      "node_name": "mmm",
-      "author": "space2020",
-      "last_touched": 1796152169
+      "node": "分享发现",
+      "node_name": "share",
+      "author": "liaanj",
+      "last_touched": 1796233656
     }
   },
   {
     "rank": 7,
-    "title": "Vibe Coding 之后，为什么大家都在吹 TypeScript、踩 Java ？",
-    "url": "https://www.v2ex.com/t/1261150",
-    "description": "最近一轮 Vibe Coding 热潮下来，不少声音都在喊“Java 落伍了，TypeScript 才是未来”。\n我不太认可这种一刀切的说法。如果拿 Java 8（2014 年发布的版本，哪怕 Oracle 维护到 2030 年）来套今天的云原生场景，启动慢、内存吃紧确实是硬伤；但从 JDK 17 往后，现代 Java native 在启动速度和内存占用上和 Go 已经拉不开太大差距了。我自己平时用 Quarkus、Micronaut，再加上成熟的虚拟机生态与企业级组件，体验非常顺手——说实话，有些团队现在硬往 Go 迁，我反倒有点看不懂图什么。\n对 TypeScript 本身我没太多意见，它",
-    "metric": "58 回复",
-    "metric_value": 58,
+    "title": "laravel rust 出了，rust 会变成世界上最好的语言吗？",
+    "url": "https://www.v2ex.com/t/1261523",
+    "description": "大家看看说说想法\n让搞 php 的换发第二春吗\nhttps://laravel.com/rust/docs/installation",
+    "metric": "55 回复",
+    "metric_value": 55,
     "extra": {
-      "node": "🤖Vibe Coding",
-      "node_name": "vibecoding",
-      "author": "takemefly",
-      "last_touched": 1796122289
+      "node": "程序员",
+      "node_name": "programmer",
+      "author": "diudiuu",
+      "last_touched": 1796235128
     }
   },
   {
     "rank": 8,
-    "title": "Codex 明天上午 8 点重置",
-    "url": "https://www.v2ex.com/t/1261254",
-    "description": "Tibo 回来了，刚发了推，明天太平洋时间下午 4 点，换算了下应该是明天早上 8 点重置。\n还有比较多额度的老哥可以站起来蹬了。",
-    "metric": "46 回复",
-    "metric_value": 46,
+    "title": "codex 额度要重置了",
+    "url": "https://www.v2ex.com/t/1261433",
+    "description": "充值时间：(2026 年 12 月 3 日，周四)上午 8:00\nTibo: 全球重置将于明天太平洋标准时间下午 4 点左右进行。我们又回来了",
+    "metric": "54 回复",
+    "metric_value": 54,
     "extra": {
-      "node": "OpenAI",
-      "node_name": "openai",
-      "author": "Jiahim",
-      "last_touched": 1796176092
-    }
-  },
-  {
-    "rank": 9,
-    "title": "话说各位平时逛山姆、商超的频率真的很高吗",
-    "url": "https://www.v2ex.com/t/1261160",
-    "description": "之前也办过山姆卡，但是去的次数也是屈指可数，首先是量大，夫妻两人很难消耗，价格我也不觉得有什么优势，并且人太多，排队夸张，体验并不好\n普通的连锁超市去的就更少了，不管是衣服、食物、生活用品，能网购的基本上都是淘宝搞定，需要什么手机上点一点 下班了去驿站拿就好了，不用特意开车到线下选购",
-    "metric": "40 回复",
-    "metric_value": 40,
-    "extra": {
-      "node": "生活",
-      "node_name": "life",
-      "author": "eratpfus7",
-      "last_touched": 1796152474
+      "node": "程序员",
+      "node_name": "programmer",
+      "author": "Jack66",
+      "last_touched": 1796218428
     }
   }
 ]

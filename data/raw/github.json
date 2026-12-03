@@ -4,12 +4,12 @@
     "title": "elementalsouls / Claude-BugHunter",
     "url": "https://github.com/elementalsouls/Claude-BugHunter",
     "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-    "metric": "★ 31,825",
+    "metric": "★ 33,172",
     "extra": {
       "language": "Python",
-      "stars": "31,825",
-      "forks": "3,221",
-      "stars_today": "1,587 stars today"
+      "stars": "33,172",
+      "forks": "3,307",
+      "stars_today": "1,595 stars today"
     }
   },
   {
@@ -17,12 +17,12 @@
     "title": "obra / superpowers",
     "url": "https://github.com/obra/superpowers",
     "description": "An agentic skills framework & software development methodology that works.",
-    "metric": "★ 330,625",
+    "metric": "★ 331,451",
     "extra": {
       "language": "Shell",
-      "stars": "330,625",
-      "forks": "29,603",
-      "stars_today": "1,022 stars today"
+      "stars": "331,451",
+      "forks": "29,658",
+      "stars_today": "973 stars today"
     }
   },
   {
@@ -30,12 +30,12 @@
     "title": "HKUDS / CLI-Anything",
     "url": "https://github.com/HKUDS/CLI-Anything",
     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-    "metric": "★ 69,461",
+    "metric": "★ 69,972",
     "extra": {
       "language": "Python",
-      "stars": "69,461",
-      "forks": "6,529",
-      "stars_today": "618 stars today"
+      "stars": "69,972",
+      "forks": "6,562",
+      "stars_today": "577 stars today"
     }
   },
   {
@@ -43,12 +43,12 @@
     "title": "jingyaogong / minimind",
     "url": "https://github.com/jingyaogong/minimind",
     "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-    "metric": "★ 74,319",
+    "metric": "★ 74,820",
     "extra": {
       "language": "Python",
-      "stars": "74,319",
-      "forks": "9,863",
-      "stars_today": "699 stars today"
+      "stars": "74,820",
+      "forks": "9,910",
+      "stars_today": "557 stars today"
     }
   },
   {
@@ -56,12 +56,12 @@
     "title": "cursor / plugins",
     "url": "https://github.com/cursor/plugins",
     "description": "Cursor plugin specification and official plugins",
-    "metric": "★ 20,866",
+    "metric": "★ 21,094",
     "extra": {
       "language": "TypeScript",
-      "stars": "20,866",
-      "forks": "2,478",
-      "stars_today": "228 stars today"
+      "stars": "21,094",
+      "forks": "2,508",
+      "stars_today": "232 stars today"
     }
   },
   {
@@ -69,12 +69,12 @@
     "title": "firecrawl / firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "metric": "★ 214,584",
+    "metric": "★ 215,433",
     "extra": {
       "language": "TypeScript",
-      "stars": "214,584",
-      "forks": "11,437",
-      "stars_today": "814 stars today"
+      "stars": "215,433",
+      "forks": "11,484",
+      "stars_today": "839 stars today"
     }
   },
   {
@@ -82,12 +82,12 @@
     "title": "nginx / nginx",
     "url": "https://github.com/nginx/nginx",
     "description": "The official NGINX Open Source repository.",
-    "metric": "★ 34,155",
+    "metric": "★ 34,252",
     "extra": {
       "language": "C",
-      "stars": "34,155",
-      "forks": "8,692",
-      "stars_today": "145 stars today"
+      "stars": "34,252",
+      "forks": "8,691",
+      "stars_today": "132 stars today"
     }
   },
   {
@@ -95,12 +95,12 @@
     "title": "openvinotoolkit / openvino",
     "url": "https://github.com/openvinotoolkit/openvino",
     "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-    "metric": "★ 13,479",
+    "metric": "★ 13,613",
     "extra": {
       "language": "C++",
-      "stars": "13,479",
-      "forks": "4,026",
-      "stars_today": "164 stars today"
+      "stars": "13,613",
+      "forks": "4,038",
+      "stars_today": "157 stars today"
     }
   },
   {
@@ -108,25 +108,25 @@
     "title": "cathrynlavery / diagram-design",
     "url": "https://github.com/cathrynlavery/diagram-design",
     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-    "metric": "★ 77,193",
+    "metric": "★ 77,896",
     "extra": {
       "language": "HTML",
-      "stars": "77,193",
-      "forks": "5,387",
-      "stars_today": "897 stars today"
+      "stars": "77,896",
+      "forks": "5,426",
+      "stars_today": "809 stars today"
     }
   },
   {
     "rank": 10,
     "title": "mvanhorn / last30days-skill",
     "url": "https://github.com/mvanhorn/last30days-skill",
-    "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-    "metric": "★ 78,976",
+    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "metric": "★ 79,588",
     "extra": {
       "language": "Python",
-      "stars": "78,976",
-      "forks": "7,148",
-      "stars_today": "757 stars today"
+      "stars": "79,588",
+      "forks": "7,272",
+      "stars_today": "693 stars today"
     }
   },
   {
@@ -134,12 +134,12 @@
     "title": "google-labs-code / stitch-skills",
     "url": "https://github.com/google-labs-code/stitch-skills",
     "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-    "metric": "★ 15,298",
+    "metric": "★ 15,714",
     "extra": {
       "language": "TypeScript",
-      "stars": "15,298",
-      "forks": "1,844",
-      "stars_today": "465 stars today"
+      "stars": "15,714",
+      "forks": "1,856",
+      "stars_today": "400 stars today"
     }
   },
   {
@@ -147,12 +147,12 @@
     "title": "mjmirza / app-store-compliance",
     "url": "https://github.com/mjmirza/app-store-compliance",
     "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-    "metric": "★ 10,214",
+    "metric": "★ 10,608",
     "extra": {
       "language": "Shell",
-      "stars": "10,214",
-      "forks": "863",
-      "stars_today": "571 stars today"
+      "stars": "10,608",
+      "forks": "879",
+      "stars_today": "396 stars today"
     }
   },
   {
@@ -160,12 +160,12 @@
     "title": "Tracer-Cloud / opensre",
     "url": "https://github.com/Tracer-Cloud/opensre",
     "description": "The open-source agent for CI/CD reliability.",
-    "metric": "★ 17,341",
+    "metric": "★ 17,610",
     "extra": {
       "language": "Python",
-      "stars": "17,341",
-      "forks": "2,380",
-      "stars_today": "314 stars today"
+      "stars": "17,610",
+      "forks": "2,397",
+      "stars_today": "302 stars today"
     }
   },
   {
@@ -173,12 +173,12 @@
     "title": "toeverything / AFFiNE",
     "url": "https://github.com/toeverything/AFFiNE",
     "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-    "metric": "★ 81,327",
+    "metric": "★ 81,755",
     "extra": {
       "language": "TypeScript",
-      "stars": "81,327",
-      "forks": "6,110",
-      "stars_today": "485 stars today"
+      "stars": "81,755",
+      "forks": "6,131",
+      "stars_today": "463 stars today"
     }
   },
   {
@@ -186,12 +186,12 @@
     "title": "XiaoYouChR / Ghost-Downloader-3",
     "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
     "description": "The only downloader you need. 下载器的集大成者。",
-    "metric": "★ 22,768",
+    "metric": "★ 23,528",
     "extra": {
       "language": "Python",
-      "stars": "22,768",
-      "forks": "1,605",
-      "stars_today": "821 stars today"
+      "stars": "23,528",
+      "forks": "1,655",
+      "stars_today": "771 stars today"
     }
   },
   {
@@ -199,12 +199,12 @@
     "title": "zhouxiaoka / autoclip",
     "url": "https://github.com/zhouxiaoka/autoclip",
     "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-    "metric": "★ 20,238",
+    "metric": "★ 20,981",
     "extra": {
       "language": "Python",
-      "stars": "20,238",
-      "forks": "2,885",
-      "stars_today": "799 stars today"
+      "stars": "20,981",
+      "forks": "2,934",
+      "stars_today": "790 stars today"
     }
   }
 ]
