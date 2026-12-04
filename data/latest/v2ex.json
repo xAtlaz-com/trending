@@ -1,118 +1,132 @@
 {
   "source": "v2ex",
-  "updated_at": "2026-12-03T00:56:14+00:00",
-  "count": 8,
+  "updated_at": "2026-12-04T01:51:48+00:00",
+  "count": 9,
   "items": [
     {
       "rank": 1,
-      "title": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点",
-      "url": "https://www.v2ex.com/t/1261517",
-      "description": "前言\n支持的平台：macOS、Windows、Android / Android TV\n支持的媒体源：Emby、Jellyfin、Plex、WebDAV、SMB、NFS、FTP\nVidzer 发布后一直在根据用户的反馈进行功能开发和 bug 修复，其中大部分是 v 友提出的，非常感谢！v1.2.2 对比 v1.2.0 新增了如下功能：\n\n\n支持杜比视界和 HDR，解决画面发紫、发灰问题。\n\n\n网络代理：应用设置中添加 系统代理、自定义代理、关闭代理 选项，支持为服务器和文件源单独设置代理。\n\n\n免费版媒体服务器数量上限由 1 个提升至 3 个。\n\n\nAndroid TV 支持（第一个版本，遇到",
-      "metric": "133 回复",
-      "metric_value": 133,
+      "title": "还有未来吗？",
+      "url": "https://www.v2ex.com/t/1261839",
+      "description": "今年 33，老婆同岁\n2022 年领证买房，今年中旬提前还完了房贷，家里重新简单装修了一下，现在也没什么存款\n老婆现在做民事案子的律师，主要做电商侵权相关的一年有个 20 来万，比我稍高了\n家里和老婆现在都挺着急备孕生娃，但是现在这个大环境我感觉随时会失业，而且可能很难找到下家了\n父母刚到退休年龄，有退休金但不高，也怕再拖着年纪越来越大后面不能帮着带娃了\n好迷茫",
+      "metric": "115 回复",
+      "metric_value": 115,
       "extra": {
-        "node": "分享创造",
-        "node_name": "create",
-        "author": "trumpmaga",
-        "last_touched": 1796258721
+        "node": "职场话题",
+        "node_name": "career",
+        "author": "yuan93",
+        "last_touched": 1796348510
       }
     },
     {
       "rank": 2,
-      "title": "AI 带来平权还是极权？",
-      "url": "https://www.v2ex.com/t/1261465",
-      "description": "比尔盖茨曾言：“In terms of equity, AI will either be the greatest equaliser ever invented, or the worst source of injustice.”\n翻译过来：“从公平性的角度来看，人工智能要么将成为有史以来最伟大的均衡器，要么会成为不公正的最大源头。”\n大家怎么看？我现在越来越倾向于带来极权。",
-      "metric": "101 回复",
-      "metric_value": 101,
+      "title": "现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？",
+      "url": "https://www.v2ex.com/t/1261828",
+      "description": "投了大半个月简历了，今天正式挂牌“失业”了。\n现在回想一年前真是二愣子，放着公司给我转到核心部门写 AI 化转型项目的核心项目不管，想着自己 29 岁学一年也才 30 不至于复出后啥工作都找不到吧，直接裸辞回家学习去了。一年来就真的没想过去找工作，把机器学习的一些理论知识全过了一遍，然后发现不管模型训练、微调还是对齐都不是我在家用消费级显卡能搞的，去搞 Agent 发现没啥好的业务场景做出来的玩具也没啥用，然后回来投简历发现 Gap 一年是真没人权了。自己还是前端经验比后端经验多了，看了下就业环境，投了大半个月没啥反应，感觉可以挂牌“失业”了。\n不过我看大伙失业的这么多，有没有想直接组个团队去",
+      "metric": "103 回复",
+      "metric_value": 103,
       "extra": {
-        "node": "人工智能",
-        "node_name": "aigc",
-        "author": "Joedevelop",
-        "last_touched": 1796259286
+        "node": "创业组队",
+        "node_name": "meet",
+        "author": "llbzero5",
+        "last_touched": 1796348341
       }
     },
     {
       "rank": 3,
-      "title": "资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？",
-      "url": "https://www.v2ex.com/t/1261435",
-      "description": "RT，最近断断续续写了个开源的个人资产管理工具（叫 Mokubo / 默簿），覆盖 Web、桌面 App 和手机 App 多端，现在雏形已经能跑了，但越往深做越有点不确定，想发上来请教下各位 V 友：这个方向到底有没有意义？拍砖越狠越好。\n先说我自己的痛点\n我的钱和资产放得非常分散：几张储蓄卡、支付宝、微信、信用卡欠款、券商里的股票基金、还有一些定期/黄金之类的。每次想知道自己现在到底有多少钱、欠多少钱，就得把手机里七八个 App 挨个点开，心算或者拿计算器加一遍，有时候翻完一圈自己还是糊涂的。\n试过一圈现成的方案，总觉得差点意思：\n\n日常记账 App（钱迹、鲨鱼、一木这类）：更偏向记每顿饭花",
-      "metric": "94 回复",
-      "metric_value": 94,
+      "title": "去年末借给表哥 1 万，说的是周转一个月后还，结果隔一段时间还 1，2 千，还了一年，结果到年末最后一次还，我一算还少还 500，这种情况要怎么办，还要吗？",
+      "url": "https://www.v2ex.com/t/1261796",
+      "description": "",
+      "metric": "82 回复",
+      "metric_value": 82,
       "extra": {
-        "node": "分享创造",
-        "node_name": "create",
-        "author": "murongxdb",
-        "last_touched": 1796224496
+        "node": "生活",
+        "node_name": "life",
+        "author": "myTrip",
+        "last_touched": 1796331485
       }
     },
     {
       "rank": 4,
-      "title": "国模要不是自己用 我差点就信了 Deepseek 能胜 grok??",
-      "url": "https://www.v2ex.com/t/1261485",
-      "description": "刷到 grok 比不过 deepseek 的帖子 \n让 ai 装系统\ndeepseek v4 pro 折腾了好几个小时 ，中间频繁提问 ，最后安装失败\ngrok 0 人工干预直接到登录界面",
-      "metric": "91 回复",
-      "metric_value": 91,
+      "title": "做人不能没有原则！iOS 锁屏小组件 & Mac 动态壁纸（送 50 枚永久码）",
+      "url": "https://www.v2ex.com/t/1261821",
+      "description": "楼主之前看 Ray Dalio 的《原则》时就遇到过一个问题：\n\n每个人都需要一些始终要铭记的“原则”，来指导自己的行为，但我们建立并记下了一些原则，时间久了之后就忘记了，它们只存在笔记软件中，没有发挥价值，我们需要一个能随时提醒自己的工具。\n\n所有就使用 SwiftUI 写了这个 App「原则 · Principles」（iOS / macOS 通用），核心思路就一个：让写下来的原则主动出现在你每天抬头就能看到的地方，本质上它就是个锁屏提示，显示一行文字在锁屏上，按照时间轮换。\n严格来说，这个软件的价值有限，但它的价值取决于你的“原则”本身，能否把文字的原则潜移默化成铭记在心的信条，介于一文",
+      "metric": "55 回复",
+      "metric_value": 55,
       "extra": {
-        "node": "人工智能",
-        "node_name": "aigc",
-        "author": "vopsoft",
-        "last_touched": 1796256402
+        "node": "分享创造",
+        "node_name": "create",
+        "author": "LingoDew",
+        "last_touched": 1796306991
       }
     },
     {
       "rank": 5,
-      "title": "假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点",
-      "url": "https://www.v2ex.com/t/1261442",
-      "description": "前段时间有一个小伙伴私信问我，自己计算机专业，感觉现在 AI 可以完全代替他们的作业和论文，问我这个行业还有没有前景，以及对未来的一些建议。\n我在想假如现在是刚毕业的那一年，我会怎么做让自己未来之路少踩坑，走得顺一点，当然自己见识浅薄有限，欢迎交流。\n\n\n肯定还是会选择计算机方向，然后选择自己最感兴趣的子方向，借助 AI 协作极大放大这一块的效果，好比一毕业就有一种带团队干活的感觉。\n\n\n选择北上深杭这样技术氛围好，科技行业多的城市，假如学历和技术足够厉害，就去北京清华以南北大以东学院路以西大钟寺以北这个区域内找一个合适的 AI 公司工作，这样对于 AI 大模型的敏锐度会远高于其他的地方。\n\n",
-      "metric": "69 回复",
-      "metric_value": 69,
+      "title": "多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？",
+      "url": "https://www.v2ex.com/t/1261947",
+      "description": "今天去面了一个医疗方向的全栈岗位。因为 JD 上写的是“薪资面议”，我想着去看看也行。结果聊完，试用期只给 6K。听到这个数字我确实吓一跳，大概率是看我空窗期一年半，想狠狠压价。\n简单交代下背景：我 13 年开发经验，纯技术流，一直专注写代码。因为一些原因空窗了一年半。这期间没闲着，尝试过无人机培训、AI 漫剧，还独立全栈开发了几个产品（虽然暂时没怎么推广，用户不多，但全链路的坑我都自己踩了一遍）。折腾一圈发现，自己最爱的还是安安静静写代码。\n现在生存压力倒不大，但周围人（尤其是家里人）对我职业未来的焦虑，让我备受压力，甚至觉得“有 6K 的班上就不错了”。\n发这个帖子主要是想吐槽下，外行人是",
+      "metric": "52 回复",
+      "metric_value": 52,
       "extra": {
         "node": "职场话题",
         "node_name": "career",
-        "author": "tw93",
-        "last_touched": 1796210075
+        "author": "HughLiang",
+        "last_touched": 1796348846
       }
     },
     {
       "rank": 6,
-      "title": "3、2、1 晒出你右下角的托盘软件！看看有哪些软件沉淀在你的电脑里面了？",
-      "url": "https://www.v2ex.com/t/1261504",
-      "description": "推荐大家直接截图，然后交给 AI 生成\n\n1.电脑灵动岛，快速提醒电量天气提醒我喝水站起来活动\n2.性能监控面板\n3.Arke 第三方文件管理器 速度快，而且提供了很多实用功能\n4.梯子\n5.过\n6.鼠标手势软件\n7.Lertaro 选择文件的时候快速转跳+全局搜索\n8.orca AI 编排工具，与图形界面，快速管理多个 AI 以及美化等实用功能\n9.gpt 过\n10. UniGetUI 全局管理 Windows 软件与更新\n11. PixPin 截图、长截图、贴图、OCR 文字识别\n12. TranslucentTB 任务栏透明美化\n13. wallpaper engine 过\n14. Ev",
-      "metric": "61 回复",
-      "metric_value": 61,
+      "title": "到了 30 多岁，是否都对这些爱情故事免疫了",
+      "url": "https://www.v2ex.com/t/1261795",
+      "description": "最近在听一些爱情小说，每当听到爱情小说中的一些描写，我都觉得现实生活中就不可能有这种理想美好的情节, 感觉作者都活在幻想里。果然只有年轻的时候，才会共情这些爱情小说的情节。",
+      "metric": "46 回复",
+      "metric_value": 46,
       "extra": {
-        "node": "分享发现",
-        "node_name": "share",
-        "author": "liaanj",
-        "last_touched": 1796233656
+        "node": "生活",
+        "node_name": "life",
+        "author": "xiaoniu559",
+        "last_touched": 1796307555
       }
     },
     {
       "rank": 7,
-      "title": "laravel rust 出了，rust 会变成世界上最好的语言吗？",
-      "url": "https://www.v2ex.com/t/1261523",
-      "description": "大家看看说说想法\n让搞 php 的换发第二春吗\nhttps://laravel.com/rust/docs/installation",
-      "metric": "55 回复",
-      "metric_value": 55,
+      "title": "大家会焦虑磁盘写入量吗",
+      "url": "https://www.v2ex.com/t/1261855",
+      "description": "曾经我也觉得 SSD 正常使用就行了，无奈今年连续硬吃了 Codex 和 Nvidia 驱动疯狂写磁盘两个 bug。考虑 Vibe coding 下未来不靠谱的 bug 可能会变多，而我日常使用习惯（开发编译，以及看到新模型就下载下来玩）本就会重度写磁盘，开始焦虑硬盘写入量。\n我知道 sysinternals 几个工具可以监测，但感觉日常用不到那么复杂的功能，又没找到简单点后台挂着监测预警写入量的程序。我也知道 unified write filter 和内存盘，uwf win 专业版也用不了，内存盘只能保护已知的写入。日常应该如何检测及保护磁盘写入呢？",
+      "metric": "45 回复",
+      "metric_value": 45,
       "extra": {
         "node": "程序员",
         "node_name": "programmer",
-        "author": "diudiuu",
-        "last_touched": 1796235128
+        "author": "kite12580",
+        "last_touched": 1796299751
       }
     },
     {
       "rank": 8,
-      "title": "codex 额度要重置了",
-      "url": "https://www.v2ex.com/t/1261433",
-      "description": "充值时间：(2026 年 12 月 3 日，周四)上午 8:00\nTibo: 全球重置将于明天太平洋标准时间下午 4 点左右进行。我们又回来了",
-      "metric": "54 回复",
-      "metric_value": 54,
+      "title": "非对称加密可能已经不安全，感觉 BTC 归零已经进入倒计时了",
+      "url": "https://www.v2ex.com/t/1261913",
+      "description": "看到这个消息感觉整个人都不好了，可能整个互联网的信任基础都要炸了吧。\n估计先是虚拟货币，再是各个网络基础设施，然后是民生基础设置，都要炸一波。",
+      "metric": "44 回复",
+      "metric_value": 44,
       "extra": {
-        "node": "程序员",
-        "node_name": "programmer",
-        "author": "Jack66",
-        "last_touched": 1796218428
+        "node": "信息安全",
+        "node_name": "security",
+        "author": "DawnMoon",
+        "last_touched": 1796347790
+      }
+    },
+    {
+      "rank": 9,
+      "title": "真是对 GPT 额度太失望了，用了 6.2 Astra Ultra，一分钟左右五小时的额度立马耗尽",
+      "url": "https://www.v2ex.com/t/1261888",
+      "description": "本想着要被重置周额度了，来把 6.2 Astra Ultra 试一下，本想着怎么着 5 小时额度\n一个问题也够用吧，没想到一分钟左右给干完，问题还没回答出来",
+      "metric": "42 回复",
+      "metric_value": 42,
+      "extra": {
+        "node": "OpenAI",
+        "node_name": "openai",
+        "author": "nunterr",
+        "last_touched": 1796322626
       }
     }
   ]
