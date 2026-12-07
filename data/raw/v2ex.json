@@ -1,76 +1,20 @@
 [
   {
     "rank": 1,
-    "title": "NAS 这玩意怎么感觉是和现在互联网发展趋势背道而行的东西？",
-    "url": "https://www.v2ex.com/t/1262474",
-    "description": "现在个人 NAS 市场，绝大多数推荐的都是什么？纯照片、纯视频、纯音乐的场景吧。一些商品还用这个这类方向的优点做卖点。\n但实际上现在互联网版权越来越严格，除非照片、视频和音乐，基本上所谓的下载下来的都是盗版的东西吧。而且下载也越来越难了吧？\n但是只管照片的话，现在开两个云盘服务不是也挺好？",
-    "metric": "65 回复",
-    "metric_value": 65,
-    "extra": {
-      "node": "NAS",
-      "node_name": "nas",
-      "author": "libasten",
-      "last_touched": 1796573387
-    }
-  },
-  {
-    "rank": 2,
     "title": "京东已不是之前的京东，弃坑",
     "url": "https://www.v2ex.com/t/1262526",
     "description": "之前在京东和拼多多购买的内存和硬盘。都出现问题了，都在保，所以申请售后。\n拼多多的店铺已经关店了，所以联系拼多多客服，拼多多客服之前给按照购买价全额退款了。我是要求拼多多协助维修，因为当前硬盘价格太贵，全额退款但是没办法购买同容量的其他硬盘。因为购买店铺是拼多多第三方店铺，所以拼多多说没办法协助维修，所以全额退款，送了一张 20 元的优惠券。凯侠 RC20 的盘，掉速了。\n京东这边，是自营店买的 科赋 D4 内存。出现坏块。联系客服，客服说因为科赋 店铺已经退店。所以没办法维修，也没有同 sku 产品更换。所以给出的解决方法是 按照购买价全额退货退款 + 60 元优惠券。目前内存条的价格可比硬",
-    "metric": "61 回复",
-    "metric_value": 61,
+    "metric": "83 回复",
+    "metric_value": 83,
     "extra": {
       "node": "京东",
       "node_name": "jd",
       "author": "toubi",
-      "last_touched": 1796581304
+      "last_touched": 1796606360
     }
   },
   {
-    "rank": 3,
-    "title": "程序员的你，会教自己的孩子编程吗",
-    "url": "https://www.v2ex.com/t/1262476",
-    "description": "现在 ai 发展太快了，我觉得晚教和少教都没啥问题，但老婆看到其他小孩在学，想让我早点教，看我一直拖着，她想报个班。\n你们有小孩的目前什么状态？",
-    "metric": "47 回复",
-    "metric_value": 47,
-    "extra": {
-      "node": "教育",
-      "node_name": "edu",
-      "author": "lowsell",
-      "last_touched": 1796581774
-    }
-  },
-  {
-    "rank": 4,
-    "title": "大家是怎么治疗游戏阳痿的？",
-    "url": "https://www.v2ex.com/t/1262475",
-    "description": "买了一堆主机掌机手柄，各类游戏下了一箩筐，最后拿着玩的时间屈指可数，老吃灰感觉不行啊。大家都是怎么治疗的呢？",
-    "metric": "32 回复",
-    "metric_value": 32,
-    "extra": {
-      "node": "游戏",
-      "node_name": "games",
-      "author": "2232588429",
-      "last_touched": 1796576539
-    }
-  },
-  {
-    "rank": 5,
-    "title": "没想到我这个对苹果软件无感的人，居然买了两台二手的苹果电脑",
-    "url": "https://www.v2ex.com/t/1262482",
-    "description": "主要是他家的硬件实在是太好了。目前买了一台 Macbook M1 Pro 16GB，还买了一台 Macbook Pro 2019 i7 64GB 的老机器，不知道能做啥，据说发热厉害。以后可能还会再买一台 Macbook Air，用来在通勤的时候写自己个人的代码。\n要是公司配给的 M4 Pro 能够在离职的时候买下来就好了。。。可以玩 BG3 和 2077 了。",
-    "metric": "31 回复",
-    "metric_value": 31,
-    "extra": {
-      "node": "Apple",
-      "node_name": "apple",
-      "author": "levelworm",
-      "last_touched": 1796561032
-    }
-  },
-  {
-    "rank": 6,
+    "rank": 2,
     "title": "AI 时代独立开发者如何找到产品方向？",
     "url": "https://www.v2ex.com/t/1262503",
     "description": "现在软件开发成本和复刻难度都降到了极低的水平，中轻度应用难以构建护城河，重度应用成本大头不在开发上，那么独立开发者该如何找到合适的方向切入？有没有大佬分享下自身的成功样例，或者介绍下打法也行。",
@@ -84,49 +28,49 @@
     }
   },
   {
-    "rank": 7,
-    "title": "Antigravity 周活突破 500 万，全员重置额度",
-    "url": "https://www.v2ex.com/t/1262473",
-    "description": "Varun Mohan 宣布 Antigravity 周活跃用户达到 500 万，并为此向所有用户重置 Gemini 配额。公告未提及任何档位限制，重置面向全平台。\nAGY/Gemini 重置与更新动态追踪网站: https://agytracker.com/",
-    "metric": "29 回复",
-    "metric_value": 29,
-    "extra": {
-      "node": "Google",
-      "node_name": "google",
-      "author": "yuyinws",
-      "last_touched": 1796575545
-    }
-  },
-  {
-    "rank": 8,
+    "rank": 3,
     "title": "Apple 公司正在对礼品卡业务进行审核，期间暂停新卡销售与发行",
     "url": "https://www.v2ex.com/t/1262488",
     "description": "Apple 公司正在对礼品卡业务进行审核，期间暂停新卡销售与发行\n目前官网 也增加了帐单地址审核可能需要多试几次 https://www.apple.com/shop/buy-giftcard/giftcard",
-    "metric": "27 回复",
-    "metric_value": 27,
+    "metric": "29 回复",
+    "metric_value": 29,
     "extra": {
       "node": "Claude",
       "node_name": "claude",
       "author": "qaz793",
-      "last_touched": 1796583699
+      "last_touched": 1796588712
     }
   },
   {
-    "rank": 9,
-    "title": "Typora V2 版本真的很不错，可以升级了",
-    "url": "https://www.v2ex.com/t/1262481",
-    "description": "v1 版本的许可证 v2 可以使用\n\n下载地址\nhttps://v2.typora.io/download",
-    "metric": "23 回复",
-    "metric_value": 23,
+    "rank": 4,
+    "title": "Edge 浏览器越来越恶心了",
+    "url": "https://www.v2ex.com/t/1262543",
+    "description": "最近经常遇到强制更新，后台自动下载你不点“重启并更新”，他就会在某个时刻突然给你卡死，然后闪退，最后重新打开就自动更新了；\n另一个经常遇到的问题是打开 Youtube 或者 B 站全屏观看视频后，退出全屏的时候就会卡死，整个浏览器都无法点击，几分钟后才重新正常。\n快受不了了，另外发现最近还更新了个第二搜索栏，默认加了一堆热门新闻广告，给我恶心坏了。\n之所以没换掉一个是用惯了，另一个是垂直标签栏，当年第一个推出垂直标签栏的是 Arc 浏览器来着，我记得还要类似邀请之类的，当时就用的 edge，差点换掉，后来 edge 很快推送了相同功能，就一直用下来了。Chrome 我记得得用插件啥的才能实现，",
+    "metric": "28 回复",
+    "metric_value": 28,
     "extra": {
-      "node": "分享发现",
-      "node_name": "share",
-      "author": "SayHelloHi",
-      "last_touched": 1796580238
+      "node": "分享创造",
+      "node_name": "create",
+      "author": "alading11",
+      "last_touched": 1796606636
     }
   },
   {
-    "rank": 10,
+    "rank": 5,
+    "title": "腾讯现在内斗这么凶吗？",
+    "url": "https://www.v2ex.com/t/1262537",
+    "description": "微信直接屏蔽了 workbuddy 的链接。显示包含诱导分享、关注等诱导行为。\n好像元宝之前也被这么搞过。",
+    "metric": "26 回复",
+    "metric_value": 26,
+    "extra": {
+      "node": "微信",
+      "node_name": "wechat",
+      "author": "emmo",
+      "last_touched": 1796582875
+    }
+  },
+  {
+    "rank": 6,
     "title": "土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招",
     "url": "https://www.v2ex.com/t/1262487",
     "description": "11 月 Google 推出 Gemini 4 的时候，跟风在土区正常订阅了 Google AI Ultra 5X 套餐（土区礼品卡非卡 bug）。正常用了差不多一周，11 月 26 号账号直接被封了。\n到现在已经过去 9 天，折腾了一圈毫无进展，目前的情况如下：\n申诉被拒：11 月 27 号提交了申诉，结果直接被拒。\n验证死循环：现在尝试登录一直卡在发短信验证和 “Try another way” 之间无限循环，根本进不去。\n多方联系无果：在 X 上把能找到的 Google 相关工作人员全 @ 了一遍，也发了私信，邮件也发了，但目前完全没有收到任何回复。\n未收到退款：看网上不少卡 bug 买",
@@ -137,6 +81,62 @@
       "node_name": "google",
       "author": "behappy",
       "last_touched": 1796555945
+    }
+  },
+  {
+    "rank": 7,
+    "title": "干货，100%Claude 防封号教学指南！",
+    "url": "https://www.v2ex.com/t/1262533",
+    "description": "写在前面：防封号条件需要有些资源，有能力的兄弟可以自己做，没有能力的兄弟需要点米去买些服务\nA➗的 4 月和 Persona Identities 合作推出 KYC 验证，需要用户提供证件和人脸识别进行身份验证才能使用和订阅，很多的国内用户账户惨遭封禁，网上有很多教程实际上没有任何参考意义（设备是国行的无法使用、对话不能用中文），全都是鬼扯。\n总结重点：\n1.身份验证及付款：有些留子明明身在国外为什么还惨遭封禁？有些留子刚肉身出国没有长期合法身份、没有当地商业银行的卡片，甚至有的使用国内的信用卡或者家长的副卡，所以他的账号会被封禁。所以这里不推荐使用中国护照，可以使用长期居住证件（绿卡）、在有",
+    "metric": "20 回复",
+    "metric_value": 20,
+    "extra": {
+      "node": "推广",
+      "node_name": "promotions",
+      "author": "idigger",
+      "last_touched": 1796568611
+    }
+  },
+  {
+    "rank": 8,
+    "title": "ChatGPT Dot 新玩法：在抖音/B 站收藏视频，自动触发 Dot 讨论",
+    "url": "https://www.v2ex.com/t/1262496",
+    "description": "思路流程图\n \n自用场景\n以前：在抖音/B 站看完一个视频后，将视频内容重点转述给 Dot 来讨论\n后来：自己开发了个 GPT 插件给 Dot 用，我丢个抖音/B 站链接，插件自动下载和转录，然后 Dot 就能拿到文字稿，还能抽帧看视频，继续讨论这个视频内容。\n现在：在 抖音/B 站 收藏视频到指定收藏夹后，相关 CLI 插件监听到后进行下载和转录，然后主动触发 MCP Event 事件给 Dot 继续聊这个视频内容。\n我自己的体验\n算是很大程度的解决了我的「收藏无用」情况，遇到感兴趣的即时收藏，即时讨论，即时让 Agent 调研。我感觉我现在最缺的就是信息\n不知道有没有人跟我差不多的需求和工",
+    "metric": "19 回复",
+    "metric_value": 19,
+    "extra": {
+      "node": "OpenAI",
+      "node_name": "openai",
+      "author": "1874w",
+      "last_touched": 1796557510
+    }
+  },
+  {
+    "rank": 9,
+    "title": "公司要降薪 2k，怎么办",
+    "url": "https://www.v2ex.com/t/1262609",
+    "description": "社保全额缴纳，但是公司降薪 2k，不同意就调岗待岗",
+    "metric": "17 回复",
+    "metric_value": 17,
+    "extra": {
+      "node": "职场话题",
+      "node_name": "career",
+      "author": "zljklang",
+      "last_touched": 1796606775
+    }
+  },
+  {
+    "rank": 10,
+    "title": "做了个给独立博客用的评论系统",
+    "url": "https://www.v2ex.com/t/1262531",
+    "description": "给独立博客加评论区大概有这几条路：\n\nDisqus 国内慢、还经常打不开；\nGiscus 要求读者有 GitHub；\nValine / Twikoo / Waline 要自己维护后端或云服务。\n\n前面两种我都试过，总感觉差点意思。于是做了一个更简单的版本：博客端只需要加一行代码，就拥有了评论区。\n博主不需要维护后端，读者登录方式也支持 GitHub 或邮箱。评论数据和 indi.blog 打通，多一个曝光入口。\n支持 Hexo / Hugo / Astro / Next.js / WordPress...，有接入说明和给 AI agent 的提示词。\n例子\nhttps://t9t.io/blo",
+    "metric": "16 回复",
+    "metric_value": 16,
+    "extra": {
+      "node": "分享创造",
+      "node_name": "create",
+      "author": "timqian",
+      "last_touched": 1796581103
     }
   }
 ]
