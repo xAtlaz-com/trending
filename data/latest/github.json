@@ -1,162 +1,162 @@
 {
   "source": "github",
-  "updated_at": "2026-12-10T10:42:19+00:00",
+  "updated_at": "2026-12-11T04:15:10+00:00",
   "count": 12,
   "items": [
     {
       "rank": 1,
-      "title": "magnitudedev / magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "metric": "★ 15,619",
+      "title": "langbot-app / LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "metric": "★ 22,078",
       "extra": {
-        "language": "Rust",
-        "stars": "15,619",
-        "forks": "1,289",
-        "stars_today": "1,598 stars today"
+        "language": "Python",
+        "stars": "22,078",
+        "forks": "2,081",
+        "stars_today": "832 stars today"
       }
     },
     {
       "rank": 2,
-      "title": "BitterSecurity / Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "metric": "★ 10,363",
+      "title": "magnitudedev / magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "metric": "★ 16,701",
       "extra": {
-        "language": "Python",
-        "stars": "10,363",
-        "forks": "1,925",
-        "stars_today": "601 stars today"
+        "language": "Rust",
+        "stars": "16,701",
+        "forks": "1,414",
+        "stars_today": "1,741 stars today"
       }
     },
     {
       "rank": 3,
-      "title": "unslothai / unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "metric": "★ 83,080",
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "metric": "★ 35,940",
       "extra": {
-        "language": "Python",
-        "stars": "83,080",
-        "forks": "7,990",
-        "stars_today": "344 stars today"
+        "language": "JavaScript",
+        "stars": "35,940",
+        "forks": "2,454",
+        "stars_today": "438 stars today"
       }
     },
     {
       "rank": 4,
-      "title": "hindsightai / hindsight",
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "metric": "★ 68,977",
+      "title": "forcedotcom / sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "metric": "★ 1,387",
       "extra": {
         "language": "Python",
-        "stars": "68,977",
-        "forks": "8,287",
-        "stars_today": "1,573 stars today"
+        "stars": "1,387",
+        "forks": "469",
+        "stars_today": "6 stars today"
       }
     },
     {
       "rank": 5,
-      "title": "ruvnet / ruflo",
-      "url": "https://github.com/ruvnet/ruflo",
-      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "metric": "★ 83,985",
+      "title": "NousResearch / hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "metric": "★ 270,336",
       "extra": {
-        "language": "TypeScript",
-        "stars": "83,985",
-        "forks": "9,898",
-        "stars_today": "465 stars today"
+        "language": "Python",
+        "stars": "270,336",
+        "forks": "61,759",
+        "stars_today": "384 stars today"
       }
     },
     {
       "rank": 6,
-      "title": "mksglu / context-mode",
-      "url": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "metric": "★ 35,619",
+      "title": "hindsightai / hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "metric": "★ 69,800",
       "extra": {
-        "language": "JavaScript",
-        "stars": "35,619",
-        "forks": "2,448",
-        "stars_today": "114 stars today"
+        "language": "Python",
+        "stars": "69,800",
+        "forks": "8,466",
+        "stars_today": "2,235 stars today"
       }
     },
     {
       "rank": 7,
-      "title": "PurpleDoubleD / locally-uncensored",
-      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "metric": "★ 6,780",
+      "title": "XiaomingX / ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "metric": "★ 11,277",
       "extra": {
-        "language": "TypeScript",
-        "stars": "6,780",
-        "forks": "979",
-        "stars_today": "504 stars today"
+        "language": "CSS",
+        "stars": "11,277",
+        "forks": "1,046",
+        "stars_today": "1,184 stars today"
       }
     },
     {
       "rank": 8,
-      "title": "langbot-app / LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "metric": "★ 21,045",
+      "title": "zed-industries / gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "metric": "★ 4,734",
       "extra": {
-        "language": "Python",
-        "stars": "21,045",
-        "forks": "1,980",
-        "stars_today": "265 stars today"
+        "language": "Rust",
+        "stars": "4,734",
+        "forks": "161",
+        "stars_today": "948 stars today"
       }
     },
     {
       "rank": 9,
-      "title": "ethanplusai / sellbird",
-      "url": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "metric": "★ 10,169",
+      "title": "koala73 / worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "metric": "★ 92,399",
       "extra": {
-        "language": "Python",
-        "stars": "10,169",
-        "forks": "2,037",
-        "stars_today": "264 stars today"
+        "language": "TypeScript",
+        "stars": "92,399",
+        "forks": "14,489",
+        "stars_today": "239 stars today"
       }
     },
     {
       "rank": 10,
-      "title": "rancher / rancher",
-      "url": "https://github.com/rancher/rancher",
-      "description": "Complete container management platform",
-      "metric": "★ 26,429",
+      "title": "MiniMax-AI / minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "metric": "★ 3,072",
       "extra": {
-        "language": "Go",
-        "stars": "26,429",
-        "forks": "3,281",
-        "stars_today": "169 stars today"
+        "language": "TypeScript",
+        "stars": "3,072",
+        "forks": "414",
+        "stars_today": "201 stars today"
       }
     },
     {
       "rank": 11,
-      "title": "XiaomingX / ai-money-maker-handbook",
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "metric": "★ 10,436",
+      "title": "elastic / elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "metric": "★ 79,449",
       "extra": {
-        "language": "CSS",
-        "stars": "10,436",
-        "forks": "953",
-        "stars_today": "232 stars today"
+        "language": "Java",
+        "stars": "79,449",
+        "forks": "26,237",
+        "stars_today": "238 stars today"
       }
     },
     {
       "rank": 12,
-      "title": "elastic / elasticsearch",
-      "url": "https://github.com/elastic/elasticsearch",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "metric": "★ 79,326",
+      "title": "PurpleDoubleD / locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "metric": "★ 7,541",
       "extra": {
-        "language": "Java",
-        "stars": "79,326",
-        "forks": "26,192",
-        "stars_today": "202 stars today"
+        "language": "TypeScript",
+        "stars": "7,541",
+        "forks": "1,076",
+        "stars_today": "1,102 stars today"
       }
     }
   ]
