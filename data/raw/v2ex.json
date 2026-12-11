@@ -1,142 +1,114 @@
 [
   {
     "rank": 1,
-    "title": "真是离了大谱了，我司要求 Redis 挂了的情况下应用必须正常运行",
-    "url": "https://www.v2ex.com/t/1263638",
-    "description": "理由是技术规范里明确说明 [Redis 只能作为缓存，不应作为唯一数据源]\n最近有一个生产故障是因为 Redis 挂了导致的，举一反三要求各应用去分析\n但是这种情况不应该去推动运维提高 Redis 可用性吗？反倒是倒逼应用开发侧实现 Redis 挂了要降级，但是服务不能挂\n我就想不明白，我们应用是在 Redis 里存 Session，这么一搞完犊子了，没法用了\n真是离了大谱了\nPS：\n补充一下：生产故障是因为网络变更导致的，并非 Redis 本身挂了（这更凸显决策层的 SB，这完全是头疼医屁股，MySQL 也可能因为网络变更导致访问不了，它咋不要求各应用系统在 MySQL 挂了的情况下能够正常",
-    "metric": "119 回复",
-    "metric_value": 119,
+    "title": "求助，老公被裁后在家炒股一年",
+    "url": "https://www.v2ex.com/t/1263917",
+    "description": "老公被裁后在家炒股一年了，劝也劝不动，自己又老想这事\n背景\n30 岁，北漂程序员。之前我俩都上班，他在 🐻 厂做后端，base 还可以。去年赶上公司大规模毕业，他那个部门整个被砍了，到现在刚好一年没上班。\n今年年初有了娃。我本来想着，先 gap 半年也行。我坐月子的时候他能搭把手，也能多陪陪娃，等过了这阵再出去找工作。\n现状\n现在家务都是他在做，带娃婆婆带，他现在都在家炒股。这一年行情不好，也没挣到钱。找工作的事，他一直没考虑过。\n我们在北京租房，没房贷车贷。他每个月会给我 1 万块当生活费，生活水平目前没有变化，开销应付得过来。\n我俩为什么聊不拢\n他觉得现在的日子能过，老家也有退路。 他爸在",
+    "metric": "208 回复",
+    "metric_value": 208,
     "extra": {
-      "node": "程序员",
-      "node_name": "programmer",
-      "author": "wmlz",
-      "last_touched": 1796961815
+      "node": "生活",
+      "node_name": "life",
+      "author": "leona723",
+      "last_touched": 1797022900
     }
   },
   {
     "rank": 2,
-    "title": "现在中国的网络环境很奇怪，评论区戾气极重",
-    "url": "https://www.v2ex.com/t/1263810",
-    "description": "不知道别人是不是跟我一样的感觉，就是大家好像必须搞对立，必须为自己喜欢的辩护必须贬低自己不喜欢或者不认可的，然后双方甚至多方就吵的不可开交。\n比如之前的小米汽车，因为我自己买的小米 yu7，所以比较关注这类的信息，但是我看到不是大家探讨优点和缺点或者分享技巧，而是全都在吵，各种吵，好像你不吵赢了你就不是人一样。\n还有最近的 iphone duo，好你就买不好就不买，评论里也是各种贬低。\n文章和视频标题起的就很戾气，上来就在制造矛盾。\n还有两性对立，没人出手管管吗？这样暴戾的网络环境对于心境不好的人或者未成年人会造成极大的负面影响，甚至会让人暴躁易怒、情绪不稳定。\n我现在都有点不想上网了，就没啥",
-    "metric": "87 回复",
-    "metric_value": 87,
+    "title": "刚在 x 上看到一个话题 你用的第一个代码编辑器是什么？",
+    "url": "https://www.v2ex.com/t/1263831",
+    "description": "看了一圈评论里都没看到 dreamweaver",
+    "metric": "129 回复",
+    "metric_value": 129,
     "extra": {
       "node": "问与答",
       "node_name": "qna",
-      "author": "sanshao124",
-      "last_touched": 1796962372
+      "author": "qwer666df",
+      "last_touched": 1797019094
     }
   },
   {
     "rank": 3,
-    "title": "年后招聘市场行情会好一点吗？",
-    "url": "https://www.v2ex.com/t/1263647",
-    "description": "国庆节前被裁员了，裁员后边玩边躺了一个多月到十一月中旬。 准备了下简历开始海投前端和全栈，投了半个月时间，每天二三十家，99% 都是未读，偶尔一两家看完简历直接礼貌婉拒。\n认真梳理了下自己的现状，即使现在有面试，我肯定也过不了。不是科班出身，做的都是些没有技术含量的普通工作，完全不知道有什么亮点能讲的。\n我也根本没有经历过正规的面试，之前的几份工作面试都特别简单，几年前面试时，面试官就问了 Vue 父子组件怎么传值，问了几个项目上的问题，全程不到 10 分钟，我就入职了。\n而且自从今年高强度使用 AI， Vue、React 那些底层原理甚至 API 都忘光了，只记得 Proxy 和 Fiber",
-    "metric": "57 回复",
-    "metric_value": 57,
+    "title": "上了 10 年班才发现 windows 可以快速复制绝对路径",
+    "url": "https://www.v2ex.com/t/1263801",
+    "description": "按住 shift+右键，右键菜单里面就会显示复制当前文件路径\n然后我分享给同事，公司阵阵牛逼声此起彼伏 XD\n不亚于前两年发现 win+v 的好用程度\n还有什么比较好用的小技巧大家可以分享一下",
+    "metric": "120 回复",
+    "metric_value": 120,
     "extra": {
-      "node": "职场话题",
-      "node_name": "career",
-      "author": "Orris",
-      "last_touched": 1796932699
+      "node": "程序员",
+      "node_name": "programmer",
+      "author": "PepperEgg",
+      "last_touched": 1797011268
     }
   },
   {
     "rank": 4,
-    "title": "三个年纪相仿的知名主播，却是截然不同的人生",
-    "url": "https://www.v2ex.com/t/1263617",
-    "description": "前几天在刷抖音直播，连续花了 3 下，刚好是 王自如 张继科 旭旭宝宝 这几个名人\n直播人数对应的是 3800  1 万+  和 10 万+\n我突然心血来潮搜他们的出生年份，发现都是 1988 1989。几乎同龄\n同样的年纪，却在 科普赛道  体育运动赛道  游戏赛道，拼出不同的人生\n以及他们的经济情况对应的是 负债 中产 A8\n有这么一瞬间，感觉人生就这么回事，大家都在不同的道路上寻找自己的意义，\n有的人少年得志意气风发却在对赌协议面前欠下巨债，有的人从小到大受到常人不能坚持的刻苦训练终得世界冠军，有的人却在游戏直播领域顺风顺水财富积累迅速\n又会觉得这个世界不真实，马斯克说了这个世界很可能是",
-    "metric": "55 回复",
-    "metric_value": 55,
-    "extra": {
-      "node": "随想",
-      "node_name": "random",
-      "author": "yunshangzhou",
-      "last_touched": 1796959254
-    }
-  },
-  {
-    "rank": 5,
-    "title": "不降薪找不到工作了吗？",
-    "url": "https://www.v2ex.com/t/1263776",
-    "description": "前一阵拒了杭州那个 AI 短剧公司 25k × 14 的 offer 之后，又聊了杭州一家做电商的公司，给的待遇更夸张，根本没法去。\n投了北京之外的城市（像杭州、广州），真的会发现这些地方连社保公积金都缴纳不满。北京过去所有的工资全都是按全额最高交，这块待遇属实是最好的，而且杭州和广州大小周感觉都很普遍。\n不过目前这些城市里，杭州可能还好，机会给我的感觉其实也不少，广州可能比较拉",
-    "metric": "52 回复",
-    "metric_value": 52,
-    "extra": {
-      "node": "问与答",
-      "node_name": "qna",
-      "author": "xqf1126",
-      "last_touched": 1796962029
-    }
-  },
-  {
-    "rank": 6,
-    "title": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
-    "url": "https://www.v2ex.com/t/1263679",
-    "description": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。\n后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。\n收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个过程个人体验下来比较繁琐复杂，电脑或者手机里的浏览器、电子书、播客，没有一种通用省心的方案来实现。最怕的是收集完之后就结束了，你也不会再去复习。这样下来，下次遇到同样的单词还是不认识。\n所以我做了「言巢」。在任意地方，比如浏览器，播客等地方，读到生词的时候，把词和那一整句话、出处一起存下来。复习时先看到的是原句，在句子",
-    "metric": "46 回复",
-    "metric_value": 46,
-    "extra": {
-      "node": "分享创造",
-      "node_name": "create",
-      "author": "birdplane",
-      "last_touched": 1796925459
-    }
-  },
-  {
-    "rank": 7,
-    "title": "买断的 1password 7 停止开发和维护了",
-    "url": "https://www.v2ex.com/t/1263659",
-    "description": "1password8 改成订阅制了，3.99 刀一个月简直想钱想疯了。\n你们都怎么处理的？ 继续用 1password7？ 订阅了 1password 8？迁移到 bitwarden？ 还是用别的？",
-    "metric": "45 回复",
-    "metric_value": 45,
-    "extra": {
-      "node": "问与答",
-      "node_name": "qna",
-      "author": "abcfyk",
-      "last_touched": 1796960981
-    }
-  },
-  {
-    "rank": 8,
-    "title": "Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android",
-    "url": "https://www.v2ex.com/t/1263766",
-    "description": "Orca 用 Git Worktree 隔离多个 AI Coding Agent 的思路很好，但它是 Electron 全家桶（内置 Monaco 编辑器、Chromium 浏览器、xterm.js 终端等），长期挂在后台内存和发热都比较吃力。我平时写代码还是习惯用自己的编辑器和浏览器，只想要一个够轻、够快、能管好多个 Agent 且手机随时能操控的原生工作台。\n所以我做了 Cove，MIT 开源，目前桌面端（macOS / Windows / Linux）和移动端（iOS / Android）都已经可用：\nGitHub：https://github.com/murongg/cove\n\n和 O",
-    "metric": "44 回复",
-    "metric_value": 44,
-    "extra": {
-      "node": "分享创造",
-      "node_name": "create",
-      "author": "murongxdb",
-      "last_touched": 1796962076
-    }
-  },
-  {
-    "rank": 9,
-    "title": "求助, 发现家里人在赌博该怎么办",
-    "url": "https://www.v2ex.com/t/1263817",
-    "description": "我一直知道他们在玩六合彩, 但据我所知一直金额不大;\n昨晚和我妈视频她偷偷告诉我, 今年我爸已经输了小几万了, 并且表示自己也输了快两万, 我才意识到这可能需要重视一下;\n我不理解的是, 年初的时候, 因为庄家被抓了, 我爸已经被帽子警告过一次了(手机都被收缴, 人也差点进去了), 现在居然还继续在赌;\n坐标是在东南沿海某小城\n现在不知道咋办, 佬们有什么办法?\n我想过让朋友装帽子吓唬一下? 貌似不是什么好办法",
-    "metric": "40 回复",
-    "metric_value": 40,
-    "extra": {
-      "node": "问与答",
-      "node_name": "qna",
-      "author": "cWNjYWkxMjIz",
-      "last_touched": 1796961436
-    }
-  },
-  {
-    "rank": 10,
     "title": "请教一下海归入职地方国企的问题",
     "url": "https://www.v2ex.com/t/1263834",
     "description": "请教这里的网友们一个回国工作的问题：\n\n我的基本情况：\n毕业后一直在澳洲工作，现在做 IT 金融相关的 senior 职位，走技术线，工作年入有个 27+W 澳元，比不了国内的人工智能年入百万，不过在澳洲也还可以，就是税相当肉疼。\n实际工作量非常轻松，平均每周的专注工作时间可能也就 4-6 个小时，当然还有一些推不开的会议，所以现状就是每天在岗大量划水，天天 vibe coding 自己的各种奇葩想法。\n国内工作邀约：\n我现在有个回国工作的邀请，山东某地市的国企单位，算是泛金融行业，给个类似 chief ai officer 之类的职位，其实也就是个吉祥物，这个国企聊过之后听起来距离大规模使用",
-    "metric": "39 回复",
-    "metric_value": 39,
+    "metric": "101 回复",
+    "metric_value": 101,
     "extra": {
       "node": "职场话题",
       "node_name": "career",
       "author": "ivivan",
-      "last_touched": 1796962211
+      "last_touched": 1797021829
+    }
+  },
+  {
+    "rank": 5,
+    "title": "求助, 发现家里人在赌博该怎么办",
+    "url": "https://www.v2ex.com/t/1263817",
+    "description": "我一直知道他们在玩六合彩, 但据我所知一直金额不大;\n昨晚和我妈视频她偷偷告诉我, 今年我爸已经输了小几万了, 并且表示自己也输了快两万, 我才意识到这可能需要重视一下;\n我不理解的是, 年初的时候, 因为庄家被抓了, 我爸已经被帽子警告过一次了(手机都被收缴, 人也差点进去了), 现在居然还继续在赌;\n坐标是在东南沿海某小城\n现在不知道咋办, 佬们有什么办法?\n我想过让朋友装帽子吓唬一下? 貌似不是什么好办法",
+    "metric": "96 回复",
+    "metric_value": 96,
+    "extra": {
+      "node": "问与答",
+      "node_name": "qna",
+      "author": "cWNjYWkxMjIz",
+      "last_touched": 1797002525
+    }
+  },
+  {
+    "rank": 6,
+    "title": "做一个 18 禁网站的核心挑战是什么？",
+    "url": "https://www.v2ex.com/t/1263861",
+    "description": "本人想做一个 18 禁网站 （人在境外）\n所以核心挑战是什么？\n前不久有个老哥做了一个 jav.hk，然后很快就关了\n是流量太大，成本太高？\n还是变现困难？\n还是他人在境内，所以不敢太高调？\n还是容易受到 ddos？\n大家能给点 insight 吗？谢谢",
+    "metric": "93 回复",
+    "metric_value": 93,
+    "extra": {
+      "node": "程序员",
+      "node_name": "programmer",
+      "author": "guiyumin",
+      "last_touched": 1797023697
+    }
+  },
+  {
+    "rank": 7,
+    "title": "Orca 很好，但它太重了，我做了轻量开源的原生 App「Cove」，无 WebView 套壳，支持原生 iOS 和 Android",
+    "url": "https://www.v2ex.com/t/1263766",
+    "description": "Orca 用 Git Worktree 隔离多个 AI Coding Agent 的思路很好，但它是 Electron 全家桶（内置 Monaco 编辑器、Chromium 浏览器、xterm.js 终端等），长期挂在后台内存和发热都比较吃力。我平时写代码还是习惯用自己的编辑器和浏览器，只想要一个够轻、够快、能管好多个 Agent 且手机随时能操控的原生工作台。\n所以我做了 Cove，MIT 开源，目前桌面端（macOS / Windows / Linux）和移动端（iOS / Android）都已经可用：\nGitHub：https://github.com/murongg/cove\n\n和 O",
+    "metric": "90 回复",
+    "metric_value": 90,
+    "extra": {
+      "node": "分享创造",
+      "node_name": "create",
+      "author": "murongxdb",
+      "last_touched": 1797000488
+    }
+  },
+  {
+    "rank": 8,
+    "title": "不降薪找不到工作了吗？",
+    "url": "https://www.v2ex.com/t/1263776",
+    "description": "前一阵拒了杭州那个 AI 短剧公司 25k × 14 的 offer 之后，又聊了杭州一家做电商的公司，给的待遇更夸张，根本没法去。\n投了北京之外的城市（像杭州、广州），真的会发现这些地方连社保公积金都缴纳不满。北京过去所有的工资全都是按全额最高交，这块待遇属实是最好的，而且杭州和广州大小周感觉都很普遍。\n不过目前这些城市里，杭州可能还好，机会给我的感觉其实也不少，广州可能比较拉",
+    "metric": "83 回复",
+    "metric_value": 83,
+    "extra": {
+      "node": "问与答",
+      "node_name": "qna",
+      "author": "xqf1126",
+      "last_touched": 1797008334
     }
   }
 ]
