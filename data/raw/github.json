@@ -4,25 +4,25 @@
     "title": "mksglu / context-mode",
     "url": "https://github.com/mksglu/context-mode",
     "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "metric": "★ 37,340",
+    "metric": "★ 37,996",
     "extra": {
       "language": "JavaScript",
-      "stars": "37,340",
-      "forks": "2,512",
-      "stars_today": "1,273 stars today"
+      "stars": "37,996",
+      "forks": "2,762",
+      "stars_today": "1,274 stars today"
     }
   },
   {
     "rank": 2,
-    "title": "cloudflare / security-audit-skill",
-    "url": "https://github.com/cloudflare/security-audit-skill",
-    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-    "metric": "★ 85,794",
+    "title": "zed-industries / gpui",
+    "url": "https://github.com/zed-industries/gpui",
+    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "metric": "★ 6,054",
     "extra": {
-      "language": "JavaScript",
-      "stars": "85,794",
-      "forks": "5,948",
-      "stars_today": "1,418 stars today"
+      "language": "Rust",
+      "stars": "6,054",
+      "forks": "591",
+      "stars_today": "649 stars today"
     }
   },
   {
@@ -30,90 +30,90 @@
     "title": "langbot-app / LangBot",
     "url": "https://github.com/langbot-app/LangBot",
     "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-    "metric": "★ 23,488",
+    "metric": "★ 23,988",
     "extra": {
       "language": "Python",
-      "stars": "23,488",
-      "forks": "2,284",
-      "stars_today": "926 stars today"
+      "stars": "23,988",
+      "forks": "2,555",
+      "stars_today": "927 stars today"
     }
   },
   {
     "rank": 4,
-    "title": "koala73 / worldmonitor",
-    "url": "https://github.com/koala73/worldmonitor",
-    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-    "metric": "★ 93,193",
+    "title": "BaaRai / ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "metric": "★ 39,347",
     "extra": {
-      "language": "TypeScript",
-      "stars": "93,193",
-      "forks": "14,655",
-      "stars_today": "608 stars today"
+      "language": "Go",
+      "stars": "39,347",
+      "forks": "14,389",
+      "stars_today": "1,090 stars today"
     }
   },
   {
     "rank": 5,
-    "title": "KKKKhazix / khazix-skills",
-    "url": "https://github.com/KKKKhazix/khazix-skills",
-    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-    "metric": "★ 23,624",
+    "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "description": "",
+    "metric": "★ 2,203",
     "extra": {
-      "language": "Python",
-      "stars": "23,624",
-      "forks": "2,524",
-      "stars_today": "321 stars today"
+      "language": "Lua",
+      "stars": "2,203",
+      "forks": "913",
+      "stars_today": "108 stars today"
     }
   },
   {
     "rank": 6,
-    "title": "hindsightai / hindsight",
-    "url": "https://github.com/hindsightai/hindsight",
-    "description": "Hindsight: Agent Memory That Learns",
-    "metric": "★ 71,152",
+    "title": "cloudflare / security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "metric": "★ 86,351",
     "extra": {
-      "language": "Python",
-      "stars": "71,152",
-      "forks": "8,805",
-      "stars_today": "1,059 stars today"
+      "language": "JavaScript",
+      "stars": "86,351",
+      "forks": "6,270",
+      "stars_today": "1,416 stars today"
     }
   },
   {
     "rank": 7,
-    "title": "forcedotcom / sf-skills",
-    "url": "https://github.com/forcedotcom/sf-skills",
-    "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-    "metric": "★ 1,575",
+    "title": "koala73 / worldmonitor",
+    "url": "https://github.com/koala73/worldmonitor",
+    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "metric": "★ 93,590",
     "extra": {
-      "language": "Python",
-      "stars": "1,575",
-      "forks": "602",
-      "stars_today": "143 stars today"
+      "language": "TypeScript",
+      "stars": "93,590",
+      "forks": "14,896",
+      "stars_today": "607 stars today"
     }
   },
   {
     "rank": 8,
-    "title": "MiniMax-AI / minimax-code",
-    "url": "https://github.com/MiniMax-AI/minimax-code",
-    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-    "metric": "★ 3,448",
+    "title": "CopilotKit / OpenBot",
+    "url": "https://github.com/CopilotKit/OpenBot",
+    "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+    "metric": "★ 15,555",
     "extra": {
       "language": "TypeScript",
-      "stars": "3,448",
-      "forks": "541",
-      "stars_today": "263 stars today"
+      "stars": "15,555",
+      "forks": "2,240",
+      "stars_today": "229 stars today"
     }
   },
   {
     "rank": 9,
-    "title": "MervinPraison / PraisonAI",
-    "url": "https://github.com/MervinPraison/PraisonAI",
-    "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-    "metric": "★ 10,119",
+    "title": "NousResearch / hermes-agent",
+    "url": "https://github.com/NousResearch/hermes-agent",
+    "description": "The agent that grows with you",
+    "metric": "★ 271,169",
     "extra": {
       "language": "Python",
-      "stars": "10,119",
-      "forks": "1,793",
-      "stars_today": "203 stars today"
+      "stars": "271,169",
+      "forks": "62,202",
+      "stars_today": "342 stars today"
     }
   },
   {
@@ -121,12 +121,12 @@
     "title": "DietrichGebert / ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "metric": "★ 209,895",
+    "metric": "★ 210,724",
     "extra": {
       "language": "JavaScript",
-      "stars": "209,895",
-      "forks": "12,298",
-      "stars_today": "1,110 stars today"
+      "stars": "210,724",
+      "forks": "12,622",
+      "stars_today": "1,109 stars today"
     }
   },
   {
@@ -134,64 +134,25 @@
     "title": "weave-os / router",
     "url": "https://github.com/weave-os/router",
     "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-    "metric": "★ 6,128",
+    "metric": "★ 6,331",
     "extra": {
       "language": "Go",
-      "stars": "6,128",
-      "forks": "311",
+      "stars": "6,331",
+      "forks": "509",
       "stars_today": "293 stars today"
     }
   },
   {
     "rank": 12,
-    "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
-    "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "description": "",
-    "metric": "★ 2,135",
+    "title": "twobirdsfly / Hentai-Park",
+    "url": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "metric": "★ 9,970",
     "extra": {
-      "language": "Lua",
-      "stars": "2,135",
-      "forks": "649",
-      "stars_today": "108 stars today"
-    }
-  },
-  {
-    "rank": 13,
-    "title": "XiaomingX / ai-money-maker-handbook",
-    "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-    "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-    "metric": "★ 12,449",
-    "extra": {
-      "language": "CSS",
-      "stars": "12,449",
-      "forks": "1,204",
-      "stars_today": "710 stars today"
-    }
-  },
-  {
-    "rank": 14,
-    "title": "zed-industries / gpui",
-    "url": "https://github.com/zed-industries/gpui",
-    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-    "metric": "★ 5,670",
-    "extra": {
-      "language": "Rust",
-      "stars": "5,670",
-      "forks": "319",
-      "stars_today": "648 stars today"
-    }
-  },
-  {
-    "rank": 15,
-    "title": "xtool-org / xtool",
-    "url": "https://github.com/xtool-org/xtool",
-    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-    "metric": "★ 17,676",
-    "extra": {
-      "language": "Swift",
-      "stars": "17,676",
-      "forks": "1,243",
-      "stars_today": "512 stars today"
+      "language": "TypeScript",
+      "stars": "9,970",
+      "forks": "1,262",
+      "stars_today": "1,618 stars today"
     }
   }
 ]
