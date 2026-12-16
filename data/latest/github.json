@@ -1,6 +1,6 @@
 {
   "source": "github",
-  "updated_at": "2026-12-16T13:42:24+00:00",
+  "updated_at": "2026-12-16T22:07:31+00:00",
   "count": 12,
   "items": [
     {
@@ -8,11 +8,11 @@
       "title": "openai / plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
-      "metric": "★ 9,576",
+      "metric": "★ 10,004",
       "extra": {
         "language": "JavaScript",
-        "stars": "9,576",
-        "forks": "1,229",
+        "stars": "10,004",
+        "forks": "1,257",
         "stars_today": "621 stars today"
       }
     },
@@ -21,11 +21,11 @@
       "title": "danieldaeschle / rusty-teams",
       "url": "https://github.com/danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
-      "metric": "★ 2,299",
+      "metric": "★ 2,551",
       "extra": {
         "language": "Rust",
-        "stars": "2,299",
-        "forks": "268",
+        "stars": "2,551",
+        "forks": "291",
         "stars_today": "830 stars today"
       }
     },
@@ -34,11 +34,11 @@
       "title": "heygen-com / hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "metric": "★ 107,913",
+      "metric": "★ 108,447",
       "extra": {
         "language": "TypeScript",
-        "stars": "107,913",
-        "forks": "10,163",
+        "stars": "108,447",
+        "forks": "10,211",
         "stars_today": "2,126 stars today"
       }
     },
@@ -47,12 +47,12 @@
       "title": "shanraisshan / claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "metric": "★ 70,779",
+      "metric": "★ 71,191",
       "extra": {
         "language": "HTML",
-        "stars": "70,779",
-        "forks": "6,998",
-        "stars_today": "160 stars today"
+        "stars": "71,191",
+        "forks": "7,015",
+        "stars_today": "899 stars today"
       }
     },
     {
@@ -60,11 +60,11 @@
       "title": "mattpocock / skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "metric": "★ 349,093",
+      "metric": "★ 349,502",
       "extra": {
         "language": "Shell",
-        "stars": "349,093",
-        "forks": "29,654",
+        "stars": "349,502",
+        "forks": "29,680",
         "stars_today": "1,313 stars today"
       }
     },
@@ -73,11 +73,11 @@
       "title": "BitterSecurity / Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
-      "metric": "★ 17,289",
+      "metric": "★ 17,782",
       "extra": {
         "language": "Python",
-        "stars": "17,289",
-        "forks": "3,061",
+        "stars": "17,782",
+        "forks": "3,123",
         "stars_today": "2,615 stars today"
       }
     },
@@ -86,11 +86,11 @@
       "title": "Zaneris / passenger",
       "url": "https://github.com/Zaneris/passenger",
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "metric": "★ 1,708",
+      "metric": "★ 1,856",
       "extra": {
         "language": "C#",
-        "stars": "1,708",
-        "forks": "125",
+        "stars": "1,856",
+        "forks": "134",
         "stars_today": "521 stars today"
       }
     },
@@ -99,11 +99,11 @@
       "title": "horizon-rust / horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
-      "metric": "★ 14,537",
+      "metric": "★ 14,770",
       "extra": {
         "language": "Rust",
-        "stars": "14,537",
-        "forks": "2,585",
+        "stars": "14,770",
+        "forks": "2,602",
         "stars_today": "1,040 stars today"
       }
     },
@@ -112,11 +112,11 @@
       "title": "jamwithai / production-agentic-rag-course",
       "url": "https://github.com/jamwithai/production-agentic-rag-course",
       "description": "",
-      "metric": "★ 10,719",
+      "metric": "★ 10,861",
       "extra": {
         "language": "Python",
-        "stars": "10,719",
-        "forks": "2,336",
+        "stars": "10,861",
+        "forks": "2,350",
         "stars_today": "170 stars today"
       }
     },
@@ -125,11 +125,11 @@
       "title": "vllm-project / vllm-ascend",
       "url": "https://github.com/vllm-project/vllm-ascend",
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "metric": "★ 3,308",
+      "metric": "★ 3,345",
       "extra": {
         "language": "Python",
-        "stars": "3,308",
-        "forks": "3,050",
+        "stars": "3,345",
+        "forks": "3,054",
         "stars_today": "6 stars today"
       }
     },
@@ -138,11 +138,11 @@
       "title": "aquasecurity / trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "metric": "★ 40,329",
+      "metric": "★ 40,453",
       "extra": {
         "language": "Go",
-        "stars": "40,329",
-        "forks": "1,052",
+        "stars": "40,453",
+        "forks": "1,061",
         "stars_today": "77 stars today"
       }
     },
@@ -151,12 +151,12 @@
       "title": "gofiber / fiber",
       "url": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
-      "metric": "★ 40,508",
+      "metric": "★ 40,642",
       "extra": {
         "language": "Go",
-        "stars": "40,508",
-        "forks": "2,291",
-        "stars_today": "27 stars today"
+        "stars": "40,642",
+        "forks": "2,294",
+        "stars_today": "124 stars today"
       }
     }
   ]
