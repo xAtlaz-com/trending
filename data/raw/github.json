@@ -1,145 +1,171 @@
 [
   {
     "rank": 1,
-    "title": "openai / plugins",
-    "url": "https://github.com/openai/plugins",
-    "description": "OpenAI Plugins",
-    "metric": "★ 11,435",
-    "extra": {
-      "language": "JavaScript",
-      "stars": "11,435",
-      "forks": "1,347",
-      "stars_today": "1,248 stars today"
-    }
-  },
-  {
-    "rank": 2,
     "title": "mattpocock / skills",
     "url": "https://github.com/mattpocock/skills",
     "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "metric": "★ 351,072",
+    "metric": "★ 351,404",
     "extra": {
       "language": "Shell",
-      "stars": "351,072",
-      "forks": "29,763",
+      "stars": "351,404",
+      "forks": "29,792",
       "stars_today": "1,347 stars today"
     }
   },
   {
-    "rank": 3,
-    "title": "shanraisshan / claude-code-best-practice",
-    "url": "https://github.com/shanraisshan/claude-code-best-practice",
-    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-    "metric": "★ 72,715",
+    "rank": 2,
+    "title": "Leonxlnx / cinetic",
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "metric": "★ 3,240",
     "extra": {
-      "language": "HTML",
-      "stars": "72,715",
-      "forks": "7,106",
-      "stars_today": "1,265 stars today"
+      "language": "TypeScript",
+      "stars": "3,240",
+      "forks": "231",
+      "stars_today": "812 stars today"
+    }
+  },
+  {
+    "rank": 3,
+    "title": "openai / plugins",
+    "url": "https://github.com/openai/plugins",
+    "description": "OpenAI Plugins",
+    "metric": "★ 11,767",
+    "extra": {
+      "language": "JavaScript",
+      "stars": "11,767",
+      "forks": "1,388",
+      "stars_today": "1,248 stars today"
     }
   },
   {
     "rank": 4,
-    "title": "google-gemini / gemini-skills",
-    "url": "https://github.com/google-gemini/gemini-skills",
-    "description": "Skills for the Gemini API, SDK and model/agent interactions",
-    "metric": "★ 6,106",
+    "title": "php / php-src",
+    "url": "https://github.com/php/php-src",
+    "description": "The PHP Interpreter",
+    "metric": "★ 41,931",
     "extra": {
-      "language": "Python",
-      "stars": "6,106",
-      "forks": "650",
-      "stars_today": "265 stars today"
+      "language": "C",
+      "stars": "41,931",
+      "forks": "8,562",
+      "stars_today": "17 stars today"
     }
   },
   {
     "rank": 5,
-    "title": "danieldaeschle / rusty-teams",
-    "url": "https://github.com/danieldaeschle/rusty-teams",
-    "description": "A fast, native Microsoft Teams chat client.",
-    "metric": "★ 3,101",
+    "title": "google-gemini / gemini-skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "metric": "★ 6,310",
     "extra": {
-      "language": "Rust",
-      "stars": "3,101",
-      "forks": "330",
-      "stars_today": "670 stars today"
+      "language": "Python",
+      "stars": "6,310",
+      "forks": "660",
+      "stars_today": "265 stars today"
     }
   },
   {
     "rank": 6,
-    "title": "gofiber / fiber",
-    "url": "https://github.com/gofiber/fiber",
-    "description": "⚡️ Express inspired web framework written in Go",
-    "metric": "★ 41,015",
-    "extra": {
-      "language": "Go",
-      "stars": "41,015",
-      "forks": "2,251",
-      "stars_today": "385 stars today"
-    }
-  },
-  {
-    "rank": 7,
     "title": "commaai / openpilot",
     "url": "https://github.com/commaai/openpilot",
     "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "metric": "★ 65,447",
+    "metric": "★ 65,611",
     "extra": {
       "language": "Python",
-      "stars": "65,447",
-      "forks": "11,585",
+      "stars": "65,611",
+      "forks": "11,601",
       "stars_today": "218 stars today"
     }
   },
   {
-    "rank": 8,
-    "title": "aquasecurity / trivy",
-    "url": "https://github.com/aquasecurity/trivy",
-    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-    "metric": "★ 40,873",
+    "rank": 7,
+    "title": "shanraisshan / claude-code-best-practice",
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "metric": "★ 73,033",
     "extra": {
-      "language": "Go",
-      "stars": "40,873",
-      "forks": "1,083",
-      "stars_today": "369 stars today"
+      "language": "HTML",
+      "stars": "73,033",
+      "forks": "7,121",
+      "stars_today": "1,265 stars today"
+    }
+  },
+  {
+    "rank": 8,
+    "title": "obra / superpowers",
+    "url": "https://github.com/obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "metric": "★ 340,095",
+    "extra": {
+      "language": "Shell",
+      "stars": "340,095",
+      "forks": "30,278",
+      "stars_today": "571 stars today"
     }
   },
   {
     "rank": 9,
-    "title": "Zaneris / passenger",
-    "url": "https://github.com/Zaneris/passenger",
-    "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-    "metric": "★ 2,195",
+    "title": "unitycatalog / unitycatalog",
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "metric": "★ 3,785",
     "extra": {
-      "language": "C#",
-      "stars": "2,195",
-      "forks": "154",
-      "stars_today": "386 stars today"
+      "language": "Java",
+      "stars": "3,785",
+      "forks": "742",
+      "stars_today": "137 stars today"
     }
   },
   {
     "rank": 10,
-    "title": "BitterSecurity / Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "description": "Autonomous Hacking Agent for Red Team",
-    "metric": "★ 19,346",
+    "title": "fastrepl / anarlog",
+    "url": "https://github.com/fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "metric": "★ 10,212",
     "extra": {
-      "language": "Python",
-      "stars": "19,346",
-      "forks": "3,261",
-      "stars_today": "1,419 stars today"
+      "language": "Rust",
+      "stars": "10,212",
+      "forks": "873",
+      "stars_today": "16 stars today"
     }
   },
   {
     "rank": 11,
-    "title": "obra / superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "description": "An agentic skills framework & software development methodology that works.",
-    "metric": "★ 339,898",
+    "title": "aquasecurity / trivy",
+    "url": "https://github.com/aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "metric": "★ 40,967",
     "extra": {
-      "language": "Shell",
-      "stars": "339,898",
-      "forks": "30,263",
-      "stars_today": "571 stars today"
+      "language": "Go",
+      "stars": "40,967",
+      "forks": "1,085",
+      "stars_today": "369 stars today"
+    }
+  },
+  {
+    "rank": 12,
+    "title": "vllm-project / vllm-ascend",
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "metric": "★ 3,462",
+    "extra": {
+      "language": "Python",
+      "stars": "3,462",
+      "forks": "3,079",
+      "stars_today": "136 stars today"
+    }
+  },
+  {
+    "rank": 13,
+    "title": "NVIDIA / physicsnemo",
+    "url": "https://github.com/NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "metric": "★ 3,630",
+    "extra": {
+      "language": "Python",
+      "stars": "3,630",
+      "forks": "885",
+      "stars_today": "37 stars today"
     }
   }
 ]
