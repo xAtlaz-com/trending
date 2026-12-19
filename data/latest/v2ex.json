@@ -1,6 +1,6 @@
 {
   "source": "v2ex",
-  "updated_at": "2026-12-19T20:06:46+00:00",
+  "updated_at": "2026-12-19T23:20:15+00:00",
   "count": 10,
   "items": [
     {
@@ -89,6 +89,20 @@
     },
     {
       "rank": 7,
+      "title": "大家跑本地模型吗？",
+      "url": "https://www.v2ex.com/t/1265956",
+      "description": "都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？",
+      "metric": "27 回复",
+      "metric_value": 27,
+      "extra": {
+        "node": "Local LLM",
+        "node_name": "localllm",
+        "author": "kevinreadonly",
+        "last_touched": 1797711018
+      }
+    },
+    {
+      "rank": 8,
       "title": "你们的 Claude 日常够用嘛",
       "url": "https://www.v2ex.com/t/1265863",
       "description": "自从开通了 Claude、发现经常不够用啊、每天都在等额度恢复\nAccounts:\n  1  xxx@xxx.com   ACTIVE   · Max 5x\n     ├ 5h:    ───────────────────────────┃──   0%\n     ├ 7d:    ━━━━━━━━━━━━━━━━━━━━━━━━━━━┃━━ 100%   resets Dec 22 21:00  in 3d 9h\n     └ Fable: ───────────────────────────┃──   0%   resets Dec 22 21:00  in 3d 9h\n\n  2  x",
@@ -99,20 +113,6 @@
         "node_name": "claude",
         "author": "arkeon",
         "last_touched": 1797686910
-      }
-    },
-    {
-      "rank": 8,
-      "title": "大家跑本地模型吗？",
-      "url": "https://www.v2ex.com/t/1265956",
-      "description": "都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？",
-      "metric": "26 回复",
-      "metric_value": 26,
-      "extra": {
-        "node": "Local LLM",
-        "node_name": "localllm",
-        "author": "kevinreadonly",
-        "last_touched": 1797706444
       }
     },
     {
