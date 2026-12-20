@@ -1,6 +1,6 @@
 {
   "source": "github",
-  "updated_at": "2026-12-19T23:20:15+00:00",
+  "updated_at": "2026-12-20T02:12:42+00:00",
   "count": 14,
   "items": [
     {
@@ -8,12 +8,12 @@
       "title": "google / GNM",
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "metric": "★ 2,899",
+      "metric": "★ 3,008",
       "extra": {
         "language": "Python",
-        "stars": "2,899",
-        "forks": "280",
-        "stars_today": "329 stars today"
+        "stars": "3,008",
+        "forks": "289",
+        "stars_today": "351 stars today"
       }
     },
     {
@@ -21,11 +21,11 @@
       "title": "Leonxlnx / cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "metric": "★ 5,249",
+      "metric": "★ 5,385",
       "extra": {
         "language": "TypeScript",
-        "stars": "5,249",
-        "forks": "335",
+        "stars": "5,385",
+        "forks": "342",
         "stars_today": "1,319 stars today"
       }
     },
@@ -34,12 +34,12 @@
       "title": "sickn33 / agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "metric": "★ 52,126",
+      "metric": "★ 52,189",
       "extra": {
         "language": "Python",
-        "stars": "52,126",
-        "forks": "7,594",
-        "stars_today": "83 stars today"
+        "stars": "52,189",
+        "forks": "7,598",
+        "stars_today": "91 stars today"
       }
     },
     {
@@ -47,12 +47,12 @@
       "title": "HiveForensics-AI / knolo-core",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "metric": "★ 440",
+      "metric": "★ 480",
       "extra": {
         "language": "JavaScript",
-        "stars": "440",
-        "forks": "269",
-        "stars_today": "12 stars today"
+        "stars": "480",
+        "forks": "275",
+        "stars_today": "21 stars today"
       }
     },
     {
@@ -60,11 +60,11 @@
       "title": "mattpocock / skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "metric": "★ 353,025",
+      "metric": "★ 353,102",
       "extra": {
         "language": "Shell",
-        "stars": "353,025",
-        "forks": "29,929",
+        "stars": "353,102",
+        "forks": "29,931",
         "stars_today": "1,170 stars today"
       }
     },
@@ -73,12 +73,12 @@
       "title": "commaai / openpilot",
       "url": "https://github.com/commaai/openpilot",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "metric": "★ 66,187",
+      "metric": "★ 66,218",
       "extra": {
         "language": "Python",
-        "stars": "66,187",
-        "forks": "11,635",
-        "stars_today": "383 stars today"
+        "stars": "66,218",
+        "forks": "11,641",
+        "stars_today": "382 stars today"
       }
     },
     {
@@ -86,12 +86,12 @@
       "title": "fastrepl / anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "metric": "★ 11,069",
+      "metric": "★ 11,125",
       "extra": {
         "language": "Rust",
-        "stars": "11,069",
-        "forks": "903",
-        "stars_today": "598 stars today"
+        "stars": "11,125",
+        "forks": "907",
+        "stars_today": "595 stars today"
       }
     },
     {
@@ -99,12 +99,12 @@
       "title": "NVIDIA / physicsnemo",
       "url": "https://github.com/NVIDIA/physicsnemo",
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "metric": "★ 4,110",
+      "metric": "★ 4,143",
       "extra": {
         "language": "Python",
-        "stars": "4,110",
-        "forks": "907",
-        "stars_today": "305 stars today"
+        "stars": "4,143",
+        "forks": "908",
+        "stars_today": "304 stars today"
       }
     },
     {
@@ -112,12 +112,12 @@
       "title": "antirez / ds4",
       "url": "https://github.com/antirez/ds4",
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "metric": "★ 24,846",
+      "metric": "★ 24,877",
       "extra": {
         "language": "C",
-        "stars": "24,846",
-        "forks": "2,447",
-        "stars_today": "95 stars today"
+        "stars": "24,877",
+        "forks": "2,448",
+        "stars_today": "77 stars today"
       }
     },
     {
@@ -125,12 +125,12 @@
       "title": "0x4m4 / hexstrike-ai",
       "url": "https://github.com/0x4m4/hexstrike-ai",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "metric": "★ 15,711",
+      "metric": "★ 15,780",
       "extra": {
         "language": "Python",
-        "stars": "15,711",
-        "forks": "3,261",
-        "stars_today": "334 stars today"
+        "stars": "15,780",
+        "forks": "3,272",
+        "stars_today": "299 stars today"
       }
     },
     {
@@ -138,12 +138,12 @@
       "title": "seemoo-lab / openhaystack",
       "url": "https://github.com/seemoo-lab/openhaystack",
       "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
-      "metric": "★ 14,934",
+      "metric": "★ 14,982",
       "extra": {
         "language": "Swift",
-        "stars": "14,934",
-        "forks": "751",
-        "stars_today": "189 stars today"
+        "stars": "14,982",
+        "forks": "753",
+        "stars_today": "128 stars today"
       }
     },
     {
@@ -151,12 +151,12 @@
       "title": "immich-app / immich",
       "url": "https://github.com/immich-app/immich",
       "description": "High performance self-hosted photo and video management solution.",
-      "metric": "★ 122,288",
+      "metric": "★ 122,352",
       "extra": {
         "language": "TypeScript",
-        "stars": "122,288",
-        "forks": "7,955",
-        "stars_today": "197 stars today"
+        "stars": "122,352",
+        "forks": "7,958",
+        "stars_today": "165 stars today"
       }
     },
     {
@@ -164,11 +164,11 @@
       "title": "google-gemini / gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "metric": "★ 7,067",
+      "metric": "★ 7,130",
       "extra": {
         "language": "Python",
-        "stars": "7,067",
-        "forks": "715",
+        "stars": "7,130",
+        "forks": "719",
         "stars_today": "464 stars today"
       }
     },
@@ -177,12 +177,12 @@
       "title": "HKUDS / Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "metric": "★ 40,671",
+      "metric": "★ 40,740",
       "extra": {
         "language": "Python",
-        "stars": "40,671",
-        "forks": "6,568",
-        "stars_today": "241 stars today"
+        "stars": "40,740",
+        "forks": "6,573",
+        "stars_today": "78 stars today"
       }
     }
   ]

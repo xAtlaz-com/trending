@@ -1,6 +1,6 @@
 {
   "source": "v2ex",
-  "updated_at": "2026-12-19T23:20:15+00:00",
+  "updated_at": "2026-12-20T02:12:42+00:00",
   "count": 10,
   "items": [
     {
@@ -22,13 +22,13 @@
       "title": "NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端",
       "url": "https://www.v2ex.com/t/1265858",
       "description": "NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。\n那么我们是怎么做到既要跨平台，又要真原生的呢？\n答案当然是用每个平台的原生技术栈分别写一遍啦（笑）。\nmacOS 版用 Swift 和 AppKit，Windows 版用 C++ 和 WinUI 3。界面上也尽量贴合各自系统的设计规范，不强求所有平台长得一模一样；各平台共用的核心逻辑则统一用 Rust 实现。\n除了界面，我们也尽量接入了各平台的系统特性：macOS 上支持系统级 AutoFill，以及",
-      "metric": "40 回复",
-      "metric_value": 40,
+      "metric": "41 回复",
+      "metric_value": 41,
       "extra": {
         "node": "分享创造",
         "node_name": "create",
         "author": "hronro",
-        "last_touched": 1797704034
+        "last_touched": 1797707634
       }
     },
     {
@@ -36,13 +36,13 @@
       "title": "工作困境，该何去何从(二)",
       "url": "https://www.v2ex.com/t/1265869",
       "description": "坐标南方十八线小城市，软件行业，有房贷。在完全没有准备很仓促的情况下，我决定还是想走人。\n原因很复杂，也很简单：受不了这个环境了。每天上班/下班的休息时间，总是很担心会被群里的领导和老板 at，总是很担心会遭到领导和老板的批评和肆意骂人(真的是肆意骂人，国骂那种)。原因当然是某些方面和工作没有做到位让他们不满意。但是目前真的让我感觉身心俱疲。\n我性格上比较软比较敏感，说白了就是有点玻璃心。我这段时间的感觉是，宁愿去工厂打螺丝也不愿再呆在这里(当然了，工厂的小领导可能骂人更凶)。\n下一家去哪想好了吗？ 不，完全没有，小城市注定了这个行业的岗位很少，再加上现在 ai 冲击只会更难找。我算了算现在的",
-      "metric": "37 回复",
-      "metric_value": 37,
+      "metric": "38 回复",
+      "metric_value": 38,
       "extra": {
         "node": "职场话题",
         "node_name": "career",
         "author": "seedhk",
-        "last_touched": 1797406433
+        "last_touched": 1797487536
       }
     },
     {
@@ -64,41 +64,41 @@
       "title": "尊界 V800 S800 等召回",
       "url": "https://www.v2ex.com/t/1265929",
       "description": "今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标",
-      "metric": "30 回复",
-      "metric_value": 30,
+      "metric": "33 回复",
+      "metric_value": 33,
       "extra": {
         "node": "汽车",
         "node_name": "car",
         "author": "NewExist",
-        "last_touched": 1797700158
+        "last_touched": 1797710958
       }
     },
     {
       "rank": 6,
+      "title": "大家跑本地模型吗？",
+      "url": "https://www.v2ex.com/t/1265956",
+      "description": "都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？",
+      "metric": "30 回复",
+      "metric_value": 30,
+      "extra": {
+        "node": "Local LLM",
+        "node_name": "localllm",
+        "author": "kevinreadonly",
+        "last_touched": 1797718218
+      }
+    },
+    {
+      "rank": 7,
       "title": "参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃",
       "url": "https://www.v2ex.com/t/1265867",
       "description": "快去尝鲜,有修改意见也可以留言\nhttps://v2-theme.yuy1n.io/t/liquid-glass",
-      "metric": "29 回复",
-      "metric_value": 29,
+      "metric": "30 回复",
+      "metric_value": 30,
       "extra": {
         "node": "分享创造",
         "node_name": "create",
         "author": "crocoBaby",
         "last_touched": 1797702902
-      }
-    },
-    {
-      "rank": 7,
-      "title": "大家跑本地模型吗？",
-      "url": "https://www.v2ex.com/t/1265956",
-      "description": "都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？",
-      "metric": "27 回复",
-      "metric_value": 27,
-      "extra": {
-        "node": "Local LLM",
-        "node_name": "localllm",
-        "author": "kevinreadonly",
-        "last_touched": 1797711018
       }
     },
     {
@@ -120,13 +120,13 @@
       "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
       "url": "https://www.v2ex.com/t/1265904",
       "description": "",
-      "metric": "23 回复",
-      "metric_value": 23,
+      "metric": "25 回复",
+      "metric_value": 25,
       "extra": {
         "node": "Claude",
         "node_name": "claude",
         "author": "dylanyht",
-        "last_touched": 1797699231
+        "last_touched": 1797706431
       }
     },
     {
@@ -134,13 +134,13 @@
       "title": "AlDente 限制充电上限，在 2026 是否仍然有使用价值",
       "url": "https://www.v2ex.com/t/1265912",
       "description": "仅仅从电池健康角度，锂电池最理想 SOC 应该是 50%附近，而不是 20%~80%这个宽幅区间\n类比电动汽车，我的特斯拉限额最低是 50%的而不是 80%\n苹果虽然今年开放了限制，但 80%还是太高了，不够极致\n笔记本对于基本不怎么出门，长时间插电使用的，就像电车不怎么跑高速，自己有家桩，天天晚上能插上电\n日常使用完全可以追求最合适的 SoC，有临时外出需求人工处理即可，把选择权握在自己手上\n所以我认为 AlDente 它仍然有使用价值",
-      "metric": "21 回复",
-      "metric_value": 21,
+      "metric": "22 回复",
+      "metric_value": 22,
       "extra": {
         "node": "Apple",
         "node_name": "apple",
         "author": "haoyh1",
-        "last_touched": 1797710096
+        "last_touched": 1797713696
       }
     }
   ]
