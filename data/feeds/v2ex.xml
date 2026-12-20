@@ -4,112 +4,95 @@
 <title>Trending Pages — V2EX</title>
 <link>https://xatlaz-com.github.io/trending/#v2ex</link>
 <description>V2EX, refreshed every 30 minutes.</description>
-<lastBuildDate>Sun, 20 Dec 2026 02:12:42 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 08:39:15 +0000</lastBuildDate>
 <atom:link href="https://xatlaz-com.github.io/trending/#v2ex" rel="self" type="application/rss+xml" />
-<item>
-<title>[求助] 先接受保底 Offer，还是继续等机会</title>
-<link>https://www.v2ex.com/t/1265894</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265894</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#1 | 54 回复 | 被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~
-个人情况：
-
-30 岁不到，硕士，4 年不到的开发经验。
-有国内互联网和外企工作经历，上一份年包 35 万左右。
-经济上暂时没有太大压力，还能支撑几个月。
-
-目前的 Offer：
-
-上海某上市公司，年包略微上涨。
-偏内部业务系统开发，和之前的业务方向关联不大。
-有一定加班，公司平台和技术方向都比较一般。
-
-倒不是有什么特别不能接受的地方，只是除了薪资和结束失业状态，确实找不到特别想去的理由。
-其他机会：
-目前还有比较想去的外企在走流程，但能不能发 Offer、什么时候发都不确</description>
-</item>
-<item>
-<title>NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端</title>
-<link>https://www.v2ex.com/t/1265858</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265858</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#2 | 41 回复 | NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。
-那么我们是怎么做到既要跨平台，又要真原生的呢？
-答案当然是用每个平台的原生技术栈分别写一遍啦（笑）。
-macOS 版用 Swift 和 AppKit，Windows 版用 C++ 和 WinUI 3。界面上也尽量贴合各自系统的设计规范，不强求所有平台长得一模一样；各平台共用的核心逻辑则统一用 Rust 实现。
-除了界面，我们也尽量接入了各平台的系统特性：macO</description>
-</item>
-<item>
-<title>工作困境，该何去何从(二)</title>
-<link>https://www.v2ex.com/t/1265869</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265869</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#3 | 38 回复 | 坐标南方十八线小城市，软件行业，有房贷。在完全没有准备很仓促的情况下，我决定还是想走人。
-原因很复杂，也很简单：受不了这个环境了。每天上班/下班的休息时间，总是很担心会被群里的领导和老板 at，总是很担心会遭到领导和老板的批评和肆意骂人(真的是肆意骂人，国骂那种)。原因当然是某些方面和工作没有做到位让他们不满意。但是目前真的让我感觉身心俱疲。
-我性格上比较软比较敏感，说白了就是有点玻璃心。我这段时间的感觉是，宁愿去工厂打螺丝也不愿再呆在这里(当然了，工厂的小领导可能骂人更凶)。
-下一家去哪想好了吗？ 不，完全没有，小城市注定了这个行业的岗位很少，再加上现</description>
-</item>
-<item>
-<title>@88.com 完美邮箱即将停止运营</title>
-<link>https://www.v2ex.com/t/1265888</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265888</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#4 | 35 回复 | 自 2027 年 1 月 18 日 24:00 起，88 完美邮箱产品与服务将正式停止运营。
-在 2027 年 1 月 18 日 24:00 前，用户可登录您的邮件或网盘，自行留存邮件、附件、通讯录、网盘文件等数据
-官方公告：https://www.88.com/notice/index.html</description>
-</item>
-<item>
-<title>尊界 V800 S800 等召回</title>
-<link>https://www.v2ex.com/t/1265929</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265929</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#5 | 33 回复 | 今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标</description>
-</item>
 <item>
 <title>大家跑本地模型吗？</title>
 <link>https://www.v2ex.com/t/1265956</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1265956</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#6 | 30 回复 | 都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？</description>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#1 | 39 回复 | 都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？</description>
 </item>
 <item>
-<title>参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃</title>
-<link>https://www.v2ex.com/t/1265867</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265867</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#7 | 30 回复 | 快去尝鲜,有修改意见也可以留言
-https://v2-theme.yuy1n.io/t/liquid-glass</description>
+<title>Anthropic 一出事，站里都静悄悄？</title>
+<link>https://www.v2ex.com/t/1266041</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1266041</guid>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#2 | 38 回复 | 起因：
+https://x.com/Sam_McCandlish/status/2134118897267728668
+https://www.anthropic.com/news/expanding-safeguards-ai-research
+Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明：
+
+他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”）
+自 Fable 5.2 以来，他们一直在故意降低面</description>
 </item>
 <item>
-<title>你们的 Claude 日常够用嘛</title>
-<link>https://www.v2ex.com/t/1265863</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265863</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#8 | 27 回复 | 自从开通了 Claude、发现经常不够用啊、每天都在等额度恢复
-Accounts:
-  1  xxx@xxx.com   ACTIVE   · Max 5x
-     ├ 5h:    ───────────────────────────┃──   0%
-     ├ 7d:    ━━━━━━━━━━━━━━━━━━━━━━━━━━━┃━━ 100%   resets Dec 22 21:00  in 3d 9h
-     └ Fable: ───────────────────────────┃──   0%   resets Dec 22 21:</description>
+<title>向抖音投诉都失败了，下一步工信部还是报警？</title>
+<link>https://www.v2ex.com/t/1266044</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1266044</guid>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#3 | 28 回复 | 孩子 12 岁，因为抑郁暂时休学，将病历发了抖音，之后有人私信对她进行骚扰，我 16 日开始在抖音举报那个人，第一次系统举报失败了，我打电话客服再次举报，那边表示会确认审核，之后又失败了，昨天再次电话，明确表示涉及未成年人，举报仍然失败，我不知道如何和抖音沟通了，无法理解抖音为何如此不作为？这么明显的问题都无动于衷，聊天记录我全量发抖音了也没用，下面是我摘录的踩线的内容，大家看下吧，这类人有多恶心，A 是对方，B 是我家孩子：
+A:你多大
+B:12
+A:你也抑郁
+B:嗯
+A:你在哪里
+B:保密
+A:你见过网友么
+B:没有
+A:要不要一起 逛街啊
+B:不了</description>
 </item>
 <item>
-<title>有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？</title>
-<link>https://www.v2ex.com/t/1265904</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265904</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#9 | 25 回复</description>
+<title>各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？</title>
+<link>https://www.v2ex.com/t/1265999</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1265999</guid>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#4 | 27 回复</description>
 </item>
 <item>
-<title>AlDente 限制充电上限，在 2026 是否仍然有使用价值</title>
-<link>https://www.v2ex.com/t/1265912</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1265912</guid>
-<pubDate>Sun, 20 Dec 2026 02:12:42 +0000</pubDate>
-<description>#10 | 22 回复 | 仅仅从电池健康角度，锂电池最理想 SOC 应该是 50%附近，而不是 20%~80%这个宽幅区间
-类比电动汽车，我的特斯拉限额最低是 50%的而不是 80%
-苹果虽然今年开放了限制，但 80%还是太高了，不够极致
-笔记本对于基本不怎么出门，长时间插电使用的，就像电车不怎么跑高速，自己有家桩，天天晚上能插上电
-日常使用完全可以追求最合适的 SoC，有临时外出需求人工处理即可，把选择权握在自己手上
-所以我认为 AlDente 它仍然有使用价值</description>
+<title>各位明早 GPT 重置了，你蹬完了吗？</title>
+<link>https://www.v2ex.com/t/1265931</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1265931</guid>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#5 | 19 回复</description>
+</item>
+<item>
+<title>现在还有人使用 vim 吗？</title>
+<link>https://www.v2ex.com/t/1266006</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1266006</guid>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#6 | 19 回复 | 我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。
+不过现在用的插件基本都是 ai 写的，实现了插件自由😂</description>
+</item>
+<item>
+<title>astra6.3 是我见过最有人味的模型</title>
+<link>https://www.v2ex.com/t/1265933</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1265933</guid>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#7 | 18 回复 | 最近看到 anthropic 出了一个新的开源 repo，想让 ai 帮我了解一下，于是我把同一份提示词发给了三个模型，分别是 astra，carbon，opus，提示词是：“看下这个 https://github.com/anthropics/rattle 解释一下这是啥”，大家可以猜一下哪个模型对应哪个回答，答案在末尾，统一用的都是 claude code，通过 magpie 转接到三家模型的 API，商业 API 应该是基本不降智的，三个模型都没有拉取 repo，而是仅阅读了 README
+以下是三个 AI 的回复
+
+一号模型：
+
+人类输入
+看下这</description>
+</item>
+<item>
+<title>大陆的网络能流畅的看 Apple TV 影片吗？</title>
+<link>https://www.v2ex.com/t/1265981</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1265981</guid>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#8 | 15 回复 | 之前一直听说 Apple TV 的流媒体影片可以直连不用挂梯子就能看，今天开通了港区的服务，发现用直连看影片非常卡，而且清晰度也是非常低，基本上就是看不了，加上梯子后就很清晰流畅了。请问下国内网络直连有可能流畅观看吗？需要哪些设置</description>
+</item>
+<item>
+<title>Mac book 硬盘盒有啥推荐买的吗？</title>
+<link>https://www.v2ex.com/t/1265974</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1265974</guid>
+<pubDate>Sun, 20 Dec 2026 08:39:15 +0000</pubDate>
+<description>#9 | 14 回复 | mac mini 24 + 256，系统装在外置硬盘了。
+之前买了绿联的硬盘盒，用了两年出现异常，老师系统 IO 卡死，触发 watchdog 重启。返厂修了一次用了段时间还是出现了同样的问题。特来求推荐或者有没有啥解决办法。硬盘坏道检测没问题
+想问下佬们有啥推荐的硬盘盒吗？</description>
 </item>
 </channel>
 </rss>

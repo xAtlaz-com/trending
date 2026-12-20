@@ -1,142 +1,128 @@
 [
   {
     "rank": 1,
-    "title": "[求助] 先接受保底 Offer，还是继续等机会",
-    "url": "https://www.v2ex.com/t/1265894",
-    "description": "被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~\n个人情况：\n\n30 岁不到，硕士，4 年不到的开发经验。\n有国内互联网和外企工作经历，上一份年包 35 万左右。\n经济上暂时没有太大压力，还能支撑几个月。\n\n目前的 Offer：\n\n上海某上市公司，年包略微上涨。\n偏内部业务系统开发，和之前的业务方向关联不大。\n有一定加班，公司平台和技术方向都比较一般。\n\n倒不是有什么特别不能接受的地方，只是除了薪资和结束失业状态，确实找不到特别想去的理由。\n其他机会：\n目前还有比较想去的外企在走流程，但能不能发 Offer、什么时候发都不确定，现有 Offer 又要求尽快答复。\n",
-    "metric": "54 回复",
-    "metric_value": 54,
-    "extra": {
-      "node": "职场话题",
-      "node_name": "career",
-      "author": "link98",
-      "last_touched": 1797630675
-    }
-  },
-  {
-    "rank": 2,
-    "title": "NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端",
-    "url": "https://www.v2ex.com/t/1265858",
-    "description": "NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。\n那么我们是怎么做到既要跨平台，又要真原生的呢？\n答案当然是用每个平台的原生技术栈分别写一遍啦（笑）。\nmacOS 版用 Swift 和 AppKit，Windows 版用 C++ 和 WinUI 3。界面上也尽量贴合各自系统的设计规范，不强求所有平台长得一模一样；各平台共用的核心逻辑则统一用 Rust 实现。\n除了界面，我们也尽量接入了各平台的系统特性：macOS 上支持系统级 AutoFill，以及",
-    "metric": "41 回复",
-    "metric_value": 41,
-    "extra": {
-      "node": "分享创造",
-      "node_name": "create",
-      "author": "hronro",
-      "last_touched": 1797707634
-    }
-  },
-  {
-    "rank": 3,
-    "title": "工作困境，该何去何从(二)",
-    "url": "https://www.v2ex.com/t/1265869",
-    "description": "坐标南方十八线小城市，软件行业，有房贷。在完全没有准备很仓促的情况下，我决定还是想走人。\n原因很复杂，也很简单：受不了这个环境了。每天上班/下班的休息时间，总是很担心会被群里的领导和老板 at，总是很担心会遭到领导和老板的批评和肆意骂人(真的是肆意骂人，国骂那种)。原因当然是某些方面和工作没有做到位让他们不满意。但是目前真的让我感觉身心俱疲。\n我性格上比较软比较敏感，说白了就是有点玻璃心。我这段时间的感觉是，宁愿去工厂打螺丝也不愿再呆在这里(当然了，工厂的小领导可能骂人更凶)。\n下一家去哪想好了吗？ 不，完全没有，小城市注定了这个行业的岗位很少，再加上现在 ai 冲击只会更难找。我算了算现在的",
-    "metric": "38 回复",
-    "metric_value": 38,
-    "extra": {
-      "node": "职场话题",
-      "node_name": "career",
-      "author": "seedhk",
-      "last_touched": 1797487536
-    }
-  },
-  {
-    "rank": 4,
-    "title": "@88.com 完美邮箱即将停止运营",
-    "url": "https://www.v2ex.com/t/1265888",
-    "description": "自 2027 年 1 月 18 日 24:00 起，88 完美邮箱产品与服务将正式停止运营。\n在 2027 年 1 月 18 日 24:00 前，用户可登录您的邮件或网盘，自行留存邮件、附件、通讯录、网盘文件等数据\n官方公告：https://www.88.com/notice/index.html",
-    "metric": "35 回复",
-    "metric_value": 35,
-    "extra": {
-      "node": "分享发现",
-      "node_name": "share",
-      "author": "shortawn",
-      "last_touched": 1797691841
-    }
-  },
-  {
-    "rank": 5,
-    "title": "尊界 V800 S800 等召回",
-    "url": "https://www.v2ex.com/t/1265929",
-    "description": "今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标",
-    "metric": "33 回复",
-    "metric_value": 33,
-    "extra": {
-      "node": "汽车",
-      "node_name": "car",
-      "author": "NewExist",
-      "last_touched": 1797710958
-    }
-  },
-  {
-    "rank": 6,
     "title": "大家跑本地模型吗？",
     "url": "https://www.v2ex.com/t/1265956",
     "description": "都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？",
-    "metric": "30 回复",
-    "metric_value": 30,
+    "metric": "39 回复",
+    "metric_value": 39,
     "extra": {
       "node": "Local LLM",
       "node_name": "localllm",
       "author": "kevinreadonly",
-      "last_touched": 1797718218
+      "last_touched": 1797749721
+    }
+  },
+  {
+    "rank": 2,
+    "title": "Anthropic 一出事，站里都静悄悄？",
+    "url": "https://www.v2ex.com/t/1266041",
+    "description": "起因：\nhttps://x.com/Sam_McCandlish/status/2134118897267728668\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research\nAnthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明：\n\n他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”）\n自 Fable 5.2 以来，他们一直在故意降低面向公众的模型在大语言模型研发中的运行速度",
+    "metric": "38 回复",
+    "metric_value": 38,
+    "extra": {
+      "node": "Claude",
+      "node_name": "claude",
+      "author": "1874w",
+      "last_touched": 1797755799
+    }
+  },
+  {
+    "rank": 3,
+    "title": "向抖音投诉都失败了，下一步工信部还是报警？",
+    "url": "https://www.v2ex.com/t/1266044",
+    "description": "孩子 12 岁，因为抑郁暂时休学，将病历发了抖音，之后有人私信对她进行骚扰，我 16 日开始在抖音举报那个人，第一次系统举报失败了，我打电话客服再次举报，那边表示会确认审核，之后又失败了，昨天再次电话，明确表示涉及未成年人，举报仍然失败，我不知道如何和抖音沟通了，无法理解抖音为何如此不作为？这么明显的问题都无动于衷，聊天记录我全量发抖音了也没用，下面是我摘录的踩线的内容，大家看下吧，这类人有多恶心，A 是对方，B 是我家孩子：\nA:你多大\nB:12\nA:你也抑郁\nB:嗯\nA:你在哪里\nB:保密\nA:你见过网友么\nB:没有\nA:要不要一起 逛街啊\nB:不了\nA:有偿呢\nB:真不用\nA:你多重多高",
+    "metric": "28 回复",
+    "metric_value": 28,
+    "extra": {
+      "node": "分享发现",
+      "node_name": "share",
+      "author": "banker",
+      "last_touched": 1797755630
+    }
+  },
+  {
+    "rank": 4,
+    "title": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？",
+    "url": "https://www.v2ex.com/t/1265999",
+    "description": "",
+    "metric": "27 回复",
+    "metric_value": 27,
+    "extra": {
+      "node": "职场话题",
+      "node_name": "career",
+      "author": "Jack66",
+      "last_touched": 1797685841
+    }
+  },
+  {
+    "rank": 5,
+    "title": "各位明早 GPT 重置了，你蹬完了吗？",
+    "url": "https://www.v2ex.com/t/1265931",
+    "description": "",
+    "metric": "19 回复",
+    "metric_value": 19,
+    "extra": {
+      "node": "OpenAI",
+      "node_name": "openai",
+      "author": "Jack66",
+      "last_touched": 1797709997
+    }
+  },
+  {
+    "rank": 6,
+    "title": "现在还有人使用 vim 吗？",
+    "url": "https://www.v2ex.com/t/1266006",
+    "description": "我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。\n不过现在用的插件基本都是 ai 写的，实现了插件自由😂",
+    "metric": "19 回复",
+    "metric_value": 19,
+    "extra": {
+      "node": "Vim",
+      "node_name": "vim",
+      "author": "yuancoder",
+      "last_touched": 1797748339
     }
   },
   {
     "rank": 7,
-    "title": "参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃",
-    "url": "https://www.v2ex.com/t/1265867",
-    "description": "快去尝鲜,有修改意见也可以留言\nhttps://v2-theme.yuy1n.io/t/liquid-glass",
-    "metric": "30 回复",
-    "metric_value": 30,
+    "title": "astra6.3 是我见过最有人味的模型",
+    "url": "https://www.v2ex.com/t/1265933",
+    "description": "最近看到 anthropic 出了一个新的开源 repo，想让 ai 帮我了解一下，于是我把同一份提示词发给了三个模型，分别是 astra，carbon，opus，提示词是：“看下这个 https://github.com/anthropics/rattle 解释一下这是啥”，大家可以猜一下哪个模型对应哪个回答，答案在末尾，统一用的都是 claude code，通过 magpie 转接到三家模型的 API，商业 API 应该是基本不降智的，三个模型都没有拉取 repo，而是仅阅读了 README\n以下是三个 AI 的回复\n\n一号模型：\n\n人类输入\n看下这个 https://github.com",
+    "metric": "18 回复",
+    "metric_value": 18,
     "extra": {
-      "node": "分享创造",
-      "node_name": "create",
-      "author": "crocoBaby",
-      "last_touched": 1797702902
+      "node": "OpenAI",
+      "node_name": "openai",
+      "author": "zisen",
+      "last_touched": 1797706258
     }
   },
   {
     "rank": 8,
-    "title": "你们的 Claude 日常够用嘛",
-    "url": "https://www.v2ex.com/t/1265863",
-    "description": "自从开通了 Claude、发现经常不够用啊、每天都在等额度恢复\nAccounts:\n  1  xxx@xxx.com   ACTIVE   · Max 5x\n     ├ 5h:    ───────────────────────────┃──   0%\n     ├ 7d:    ━━━━━━━━━━━━━━━━━━━━━━━━━━━┃━━ 100%   resets Dec 22 21:00  in 3d 9h\n     └ Fable: ───────────────────────────┃──   0%   resets Dec 22 21:00  in 3d 9h\n\n  2  x",
-    "metric": "27 回复",
-    "metric_value": 27,
+    "title": "大陆的网络能流畅的看 Apple TV 影片吗？",
+    "url": "https://www.v2ex.com/t/1265981",
+    "description": "之前一直听说 Apple TV 的流媒体影片可以直连不用挂梯子就能看，今天开通了港区的服务，发现用直连看影片非常卡，而且清晰度也是非常低，基本上就是看不了，加上梯子后就很清晰流畅了。请问下国内网络直连有可能流畅观看吗？需要哪些设置",
+    "metric": "15 回复",
+    "metric_value": 15,
     "extra": {
-      "node": "Claude",
-      "node_name": "claude",
-      "author": "arkeon",
-      "last_touched": 1797686910
+      "node": "Apple",
+      "node_name": "apple",
+      "author": "EasonWong",
+      "last_touched": 1797748987
     }
   },
   {
     "rank": 9,
-    "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
-    "url": "https://www.v2ex.com/t/1265904",
-    "description": "",
-    "metric": "25 回复",
-    "metric_value": 25,
+    "title": "Mac book 硬盘盒有啥推荐买的吗？",
+    "url": "https://www.v2ex.com/t/1265974",
+    "description": "mac mini 24 + 256，系统装在外置硬盘了。\n之前买了绿联的硬盘盒，用了两年出现异常，老师系统 IO 卡死，触发 watchdog 重启。返厂修了一次用了段时间还是出现了同样的问题。特来求推荐或者有没有啥解决办法。硬盘坏道检测没问题\n想问下佬们有啥推荐的硬盘盒吗？",
+    "metric": "14 回复",
+    "metric_value": 14,
     "extra": {
-      "node": "Claude",
-      "node_name": "claude",
-      "author": "dylanyht",
-      "last_touched": 1797706431
-    }
-  },
-  {
-    "rank": 10,
-    "title": "AlDente 限制充电上限，在 2026 是否仍然有使用价值",
-    "url": "https://www.v2ex.com/t/1265912",
-    "description": "仅仅从电池健康角度，锂电池最理想 SOC 应该是 50%附近，而不是 20%~80%这个宽幅区间\n类比电动汽车，我的特斯拉限额最低是 50%的而不是 80%\n苹果虽然今年开放了限制，但 80%还是太高了，不够极致\n笔记本对于基本不怎么出门，长时间插电使用的，就像电车不怎么跑高速，自己有家桩，天天晚上能插上电\n日常使用完全可以追求最合适的 SoC，有临时外出需求人工处理即可，把选择权握在自己手上\n所以我认为 AlDente 它仍然有使用价值",
-    "metric": "22 回复",
-    "metric_value": 22,
-    "extra": {
-      "node": "Apple",
-      "node_name": "apple",
-      "author": "haoyh1",
-      "last_touched": 1797713696
+      "node": "MacBook Pro",
+      "node_name": "mbp",
+      "author": "karashoukpan",
+      "last_touched": 1797738637
     }
   }
 ]
