@@ -1,132 +1,146 @@
 {
   "source": "v2ex",
-  "updated_at": "2026-12-21T01:55:03+00:00",
-  "count": 9,
+  "updated_at": "2026-12-21T08:36:09+00:00",
+  "count": 10,
   "items": [
     {
       "rank": 1,
-      "title": "Anthropic 一出事，站里都静悄悄？",
-      "url": "https://www.v2ex.com/t/1266041",
-      "description": "起因：\nhttps://x.com/Sam_McCandlish/status/2134118897267728668\nhttps://www.anthropic.com/news/expanding-safeguards-ai-research\nAnthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明：\n\n他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”）\n自 Fable 5.2 以来，他们一直在故意降低面向公众的模型在大语言模型研发中的运行速度",
-      "metric": "71 回复",
-      "metric_value": 71,
+      "title": "坐在工位上，眼泪止不住",
+      "url": "https://www.v2ex.com/t/1266256",
+      "description": "刚做完一个小手术，第一天上班。\n出院的第二天，发现了老婆跟曾经的出轨对象聊骚的证据（已经原谅了两次了，发现多次，纠缠不清超过十年了）。\n明天生日了，没想到我的生日礼物会是这样的劫难。\n质疑，否认，反向指责。重复这样的循环。\n提了离婚，今天一大早来到公司打印了 4 份离婚协议。\n刚上学的孩子，刚买好的学区房。一切都是刚走入正轨。\n然后命运就让它戛然而止了。\n想到这里，眼泪止不住。\n还好，我的工位在角落里，没人能看得到。\n感觉心脏缺失了一大块，揪心得痛。\n不甘心 难受 悲痛 失望 前路一片漆黑\n可能只能自己慢慢承受了",
+      "metric": "201 回复",
+      "metric_value": 201,
       "extra": {
-        "node": "Claude",
-        "node_name": "claude",
-        "author": "1874w",
-        "last_touched": 1797749853
+        "node": "生活",
+        "node_name": "life",
+        "author": "BanDao",
+        "last_touched": 1797841515
       }
     },
     {
       "rank": 2,
-      "title": "现在还有人使用 vim 吗？",
-      "url": "https://www.v2ex.com/t/1266006",
-      "description": "我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。\n不过现在用的插件基本都是 ai 写的，实现了插件自由😂",
-      "metric": "48 回复",
-      "metric_value": 48,
+      "title": "为什么有人觉得 DeepSeek 行？",
+      "url": "https://www.v2ex.com/t/1266229",
+      "description": "我用了一下，官方 API，蠢到起飞🛫\n甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。\nDeepSeek 只会瞎编。瞎编后还得花几倍功夫去发现瞎编的地方。",
+      "metric": "131 回复",
+      "metric_value": 131,
       "extra": {
-        "node": "Vim",
-        "node_name": "vim",
-        "author": "yuancoder",
-        "last_touched": 1797816401
+        "node": "问与答",
+        "node_name": "qna",
+        "author": "cchuang",
+        "last_touched": 1797842048
       }
     },
     {
       "rank": 3,
-      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
-      "url": "https://www.v2ex.com/t/1266069",
-      "description": "知识库截止日期是 24 年 6 月..\n这是哪个版本的 luna 😂",
-      "metric": "37 回复",
-      "metric_value": 37,
+      "title": "哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜",
+      "url": "https://www.v2ex.com/t/1266151",
+      "description": "算是给未来的孩子的游戏吧，看自己在上班前（如果还有班上）能做几个吧，吐槽一下，现在做啥都是红海，门槛降低了，做的人多了，玩的人都玩不过来\n欢迎各位厉评\n老规矩，前 100 送铜哈",
+      "metric": "105 回复",
+      "metric_value": 105,
       "extra": {
-        "node": "OpenAI",
-        "node_name": "openai",
-        "author": "Visoar",
-        "last_touched": 1797817985
+        "node": "分享创造",
+        "node_name": "create",
+        "author": "renyiqiu",
+        "last_touched": 1797841807
       }
     },
     {
       "rank": 4,
-      "title": "正版不如盗版好，有感而发",
-      "url": "https://www.v2ex.com/t/1266143",
-      "description": "很多以前的老剧，由于清晰度不行，无法入年轻人的法眼，包括自己，想重看但实在忍受不了那清晰度，但最近 B 站上的修复剧真的越来越牛了。有感而发，正版不如盗版好。讲 3 个方面：\n1、游戏方面，盗版可以 MOD\n2、诶 V 方面，现在破解太牛逼了，和无玛已经没区别了，买那些正版有玛 DVD 的人，不亏么；\n3、影视剧方面，老剧高清修复，越来越清晰，连《围城》这种画质不像样的老剧中的老剧，都能修复得还行，原始清晰度根本看不了；\n正版不如盗版好，这是个不该存在的问题吧。。\n顺便求修复大佬更新，或者求寻找：\n哪里有修复非常不错的刘亦菲的《神雕侠侣》，是不是 B 站一上架就被下了",
-      "metric": "36 回复",
-      "metric_value": 36,
+      "title": "银河定投纳指和买红利低波 ETF 的神，股票也有免 5 的",
+      "url": "https://www.v2ex.com/t/1266150",
+      "description": "最近红利低波 ETF 不错，纳指也是低位，可以开个银河买买纳指或者红利低波 ETF。\n这周抽鼠标迈从 A7 V3 PRO+\n⚠️回帖即可参与抽奖！\n⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！\n⚠️大笑脸开户推荐：\nYH 证券：ETF 万 0.5 免 5 [etf 费率最低，适合 etf ，打新，纳指，宽基，逆回购 1 折，新手必备]\nGD 证券： 万 1 免 5 [低门槛股票 etf 双免 5,龙头券商]\nKK 证券： 万 0.85 免 5 [低门槛股票 etf 双免 5]\nDB 证券： 万 0.741 免 5 [国企券商，股票 etf 费率都很低",
+      "metric": "87 回复",
+      "metric_value": 87,
       "extra": {
-        "node": "问与答",
-        "node_name": "qna",
-        "author": "fly89",
-        "last_touched": 1797817980
+        "node": "推广",
+        "node_name": "promotions",
+        "author": "daxiaolian",
+        "last_touched": 1797841912
       }
     },
     {
       "rank": 5,
-      "title": "让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？",
-      "url": "https://www.v2ex.com/t/1266111",
-      "description": "",
-      "metric": "32 回复",
-      "metric_value": 32,
+      "title": "找了三个月的工作，发现不止是互联网寒冬 而是互联网冰河时代",
+      "url": "https://www.v2ex.com/t/1266173",
+      "description": "寒冬熬过去还有春天，冰河时代 寒冷是常态，只能进化或者迁移。\n大专学历这个敲门砖太软了，各种打招呼都是已读不回，\n三个月共计收到五份面试，\n有制造行业 想招个开发经验丰富 然后工资给很低 想从新培养的\n有 面试两批，一批五个人，最后只招两个人的超级无敌大横向对比的公司（七天无薪试岗期，试岗期都没轮到我）\n也确实有 业务扩张在招人的公司，\n也有因为年底公司有人离职而招人的公司。\n面试个人认为 聊的都很好，也都没什么问题，但是一直 0 通过。面试的人实在太多，可能同样对比下来还有更合适的吧，今天刷 boos，智联，能投的岗位少之又少。",
+      "metric": "86 回复",
+      "metric_value": 86,
       "extra": {
-        "node": "OpenAI",
-        "node_name": "openai",
-        "author": "Capcom",
-        "last_touched": 1797817868
+        "node": "职场话题",
+        "node_name": "career",
+        "author": "shen13176101",
+        "last_touched": 1797841751
       }
     },
     {
       "rank": 6,
-      "title": "招商业务换私人号码一直骚扰",
-      "url": "https://www.v2ex.com/t/1266051",
-      "description": "去年还是前面，招商银行有个男业务用 95 开头号码打过来推销理财，我没耐心听，直接跟他说我不需要，不要再打过来了，他好像听不懂，一直介绍，我直接挂断。这个业务好像有报复心理，隔了 1 个多钟，用私人号码打来，还叫我姐，很轻浮，好像我跟他很熟，我警告他不要用私人号码打来骚扰我，我知道他是刚刚那个业务，然后我就挂断了。\n接下来开始了，每隔一两个月他就打来，都是用不同的号码，电话接起来他就叫姐，我听声音就是那个业务，我直接挂断屏蔽，他后面就开始换号码一段时间就打来，我觉得我是让他觉得好欺负了，专门骚扰我来了，去年还是今年打了招商银行投诉，并且提供了他之前那些私人号码，并且让招商银行设置我这个号码为不",
-      "metric": "30 回复",
-      "metric_value": 30,
+      "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+      "url": "https://www.v2ex.com/t/1266158",
+      "description": "plus 只有一个小时的体验时间每周。\n即使充了 pro 也只有 25 的体验时间每周。\n\n对于实际使用感觉没多大帮助。\n以上只是我个人感觉。！！！",
+      "metric": "74 回复",
+      "metric_value": 74,
       "extra": {
-        "node": "问与答",
-        "node_name": "qna",
-        "author": "wzsllin",
-        "last_touched": 1797817149
+        "node": "OpenAI",
+        "node_name": "openai",
+        "author": "programMrxu",
+        "last_touched": 1797841474
       }
     },
     {
       "rank": 7,
-      "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
-      "url": "https://www.v2ex.com/t/1266141",
-      "description": "在线试写：https://betterblueblue.github.io/blue-editor/\n刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤。也可以看看文章在 375px 宽的公众号手机预览里长什么样，或者选段文字生成一张金句卡片。\n觉得合适再下载，网站会自动识别你的系统。\n\n之前在 V 站一个讨论 Typora 的帖子里，随手回了一句自己也写了个 Markdown 编辑器，没想到还真有不少 V 友下载试了，陆陆续续给我提了不少建议。\n最近把大家呼声比较高的 ",
-      "metric": "24 回复",
-      "metric_value": 24,
+      "title": "2027 是否仍是未来十年最好的一年",
+      "url": "https://www.v2ex.com/t/1266211",
+      "description": "从开始工作至今，每年都会听到一句话“过去十年最差的一年，未来十年最好的一年”\n不单指程序员，从各行各业来说，明年是否还是这么个场景呢\n个人感觉大环境会在 2-3 年内会触底，最多继续下行 5 年\n否则难以想象整个社会是怎样的低迷动荡",
+      "metric": "72 回复",
+      "metric_value": 72,
       "extra": {
-        "node": "分享创造",
-        "node_name": "create",
-        "author": "betterblue",
-        "last_touched": 1797817075
+        "node": "问与答",
+        "node_name": "qna",
+        "author": "Plutooo",
+        "last_touched": 1797841773
       }
     },
     {
       "rank": 8,
-      "title": "自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局",
-      "url": "https://www.v2ex.com/t/1266033",
-      "description": "最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。\n画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇指。之前基本都是群里的朋友在玩，想找几位没接触过这游戏的 V 友试试。\nhttps://111.231.2.92/demo\n这是我在上海的测试服，直接用 IP 访问。手机和电脑浏览器都能玩，免费，自己起个账号、设个密码就行。内测建议用个单独的密码。\n我最想听听在手机上玩的人怎么说。边走边打的时候，有没有哪个键你老是按不到，或者老是按错？要是碰到了，顺手告诉我用的什么手机和浏览器就好。谢谢各位！",
-      "metric": "23 回复",
-      "metric_value": 23,
+      "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+      "url": "https://www.v2ex.com/t/1266069",
+      "description": "知识库截止日期是 24 年 6 月..\n这是哪个版本的 luna 😂",
+      "metric": "68 回复",
+      "metric_value": 68,
       "extra": {
-        "node": "分享创造",
-        "node_name": "create",
-        "author": "wulowjay",
-        "last_touched": 1797770321
+        "node": "OpenAI",
+        "node_name": "openai",
+        "author": "Visoar",
+        "last_touched": 1797841755
       }
     },
     {
       "rank": 9,
-      "title": "做 FDE 精力消耗过大太疲劳怎么缓解？",
-      "url": "https://www.v2ex.com/t/1266075",
-      "description": "做 FDE 已经 5 个月了，项目正式投产后突然感觉非常疲劳，做事提不起劲，什么事情都往坏的想，没有任何危险行为，总之就是非常疲劳，虽然感觉很累却睡不着觉。这怎么办？\n背景\n过去 5 个月先后落地 2 个 AI 项目，由于没有团队和副手，一个人扮演 7 个角色：产品经理、技术总监、项目经理、开发、测试、运维、架构师，所有工作都是一人完成，还要对最终结果负责，每天需要做多项决策。",
-      "metric": "23 回复",
-      "metric_value": 23,
+      "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+      "url": "https://www.v2ex.com/t/1266141",
+      "description": "在线试写：https://betterblueblue.github.io/blue-editor/\n刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载，打开首页就能直接写点东西，试试一键排版、左右分屏，切换青瓷、笺纸、刊物、深靛、玄石、松烟 6 套皮肤。也可以看看文章在 375px 宽的公众号手机预览里长什么样，或者选段文字生成一张金句卡片。\n觉得合适再下载，网站会自动识别你的系统。\n\n之前在 V 站一个讨论 Typora 的帖子里，随手回了一句自己也写了个 Markdown 编辑器，没想到还真有不少 V 友下载试了，陆陆续续给我提了不少建议。\n最近把大家呼声比较高的 ",
+      "metric": "68 回复",
+      "metric_value": 68,
       "extra": {
-        "node": "职场话题",
-        "node_name": "career",
-        "author": "zhanshen1614",
-        "last_touched": 1797793346
+        "node": "分享创造",
+        "node_name": "create",
+        "author": "betterblue",
+        "last_touched": 1797841798
+      }
+    },
+    {
+      "rank": 10,
+      "title": "鸡胸肉有什么推荐的调料",
+      "url": "https://www.v2ex.com/t/1266196",
+      "description": "买了些冷冻鸡胸肉, 准备一段时间内都吃鸡胸, 配点玉米\n有什么做法+ 调料推荐\n糖少就行, 盐油可适当\n家里有空气炸锅,煎锅和电饭煲",
+      "metric": "55 回复",
+      "metric_value": 55,
+      "extra": {
+        "node": "美酒与美食",
+        "node_name": "taste",
+        "author": "Vaspike",
+        "last_touched": 1797841639
       }
     }
   ]
