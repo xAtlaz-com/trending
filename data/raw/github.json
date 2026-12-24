@@ -4,11 +4,11 @@
     "title": "mlflow / mlflow",
     "url": "https://github.com/mlflow/mlflow",
     "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-    "metric": "★ 29,514",
+    "metric": "★ 29,887",
     "extra": {
       "language": "Python",
-      "stars": "29,514",
-      "forks": "6,799",
+      "stars": "29,887",
+      "forks": "6,817",
       "stars_today": "14 stars today"
     }
   },
@@ -17,11 +17,11 @@
     "title": "pydantic / pydantic",
     "url": "https://github.com/pydantic/pydantic",
     "description": "Data validation using Python type hints",
-    "metric": "★ 30,164",
+    "metric": "★ 30,347",
     "extra": {
       "language": "Python",
-      "stars": "30,164",
-      "forks": "3,402",
+      "stars": "30,347",
+      "forks": "3,411",
       "stars_today": "34 stars today"
     }
   },
@@ -30,11 +30,11 @@
     "title": "apache / kafka",
     "url": "https://github.com/apache/kafka",
     "description": "Apache Kafka - A distributed event streaming platform",
-    "metric": "★ 34,456",
+    "metric": "★ 34,515",
     "extra": {
       "language": "Java",
-      "stars": "34,456",
-      "forks": "15,790",
+      "stars": "34,515",
+      "forks": "15,793",
       "stars_today": "17 stars today"
     }
   },
@@ -43,11 +43,11 @@
     "title": "solidjs / solid",
     "url": "https://github.com/solidjs/solid",
     "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-    "metric": "★ 37,194",
+    "metric": "★ 37,262",
     "extra": {
       "language": "TypeScript",
-      "stars": "37,194",
-      "forks": "1,264",
+      "stars": "37,262",
+      "forks": "1,265",
       "stars_today": "1 star today"
     }
   },
@@ -56,11 +56,11 @@
     "title": "sveltejs / svelte",
     "url": "https://github.com/sveltejs/svelte",
     "description": "web development for the rest of us",
-    "metric": "★ 90,241",
+    "metric": "★ 90,296",
     "extra": {
       "language": "JavaScript",
-      "stars": "90,241",
-      "forks": "5,465",
+      "stars": "90,296",
+      "forks": "5,442",
       "stars_today": "24 stars today"
     }
   },
@@ -69,11 +69,11 @@
     "title": "golang / go",
     "url": "https://github.com/golang/go",
     "description": "The Go programming language",
-    "metric": "★ 138,407",
+    "metric": "★ 138,468",
     "extra": {
       "language": "Go",
-      "stars": "138,407",
-      "forks": "19,615",
+      "stars": "138,468",
+      "forks": "19,596",
       "stars_today": "45 stars today"
     }
   },
@@ -82,11 +82,11 @@
     "title": "dmlc / xgboost",
     "url": "https://github.com/dmlc/xgboost",
     "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
-    "metric": "★ 29,172",
+    "metric": "★ 29,219",
     "extra": {
       "language": "C++",
-      "stars": "29,172",
-      "forks": "9,046",
+      "stars": "29,219",
+      "forks": "9,049",
       "stars_today": "5 stars today"
     }
   },
@@ -95,11 +95,11 @@
     "title": "vllm-project / vllm",
     "url": "https://github.com/vllm-project/vllm",
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-    "metric": "★ 99,428",
+    "metric": "★ 99,483",
     "extra": {
       "language": "Python",
-      "stars": "99,428",
-      "forks": "26,716",
+      "stars": "99,483",
+      "forks": "26,736",
       "stars_today": "55 stars today"
     }
   },
@@ -108,11 +108,11 @@
     "title": "n8n-io / n8n",
     "url": "https://github.com/n8n-io/n8n",
     "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-    "metric": "★ 215,154",
+    "metric": "★ 215,281",
     "extra": {
       "language": "TypeScript",
-      "stars": "215,154",
-      "forks": "61,967",
+      "stars": "215,281",
+      "forks": "61,976",
       "stars_today": "139 stars today"
     }
   },
@@ -121,11 +121,11 @@
     "title": "electron / electron",
     "url": "https://github.com/electron/electron",
     "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-    "metric": "★ 124,524",
+    "metric": "★ 124,589",
     "extra": {
       "language": "C++",
-      "stars": "124,524",
-      "forks": "18,021",
+      "stars": "124,589",
+      "forks": "18,010",
       "stars_today": "17 stars today"
     }
   },
@@ -134,10 +134,10 @@
     "title": "eslint / eslint",
     "url": "https://github.com/eslint/eslint",
     "description": "Find and fix problems in your JavaScript code.",
-    "metric": "★ 27,781",
+    "metric": "★ 27,803",
     "extra": {
       "language": "JavaScript",
-      "stars": "27,781",
+      "stars": "27,803",
       "forks": "5,241",
       "stars_today": "4 stars today"
     }
@@ -147,11 +147,11 @@
     "title": "ruvnet / RuView",
     "url": "https://github.com/ruvnet/RuView",
     "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-    "metric": "★ 110,079",
+    "metric": "★ 110,255",
     "extra": {
       "language": "Rust",
-      "stars": "110,079",
-      "forks": "14,182",
+      "stars": "110,255",
+      "forks": "14,190",
       "stars_today": "649 stars today"
     }
   },
@@ -160,11 +160,11 @@
     "title": "gohugoio / hugo",
     "url": "https://github.com/gohugoio/hugo",
     "description": "The world’s fastest framework for building websites.",
-    "metric": "★ 90,885",
+    "metric": "★ 91,013",
     "extra": {
       "language": "Go",
-      "stars": "90,885",
-      "forks": "8,493",
+      "stars": "91,013",
+      "forks": "8,495",
       "stars_today": "14 stars today"
     }
   },
@@ -173,11 +173,11 @@
     "title": "nextlevelbuilder / ui-ux-pro-max-skill",
     "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
     "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "metric": "★ 168,584",
+    "metric": "★ 168,975",
     "extra": {
       "language": "Python",
-      "stars": "168,584",
-      "forks": "17,604",
+      "stars": "168,975",
+      "forks": "17,634",
       "stars_today": "1,249 stars today"
     }
   },
@@ -186,11 +186,11 @@
     "title": "mongodb / mongo",
     "url": "https://github.com/mongodb/mongo",
     "description": "The MongoDB Database",
-    "metric": "★ 28,787",
+    "metric": "★ 28,829",
     "extra": {
       "language": "C++",
-      "stars": "28,787",
-      "forks": "5,880",
+      "stars": "28,829",
+      "forks": "5,872",
       "stars_today": "7 stars today"
     }
   },
@@ -199,11 +199,11 @@
     "title": "keycloak / keycloak",
     "url": "https://github.com/keycloak/keycloak",
     "description": "Open Source Identity and Access Management For Modern Applications and Services",
-    "metric": "★ 38,597",
+    "metric": "★ 38,691",
     "extra": {
       "language": "Java",
-      "stars": "38,597",
-      "forks": "9,416",
+      "stars": "38,691",
+      "forks": "9,425",
       "stars_today": "23 stars today"
     }
   },
@@ -212,11 +212,11 @@
     "title": "kalil0321 / reverse-api-engineer",
     "url": "https://github.com/kalil0321/reverse-api-engineer",
     "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "metric": "★ 8,661",
+    "metric": "★ 9,062",
     "extra": {
       "language": "Python",
-      "stars": "8,661",
-      "forks": "860",
+      "stars": "9,062",
+      "forks": "880",
       "stars_today": "851 stars today"
     }
   },
@@ -225,11 +225,11 @@
     "title": "NVIDIA / NOCA",
     "url": "https://github.com/NVIDIA/NOCA",
     "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "metric": "★ 11,213",
+    "metric": "★ 11,529",
     "extra": {
       "language": "Python",
-      "stars": "11,213",
-      "forks": "926",
+      "stars": "11,529",
+      "forks": "955",
       "stars_today": "2,957 stars today"
     }
   },
@@ -238,11 +238,11 @@
     "title": "earendil-works / pi",
     "url": "https://github.com/earendil-works/pi",
     "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "metric": "★ 128,987",
+    "metric": "★ 129,114",
     "extra": {
       "language": "TypeScript",
-      "stars": "128,987",
-      "forks": "16,766",
+      "stars": "129,114",
+      "forks": "16,779",
       "stars_today": "526 stars today"
     }
   },
@@ -251,11 +251,11 @@
     "title": "appwrite / appwrite",
     "url": "https://github.com/appwrite/appwrite",
     "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
-    "metric": "★ 59,229",
+    "metric": "★ 59,308",
     "extra": {
       "language": "TypeScript",
-      "stars": "59,229",
-      "forks": "5,941",
+      "stars": "59,308",
+      "forks": "5,943",
       "stars_today": "34 stars today"
     }
   },
@@ -264,11 +264,11 @@
     "title": "alibaba / open-code-review",
     "url": "https://github.com/alibaba/open-code-review",
     "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "metric": "★ 60,393",
+    "metric": "★ 60,576",
     "extra": {
       "language": "Go",
-      "stars": "60,393",
-      "forks": "4,680",
+      "stars": "60,576",
+      "forks": "4,683",
       "stars_today": "414 stars today"
     }
   },
@@ -277,11 +277,11 @@
     "title": "mrdoob / three.js",
     "url": "https://github.com/mrdoob/three.js",
     "description": "JavaScript 3D Library.",
-    "metric": "★ 122,304",
+    "metric": "★ 122,437",
     "extra": {
       "language": "JavaScript",
-      "stars": "122,304",
-      "forks": "37,468",
+      "stars": "122,437",
+      "forks": "37,474",
       "stars_today": "150 stars today"
     }
   },
@@ -290,11 +290,11 @@
     "title": "evanw / esbuild",
     "url": "https://github.com/evanw/esbuild",
     "description": "An extremely fast bundler for the web",
-    "metric": "★ 40,322",
+    "metric": "★ 40,366",
     "extra": {
       "language": "Go",
-      "stars": "40,322",
-      "forks": "1,446",
+      "stars": "40,366",
+      "forks": "1,448",
       "stars_today": "4 stars today"
     }
   }
