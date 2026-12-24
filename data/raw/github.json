@@ -1,249 +1,301 @@
 [
   {
     "rank": 1,
-    "title": "NVIDIA / NOCA",
-    "url": "https://github.com/NVIDIA/NOCA",
-    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "metric": "★ 10,981",
+    "title": "mlflow / mlflow",
+    "url": "https://github.com/mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "metric": "★ 29,514",
     "extra": {
       "language": "Python",
-      "stars": "10,981",
-      "forks": "907",
-      "stars_today": "2,976 stars today"
+      "stars": "29,514",
+      "forks": "6,799",
+      "stars_today": "14 stars today"
     }
   },
   {
     "rank": 2,
-    "title": "google / GNM",
-    "url": "https://github.com/google/GNM",
-    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-    "metric": "★ 8,924",
+    "title": "pydantic / pydantic",
+    "url": "https://github.com/pydantic/pydantic",
+    "description": "Data validation using Python type hints",
+    "metric": "★ 30,164",
     "extra": {
       "language": "Python",
-      "stars": "8,924",
-      "forks": "795",
-      "stars_today": "1,059 stars today"
+      "stars": "30,164",
+      "forks": "3,402",
+      "stars_today": "34 stars today"
     }
   },
   {
     "rank": 3,
-    "title": "deepseek-ai / 3FS",
-    "url": "https://github.com/deepseek-ai/3FS",
-    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "metric": "★ 12,514",
+    "title": "apache / kafka",
+    "url": "https://github.com/apache/kafka",
+    "description": "Apache Kafka - A distributed event streaming platform",
+    "metric": "★ 34,456",
     "extra": {
-      "language": "C++",
-      "stars": "12,514",
-      "forks": "1,313",
-      "stars_today": "494 stars today"
+      "language": "Java",
+      "stars": "34,456",
+      "forks": "15,790",
+      "stars_today": "17 stars today"
     }
   },
   {
     "rank": 4,
-    "title": "google / skills",
-    "url": "https://github.com/google/skills",
-    "description": "Agent Skills for Google products and technologies",
-    "metric": "★ 27,127",
+    "title": "solidjs / solid",
+    "url": "https://github.com/solidjs/solid",
+    "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "metric": "★ 37,194",
     "extra": {
-      "language": "Python",
-      "stars": "27,127",
-      "forks": "2,257",
-      "stars_today": "430 stars today"
+      "language": "TypeScript",
+      "stars": "37,194",
+      "forks": "1,264",
+      "stars_today": "1 star today"
     }
   },
   {
     "rank": 5,
-    "title": "HKUDS / Vibe-Trading",
-    "url": "https://github.com/HKUDS/Vibe-Trading",
-    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-    "metric": "★ 43,090",
+    "title": "sveltejs / svelte",
+    "url": "https://github.com/sveltejs/svelte",
+    "description": "web development for the rest of us",
+    "metric": "★ 90,241",
     "extra": {
-      "language": "Python",
-      "stars": "43,090",
-      "forks": "6,794",
-      "stars_today": "744 stars today"
+      "language": "JavaScript",
+      "stars": "90,241",
+      "forks": "5,465",
+      "stars_today": "24 stars today"
     }
   },
   {
     "rank": 6,
-    "title": "NVIDIA / garak",
-    "url": "https://github.com/NVIDIA/garak",
-    "description": "the LLM vulnerability scanner",
-    "metric": "★ 12,884",
+    "title": "golang / go",
+    "url": "https://github.com/golang/go",
+    "description": "The Go programming language",
+    "metric": "★ 138,407",
     "extra": {
-      "language": "Python",
-      "stars": "12,884",
-      "forks": "1,898",
-      "stars_today": "508 stars today"
+      "language": "Go",
+      "stars": "138,407",
+      "forks": "19,615",
+      "stars_today": "45 stars today"
     }
   },
   {
     "rank": 7,
-    "title": "google-research / harness2",
-    "url": "https://github.com/google-research/harness2",
-    "description": "",
-    "metric": "★ 33,007",
+    "title": "dmlc / xgboost",
+    "url": "https://github.com/dmlc/xgboost",
+    "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "metric": "★ 29,172",
     "extra": {
-      "language": "Python",
-      "stars": "33,007",
-      "forks": "3,237",
-      "stars_today": "839 stars today"
+      "language": "C++",
+      "stars": "29,172",
+      "forks": "9,046",
+      "stars_today": "5 stars today"
     }
   },
   {
     "rank": 8,
-    "title": "alibaba / open-code-review",
-    "url": "https://github.com/alibaba/open-code-review",
-    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-    "metric": "★ 60,319",
+    "title": "vllm-project / vllm",
+    "url": "https://github.com/vllm-project/vllm",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "metric": "★ 99,428",
     "extra": {
-      "language": "Go",
-      "stars": "60,319",
-      "forks": "4,676",
-      "stars_today": "419 stars today"
+      "language": "Python",
+      "stars": "99,428",
+      "forks": "26,716",
+      "stars_today": "55 stars today"
     }
   },
   {
     "rank": 9,
-    "title": "openhackai / OpenHack",
-    "url": "https://github.com/openhackai/OpenHack",
-    "description": "The #1 Open Source Pentest Harness",
-    "metric": "★ 5,701",
+    "title": "n8n-io / n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "metric": "★ 215,154",
     "extra": {
       "language": "TypeScript",
-      "stars": "5,701",
-      "forks": "849",
-      "stars_today": "821 stars today"
+      "stars": "215,154",
+      "forks": "61,967",
+      "stars_today": "139 stars today"
     }
   },
   {
     "rank": 10,
-    "title": "MengTo / Skills",
-    "url": "https://github.com/MengTo/Skills",
-    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-    "metric": "★ 13,628",
+    "title": "electron / electron",
+    "url": "https://github.com/electron/electron",
+    "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+    "metric": "★ 124,524",
     "extra": {
-      "language": "HTML",
-      "stars": "13,628",
-      "forks": "1,419",
-      "stars_today": "571 stars today"
+      "language": "C++",
+      "stars": "124,524",
+      "forks": "18,021",
+      "stars_today": "17 stars today"
     }
   },
   {
     "rank": 11,
-    "title": "1jehuang / jcode",
-    "url": "https://github.com/1jehuang/jcode",
-    "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "metric": "★ 23,942",
+    "title": "eslint / eslint",
+    "url": "https://github.com/eslint/eslint",
+    "description": "Find and fix problems in your JavaScript code.",
+    "metric": "★ 27,781",
     "extra": {
-      "language": "Rust",
-      "stars": "23,942",
-      "forks": "2,789",
-      "stars_today": "269 stars today"
+      "language": "JavaScript",
+      "stars": "27,781",
+      "forks": "5,241",
+      "stars_today": "4 stars today"
     }
   },
   {
     "rank": 12,
-    "title": "twbs / bootstrap",
-    "url": "https://github.com/twbs/bootstrap",
-    "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-    "metric": "★ 175,636",
+    "title": "ruvnet / RuView",
+    "url": "https://github.com/ruvnet/RuView",
+    "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+    "metric": "★ 110,079",
     "extra": {
-      "language": "JavaScript",
-      "stars": "175,636",
-      "forks": "78,595",
-      "stars_today": "310 stars today"
+      "language": "Rust",
+      "stars": "110,079",
+      "forks": "14,182",
+      "stars_today": "649 stars today"
     }
   },
   {
     "rank": 13,
-    "title": "nextlevelbuilder / ui-ux-pro-max-skill",
-    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-    "metric": "★ 168,414",
+    "title": "gohugoio / hugo",
+    "url": "https://github.com/gohugoio/hugo",
+    "description": "The world’s fastest framework for building websites.",
+    "metric": "★ 90,885",
     "extra": {
-      "language": "Python",
-      "stars": "168,414",
-      "forks": "17,596",
-      "stars_today": "1,255 stars today"
+      "language": "Go",
+      "stars": "90,885",
+      "forks": "8,493",
+      "stars_today": "14 stars today"
     }
   },
   {
     "rank": 14,
-    "title": "fastrepl / anarlog",
-    "url": "https://github.com/fastrepl/anarlog",
-    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "metric": "★ 13,769",
+    "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "metric": "★ 168,584",
     "extra": {
-      "language": "Rust",
-      "stars": "13,769",
-      "forks": "1,030",
-      "stars_today": "648 stars today"
+      "language": "Python",
+      "stars": "168,584",
+      "forks": "17,604",
+      "stars_today": "1,249 stars today"
     }
   },
   {
     "rank": 15,
-    "title": "earendil-works / pi",
-    "url": "https://github.com/earendil-works/pi",
-    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-    "metric": "★ 128,929",
+    "title": "mongodb / mongo",
+    "url": "https://github.com/mongodb/mongo",
+    "description": "The MongoDB Database",
+    "metric": "★ 28,787",
     "extra": {
-      "language": "TypeScript",
-      "stars": "128,929",
-      "forks": "16,757",
-      "stars_today": "534 stars today"
+      "language": "C++",
+      "stars": "28,787",
+      "forks": "5,880",
+      "stars_today": "7 stars today"
     }
   },
   {
     "rank": 16,
-    "title": "Jakubantalik / transitions.dev",
-    "url": "https://github.com/Jakubantalik/transitions.dev",
-    "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-    "metric": "★ 7,871",
+    "title": "keycloak / keycloak",
+    "url": "https://github.com/keycloak/keycloak",
+    "description": "Open Source Identity and Access Management For Modern Applications and Services",
+    "metric": "★ 38,597",
     "extra": {
-      "language": "HTML",
-      "stars": "7,871",
-      "forks": "368",
-      "stars_today": "495 stars today"
+      "language": "Java",
+      "stars": "38,597",
+      "forks": "9,416",
+      "stars_today": "23 stars today"
     }
   },
   {
     "rank": 17,
-    "title": "vitejs / vite",
-    "url": "https://github.com/vitejs/vite",
-    "description": "Next generation frontend tooling. It's fast!",
-    "metric": "★ 85,018",
+    "title": "kalil0321 / reverse-api-engineer",
+    "url": "https://github.com/kalil0321/reverse-api-engineer",
+    "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "metric": "★ 8,661",
     "extra": {
-      "language": "TypeScript",
-      "stars": "85,018",
-      "forks": "9,352",
-      "stars_today": "291 stars today"
+      "language": "Python",
+      "stars": "8,661",
+      "forks": "860",
+      "stars_today": "851 stars today"
     }
   },
   {
     "rank": 18,
-    "title": "Leonxlnx / cinetic",
-    "url": "https://github.com/Leonxlnx/cinetic",
-    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-    "metric": "★ 11,483",
+    "title": "NVIDIA / NOCA",
+    "url": "https://github.com/NVIDIA/NOCA",
+    "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "metric": "★ 11,213",
     "extra": {
-      "language": "TypeScript",
-      "stars": "11,483",
-      "forks": "714",
-      "stars_today": "1,287 stars today"
+      "language": "Python",
+      "stars": "11,213",
+      "forks": "926",
+      "stars_today": "2,957 stars today"
     }
   },
   {
     "rank": 19,
-    "title": "hacksider / Deep-Live-Cam",
-    "url": "https://github.com/hacksider/Deep-Live-Cam",
-    "description": "real time face swap and one-click video deepfake with only a single image",
-    "metric": "★ 101,444",
+    "title": "earendil-works / pi",
+    "url": "https://github.com/earendil-works/pi",
+    "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "metric": "★ 128,987",
     "extra": {
-      "language": "Python",
-      "stars": "101,444",
-      "forks": "14,807",
-      "stars_today": "858 stars today"
+      "language": "TypeScript",
+      "stars": "128,987",
+      "forks": "16,766",
+      "stars_today": "526 stars today"
+    }
+  },
+  {
+    "rank": 20,
+    "title": "appwrite / appwrite",
+    "url": "https://github.com/appwrite/appwrite",
+    "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+    "metric": "★ 59,229",
+    "extra": {
+      "language": "TypeScript",
+      "stars": "59,229",
+      "forks": "5,941",
+      "stars_today": "34 stars today"
+    }
+  },
+  {
+    "rank": 21,
+    "title": "alibaba / open-code-review",
+    "url": "https://github.com/alibaba/open-code-review",
+    "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "metric": "★ 60,393",
+    "extra": {
+      "language": "Go",
+      "stars": "60,393",
+      "forks": "4,680",
+      "stars_today": "414 stars today"
+    }
+  },
+  {
+    "rank": 22,
+    "title": "mrdoob / three.js",
+    "url": "https://github.com/mrdoob/three.js",
+    "description": "JavaScript 3D Library.",
+    "metric": "★ 122,304",
+    "extra": {
+      "language": "JavaScript",
+      "stars": "122,304",
+      "forks": "37,468",
+      "stars_today": "150 stars today"
+    }
+  },
+  {
+    "rank": 23,
+    "title": "evanw / esbuild",
+    "url": "https://github.com/evanw/esbuild",
+    "description": "An extremely fast bundler for the web",
+    "metric": "★ 40,322",
+    "extra": {
+      "language": "Go",
+      "stars": "40,322",
+      "forks": "1,446",
+      "stars_today": "4 stars today"
     }
   }
 ]
