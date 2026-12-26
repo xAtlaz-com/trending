@@ -1,100 +1,128 @@
 [
   {
     "rank": 1,
-    "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
-    "url": "https://www.v2ex.com/t/1267570",
-    "description": "今早公司开了一次会，我们公司本身就是一家小公司。\n目前主做硬件集成 和软件开发，工厂智能制造，化工，能源行业都有涉及，\n但是回款很难，今年做的几个项目都不好回款，目前老板说已经准备起诉了。\n关键是现在大模型的能力非常强，之前的客户，现在稍微懂点业务的，都能用 workbuddy 自己搞出来小系统了\n虽然不是很完美，但是强在人家懂业务，做出来的东西非常贴合自己的工厂使用习惯。\n那作为研发公司，软件公司，你还能提供什么价值？\n业务 你没人家懂，技术又不值钱，人家也能用 AI 工具做出来了，而且都踏马迭代了。\n2026 年都已经这样了。\n2027 年我估计直接就完了。\n各位锻炼身体，准备铁人三项吧。",
-    "metric": "116 回复",
-    "metric_value": 116,
-    "extra": {
-      "node": "职场话题",
-      "node_name": "career",
-      "author": "qxmqh",
-      "last_touched": 1798247633
-    }
-  },
-  {
-    "rank": 2,
-    "title": "你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?",
-    "url": "https://www.v2ex.com/t/1267469",
-    "description": "先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了.\n现在有了 AI 我又重启了这条路, 发现一个人可以完成.\n再说我朋友: 之前一直想做一款给自己孩子用的 APP, 但是无奈他不会编程, 现在他也做到了.\n你有哪些之前未实现, 但现在实现了的东西, 可以讲讲?",
-    "metric": "102 回复",
-    "metric_value": 102,
-    "extra": {
-      "node": "🤖Vibe Coding",
-      "node_name": "vibecoding",
-      "author": "betteron",
-      "last_touched": 1798228496
-    }
-  },
-  {
-    "rank": 3,
-    "title": "被告知评优取消，有点难受",
-    "url": "https://www.v2ex.com/t/1267534",
-    "description": "刚才 HR 发消息通知，因为今年迟到次数太多，绩效评优被取消了（年终奖翻倍+额外年假）。\n我看了下考勤记录，今年迟到 10 次。因为是骑小电驴通勤，基本都是下雨迟到的，而且迟到时间绝大多数在 2 分钟之内。\n本来是可以用年假抵的，前几年我和同事都是这么做的。但是今年因为突发事件，再加上预留了国庆旅游的假期，年假很早就用完了。一开始觉得迟到了扣全勤奖也就认了，没想到还跟绩效挂钩。\n自认为今年工作做得不错，直属领导和部门领导都给了较高的绩效，没想到因为考勤取消了。",
-    "metric": "78 回复",
-    "metric_value": 78,
-    "extra": {
-      "node": "职场话题",
-      "node_name": "career",
-      "author": "WWW888",
-      "last_touched": 1798222948
-    }
-  },
-  {
-    "rank": 4,
-    "title": "现在工作基本全部自动化了，但是我悄悄的没有告诉别人",
-    "url": "https://www.v2ex.com/t/1267480",
-    "description": "需求文档过几轮分析之后，\n所有 dev 服务全部 用 rust 即十倍速度启动，\n接口模拟器样式调试，全部 batch 调试，\n所有卡点都被我写成 skill 了。\n神策，阿里云日志，全部自动查。\n测试直接 agent device 自动自测试跑，可以 7*24 小时。\n你们怎么样？ 说实话我不大敢告诉团队其他人和+1 +2。\n基本上所有办公室工作都可以进行这种改造，差的就是卡点基础设施，我可以这么描述",
-    "metric": "67 回复",
-    "metric_value": 67,
-    "extra": {
-      "node": "职场话题",
-      "node_name": "career",
-      "author": "FreshOldMan",
-      "last_touched": 1798222901
-    }
-  },
-  {
-    "rank": 5,
-    "title": "有哪些第三方平台购买 deepseek token 值得推荐?",
-    "url": "https://www.v2ex.com/t/1267566",
-    "description": "一直在用 deepseek，一个月下来也得几百块消费，我看到有人写过 opencode 我没用过不知道怎么样，还有哪些第三方的平台值得推荐吗?",
-    "metric": "57 回复",
-    "metric_value": 57,
-    "extra": {
-      "node": "程序员",
-      "node_name": "programmer",
-      "author": "cirenbucunzai",
-      "last_touched": 1798214449
-    }
-  },
-  {
-    "rank": 6,
     "title": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码",
     "url": "https://www.v2ex.com/t/1267636",
     "description": "前言\n先祝大家圣诞节和周末快乐！\n之前重心主要是 macOS 和 Windows，后面发现还是手机端用户多，后续打算重视起来，当前安卓端应该还有一些小问题，还请见谅，后续会持续迭代优化。\n下个版本新功能预告：原生 HDR、学习模式支持日语、飞牛影视、服务器线路（支持自动切换）\n\n送码\n前 20 个评论区发送邮箱地址，我会直接发送兑换码\n然后是抽 20 个码，评论区回复即可（前 20 个不再参与），抽中的 v 友需要提供下邮箱地址\n如果发现功能 bug（公益服白名单的问题不算哦）或 UI 交互不合理的地方，将直接送码，还请大家多多试用，哈哈\n兑换码使用姿势：设置-&gt;Vidzer Pro-&",
-    "metric": "57 回复",
-    "metric_value": 57,
+    "metric": "71 回复",
+    "metric_value": 71,
     "extra": {
       "node": "分享创造",
       "node_name": "create",
       "author": "trumpmaga",
-      "last_touched": 1798247502
+      "last_touched": 1798271407
+    }
+  },
+  {
+    "rank": 2,
+    "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
+    "url": "https://www.v2ex.com/t/1267747",
+    "description": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原生桌面影院播放器 —— Vision，发来请各位 V 友体验拍砖。\n\n核心特性\n\n\n真 4K HDR 与实时画质增强\n底层 libmpv gpu-next 原生硬解，支持 10-bit HDR 原色输出、暗部去色带、实时清晰度增强、功放/回音壁无损音频直通与夜间人声增强。\n\n\n\n多存储源一站聚合\n本地硬盘、SMB、We",
+    "metric": "52 回复",
+    "metric_value": 52,
+    "extra": {
+      "node": "分享创造",
+      "node_name": "create",
+      "author": "1024pb",
+      "last_touched": 1798181357
+    }
+  },
+  {
+    "rank": 3,
+    "title": "被 OpenAI Skydive 震撼到了，明年又一批人失业也许不是危言耸听",
+    "url": "https://www.v2ex.com/t/1267653",
+    "description": "今天公司部门开大会，领导现场演示 OpenAI Skydive 。  他演示了 2 个场景。",
+    "metric": "36 回复",
+    "metric_value": 36,
+    "extra": {
+      "node": "OpenAI",
+      "node_name": "openai",
+      "author": "skills",
+      "last_touched": 1798269297
+    }
+  },
+  {
+    "rank": 4,
+    "title": "做了一个工位养生 app。送码",
+    "url": "https://www.v2ex.com/t/1267623",
+    "description": "程序员们是久坐的群体，苦于找不到合适的工位轻锻炼 app，然后我让 AI 快速搓了一个。\nAPP 名字「松一拍」，英文名「Mellow Minute」\n这是一款面向工位场景的 1 分钟轻运动 App，适合久坐、午饭后和下午犯困时做一点温和的动作。动作、节拍、练习记录和提醒都在设备上运行。\n演示：\n\n已经上架 apple store。\nhttps://apps.apple.com/cn/app/id6847752184\n这次送 30 个 Pro 永久会员 Apple 兑换码，想找一些真实用户试用后给反馈。兑换码来自 App Store Connect 的同一批次，每个代码只能使用一次。先到先得！",
+    "metric": "35 回复",
+    "metric_value": 35,
+    "extra": {
+      "node": "分享创造",
+      "node_name": "create",
+      "author": "gggyyybbb",
+      "last_touched": 1798219669
+    }
+  },
+  {
+    "rank": 5,
+    "title": "每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？",
+    "url": "https://www.v2ex.com/t/1267774",
+    "description": "",
+    "metric": "33 回复",
+    "metric_value": 33,
+    "extra": {
+      "node": "程序员",
+      "node_name": "programmer",
+      "author": "Capcom",
+      "last_touched": 1798273107
+    }
+  },
+  {
+    "rank": 6,
+    "title": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
+    "url": "https://www.v2ex.com/t/1267730",
+    "description": "打开同样的一个 wails3 项目，没有在控制台运行项目，只是打开而已，都装的正常的语法相关插件，zed 就起了一堆进程占用 2.5 个 G，VSCode 的插件实际上装得还多点，才占用 1 个 G 多点。\n让 codex 分析了下 zed 内存占用情况也是正常占用，那么为啥不就用 VSCode 呢🤣",
+    "metric": "32 回复",
+    "metric_value": 32,
+    "extra": {
+      "node": "程序员",
+      "node_name": "programmer",
+      "author": "TirionHo",
+      "last_touched": 1798272748
     }
   },
   {
     "rank": 7,
-    "title": "关于个人的一些内容",
-    "url": "https://www.v2ex.com/t/1267650",
-    "description": "先说一下自己的情况：性别男，已经马上 30 岁了。\n至今没有谈过一次恋爱，如今岁数大了，天天被催婚，但是相亲多年，相了几十个还是一个没成。也算是挺失败的，其实我也很想找一个，但是之前因为身体的原因错过了不少个。\n我觉得自己性功能不行，我从小学五年级（大概十一二岁）开始就第一次手淫了，到现在也有快二十年了。\n小学初中高中甚至到了大学阶段其实都不算频繁，最多一周可能两三次。但是因为一些错误的知识导致我从高中开始就感觉自己不行了，其实那时候应该是正常的，但是看多了，和自己一对比，老是感觉自己不行。那时候有一个女的还挺喜欢我，我们呢时候也在试着交往，但是后面就是因为这个原因我一直没敢跟女的确定，这个也",
-    "metric": "47 回复",
-    "metric_value": 47,
+    "title": "求分享宝藏软件",
+    "url": "https://www.v2ex.com/t/1267771",
+    "description": "随着 AI 爆发，出现了很多 Rust 开发的高性能软件，最近发现了几个都特别好用，颜值高，速度快，占用低\nDBX 数据库链接软件\nMotty ssh 链接客户端\nRustyFiles 资源管理器\n这几个软件都特别好用，相信随着 AI 发展，会有越来越多的好软件出现，想问问兄弟们，有哪些新出来的宝藏软件，不限功能，不限行业，推荐一下，最好是开源的！",
+    "metric": "29 回复",
+    "metric_value": 29,
     "extra": {
-      "node": "生活",
-      "node_name": "life",
-      "author": "faithf",
-      "last_touched": 1798234326
+      "node": "问与答",
+      "node_name": "qna",
+      "author": "Xinu",
+      "last_touched": 1798270322
+    }
+  },
+  {
+    "rank": 8,
+    "title": "一加 6T，海鲜市场很便宜啊，买来刷机玩有坑吗",
+    "url": "https://www.v2ex.com/t/1267733",
+    "description": "闲鱼挂牌价格（2026-12-25）：本次看到约 ¥280–330；例如 85 新 ¥289、8+128GB ¥330，",
+    "metric": "27 回复",
+    "metric_value": 27,
+    "extra": {
+      "node": "问与答",
+      "node_name": "qna",
+      "author": "YanZhang",
+      "last_touched": 1798272020
+    }
+  },
+  {
+    "rank": 9,
+    "title": "2027 年 anthropic 的结局会是怎么样？",
+    "url": "https://www.v2ex.com/t/1267759",
+    "description": "年初 opus4.6 惊艳登场，年末 opus5.6 发布，好像没有像当初那样遥遥领先。现在 astra 和 Neon 也这么好用，加上 A÷这些迷之操作，这家公司明年还能撑住吗",
+    "metric": "25 回复",
+    "metric_value": 25,
+    "extra": {
+      "node": "Claude",
+      "node_name": "claude",
+      "author": "zhenyufang162",
+      "last_touched": 1798272571
     }
   }
 ]
