@@ -18,45 +18,31 @@
     "title": "每个人都能很快地做软件给自己用，100% 满足自己的需求，那还有什么必要去用别人做的软件？",
     "url": "https://www.v2ex.com/t/1267774",
     "description": "",
-    "metric": "71 回复",
-    "metric_value": 71,
+    "metric": "76 回复",
+    "metric_value": 76,
     "extra": {
       "node": "程序员",
       "node_name": "programmer",
       "author": "Capcom",
-      "last_touched": 1798326245
+      "last_touched": 1798336036
     }
   },
   {
     "rank": 3,
-    "title": "zed 内存占用明明比 VSCode 更高，怎么就是轻量级呢？",
-    "url": "https://www.v2ex.com/t/1267730",
-    "description": "打开同样的一个 wails3 项目，没有在控制台运行项目，只是打开而已，都装的正常的语法相关插件，zed 就起了一堆进程占用 2.5 个 G，VSCode 的插件实际上装得还多点，才占用 1 个 G 多点。\n让 codex 分析了下 zed 内存占用情况也是正常占用，那么为啥不就用 VSCode 呢🤣",
-    "metric": "54 回复",
-    "metric_value": 54,
-    "extra": {
-      "node": "程序员",
-      "node_name": "programmer",
-      "author": "TirionHo",
-      "last_touched": 1798308578
-    }
-  },
-  {
-    "rank": 4,
     "title": "AI 时代的暴论：大专生+AI > 985",
     "url": "https://www.v2ex.com/t/1267806",
     "description": "大专定理：\n\n证明 1：\n\n证明 2：\n\n网友评论：\n早知道上大专了！",
-    "metric": "51 回复",
-    "metric_value": 51,
+    "metric": "57 回复",
+    "metric_value": 57,
     "extra": {
       "node": "分享发现",
       "node_name": "share",
       "author": "noahjsn",
-      "last_touched": 1798319795
+      "last_touched": 1798338046
     }
   },
   {
-    "rank": 5,
+    "rank": 4,
     "title": "求分享宝藏软件",
     "url": "https://www.v2ex.com/t/1267771",
     "description": "随着 AI 爆发，出现了很多 Rust 开发的高性能软件，最近发现了几个都特别好用，颜值高，速度快，占用低\nDBX 数据库链接软件\nMotty ssh 链接客户端\nRustyFiles 资源管理器\n这几个软件都特别好用，相信随着 AI 发展，会有越来越多的好软件出现，想问问兄弟们，有哪些新出来的宝藏软件，不限功能，不限行业，推荐一下，最好是开源的！",
@@ -70,7 +56,35 @@
     }
   },
   {
+    "rank": 5,
+    "title": "2027 年 anthropic 的结局会是怎么样？",
+    "url": "https://www.v2ex.com/t/1267759",
+    "description": "年初 opus4.6 惊艳登场，年末 opus5.6 发布，好像没有像当初那样遥遥领先。现在 astra 和 Neon 也这么好用，加上 A÷这些迷之操作，这家公司明年还能撑住吗",
+    "metric": "41 回复",
+    "metric_value": 41,
+    "extra": {
+      "node": "Claude",
+      "node_name": "claude",
+      "author": "zhenyufang162",
+      "last_touched": 1798305550
+    }
+  },
+  {
     "rank": 6,
+    "title": "各位娃爸，都给娃买了啥保险",
+    "url": "https://www.v2ex.com/t/1267752",
+    "description": "",
+    "metric": "39 回复",
+    "metric_value": 39,
+    "extra": {
+      "node": "生活",
+      "node_name": "life",
+      "author": "tmdgri",
+      "last_touched": 1798313897
+    }
+  },
+  {
+    "rank": 7,
     "title": "兄弟们，我还是购买了 115 永 v",
     "url": "https://www.v2ex.com/t/1267776",
     "description": "经过调查，发现先买够 5 年会员，开通长期高级会员只要 900。最终花费 167*5+900=1735.空间可以多 250T.\n加上前两个月买的一年会员费，也就是差不多 2000 开了个 300 多 T 的永 v，可能最近人有点麻，会来搞这种东西",
@@ -84,59 +98,45 @@
     }
   },
   {
-    "rank": 7,
-    "title": "2027 年 anthropic 的结局会是怎么样？",
-    "url": "https://www.v2ex.com/t/1267759",
-    "description": "年初 opus4.6 惊艳登场，年末 opus5.6 发布，好像没有像当初那样遥遥领先。现在 astra 和 Neon 也这么好用，加上 A÷这些迷之操作，这家公司明年还能撑住吗",
-    "metric": "38 回复",
-    "metric_value": 38,
-    "extra": {
-      "node": "Claude",
-      "node_name": "claude",
-      "author": "zhenyufang162",
-      "last_touched": 1798305550
-    }
-  },
-  {
     "rank": 8,
-    "title": "各位娃爸，都给娃买了啥保险",
-    "url": "https://www.v2ex.com/t/1267752",
-    "description": "",
-    "metric": "35 回复",
-    "metric_value": 35,
+    "title": "0.006 一张的 gpt-image 生图大家需要吗",
+    "url": "https://www.v2ex.com/t/1267861",
+    "description": "https://www.damaomao.cc\n注册后留 ID 送 50 张生图额度\n同时也有原生 4k 通道和 gemini-nano-banana-3 可选",
+    "metric": "26 回复",
+    "metric_value": 26,
     "extra": {
-      "node": "生活",
-      "node_name": "life",
-      "author": "tmdgri",
-      "last_touched": 1798299497
+      "node": "推广",
+      "node_name": "promotions",
+      "author": "lscho",
+      "last_touched": 1798317945
     }
   },
   {
     "rank": 9,
-    "title": "一加 6T，海鲜市场很便宜啊，买来刷机玩有坑吗",
-    "url": "https://www.v2ex.com/t/1267733",
-    "description": "闲鱼挂牌价格（2026-12-25）：本次看到约 ¥280–330；例如 85 新 ¥289、8+128GB ¥330，",
-    "metric": "30 回复",
-    "metric_value": 30,
+    "title": "提一句远东历史就涉“煽动仇恨”？中国游客海参崴被罚 810 元，差点遭俄罗斯驱逐",
+    "url": "https://www.v2ex.com/t/1267818",
+    "description": "一位中国游客在俄罗斯海参崴发微信朋友圈视频提起远东历史被判“煽动仇恨”，遭罚款。\n腾讯网🔗\n联合早报🔗\n网易新闻🔗\n这件事告诉你，在一些国家只要你入境了你的所有社交账号都会遭到当局监控。\n符拉迪沃斯托克是俄罗斯太平洋沿岸的重要港口，也是俄太平洋舰队司令部所在地。清政府在 1858 年和 1860 年先后同沙俄签订《瑷珲条约》和《中俄北京条约》，失去大片东北领土，海参崴在 1860 年划归俄国。",
+    "metric": "23 回复",
+    "metric_value": 23,
     "extra": {
-      "node": "问与答",
-      "node_name": "qna",
-      "author": "YanZhang",
-      "last_touched": 1798285561
+      "node": "旅行",
+      "node_name": "travel",
+      "author": "ChrisFreeMan",
+      "last_touched": 1798337588
     }
   },
   {
     "rank": 10,
-    "title": "早上重置了，明天 8 点前还有一次重置，中午午还有一张重置卡过期",
-    "url": "https://www.v2ex.com/t/1267728",
-    "description": "用不完了，做点啥好呢？",
+    "title": "有没有比官网便宜一些的正规大厂中转推荐？",
+    "url": "https://www.v2ex.com/t/1267775",
+    "description": "之前用过一些中转，踩了不少坑，掺水的实在太多了，用着总感觉不太放心，有些还不如直接用官网。\n主要还是想找个性价比高的，官网虽然稳定，但价格确实有点贵，长期用下来成本也不低。\n便宜的小中转又不太敢用，感觉还是正规大厂做的中转靠谱一些。\n想问问大家，有没有比官网便宜一些，质量和稳定性又有保障的正规大厂中转？最好是自己长期用过的，想听听真实体验。",
     "metric": "22 回复",
     "metric_value": 22,
     "extra": {
       "node": "OpenAI",
       "node_name": "openai",
-      "author": "jiuzhougege",
-      "last_touched": 1798288026
+      "author": "ccai",
+      "last_touched": 1798290721
     }
   }
 ]
