@@ -1,171 +1,145 @@
 [
   {
     "rank": 1,
-    "title": "Thysrael / Horizon",
-    "url": "https://github.com/Thysrael/Horizon",
-    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-    "metric": "★ 21,853",
+    "title": "0x0funky / agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "metric": "★ 10,515",
     "extra": {
       "language": "Python",
-      "stars": "21,853",
-      "forks": "2,902",
-      "stars_today": "1,579 stars today"
+      "stars": "10,515",
+      "forks": "912",
+      "stars_today": "1,490 stars today"
     }
   },
   {
     "rank": 2,
-    "title": "0x0funky / agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "metric": "★ 9,730",
+    "title": "Thysrael / Horizon",
+    "url": "https://github.com/Thysrael/Horizon",
+    "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+    "metric": "★ 22,461",
     "extra": {
       "language": "Python",
-      "stars": "9,730",
-      "forks": "869",
-      "stars_today": "770 stars today"
+      "stars": "22,461",
+      "forks": "2,953",
+      "stars_today": "1,851 stars today"
     }
   },
   {
     "rank": 3,
-    "title": "Panniantong / Agent-Reach",
-    "url": "https://github.com/Panniantong/Agent-Reach",
-    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-    "metric": "★ 127,669",
+    "title": "thisnick / agent-wechat",
+    "url": "https://github.com/thisnick/agent-wechat",
+    "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "metric": "★ 3,362",
     "extra": {
-      "language": "Python",
-      "stars": "127,669",
-      "forks": "11,556",
-      "stars_today": "1,913 stars today"
+      "language": "Rust",
+      "stars": "3,362",
+      "forks": "1,538",
+      "stars_today": "873 stars today"
     }
   },
   {
     "rank": 4,
-    "title": "sergebulaev / linkedin-skills",
-    "url": "https://github.com/sergebulaev/linkedin-skills",
-    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-    "metric": "★ 8,388",
+    "title": "BitterSecurity / Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "description": "Autonomous Hacking Agent for Red Team",
+    "metric": "★ 27,716",
     "extra": {
       "language": "Python",
-      "stars": "8,388",
-      "forks": "1,172",
-      "stars_today": "675 stars today"
+      "stars": "27,716",
+      "forks": "4,870",
+      "stars_today": "1,547 stars today"
     }
   },
   {
     "rank": 5,
-    "title": "google / or-tools",
-    "url": "https://github.com/google/or-tools",
-    "description": "Google's Operations Research tools:",
-    "metric": "★ 16,196",
+    "title": "NVIDIA / warp",
+    "url": "https://github.com/NVIDIA/warp",
+    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "metric": "★ 8,599",
     "extra": {
-      "language": "C++",
-      "stars": "16,196",
-      "forks": "2,770",
-      "stars_today": "649 stars today"
+      "language": "Python",
+      "stars": "8,599",
+      "forks": "864",
+      "stars_today": "680 stars today"
     }
   },
   {
     "rank": 6,
-    "title": "opendatalab / MinerU",
-    "url": "https://github.com/opendatalab/MinerU",
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "metric": "★ 87,654",
+    "title": "lusor-ai / lusor",
+    "url": "https://github.com/lusor-ai/lusor",
+    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "metric": "★ 2,464",
     "extra": {
-      "language": "Python",
-      "stars": "87,654",
-      "forks": "7,130",
-      "stars_today": "963 stars today"
+      "language": "TypeScript",
+      "stars": "2,464",
+      "forks": "393",
+      "stars_today": "922 stars today"
     }
   },
   {
     "rank": 7,
-    "title": "google-gemini / demolab",
-    "url": "https://github.com/google-gemini/demolab",
-    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-    "metric": "★ 11,512",
+    "title": "google / or-tools",
+    "url": "https://github.com/google/or-tools",
+    "description": "Google's Operations Research tools:",
+    "metric": "★ 16,440",
     "extra": {
-      "language": "JavaScript",
-      "stars": "11,512",
-      "forks": "711",
-      "stars_today": "504 stars today"
+      "language": "C++",
+      "stars": "16,440",
+      "forks": "2,792",
+      "stars_today": "604 stars today"
     }
   },
   {
     "rank": 8,
-    "title": "openai / whisper",
-    "url": "https://github.com/openai/whisper",
-    "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-    "metric": "★ 116,560",
+    "title": "yushui2022 / Moltskin-Browser",
+    "url": "https://github.com/yushui2022/Moltskin-Browser",
+    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "metric": "★ 1,574",
     "extra": {
       "language": "Python",
-      "stars": "116,560",
-      "forks": "14,135",
-      "stars_today": "204 stars today"
+      "stars": "1,574",
+      "forks": "279",
+      "stars_today": "532 stars today"
     }
   },
   {
     "rank": 9,
-    "title": "yushui2022 / Moltskin-Browser",
-    "url": "https://github.com/yushui2022/Moltskin-Browser",
-    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-    "metric": "★ 1,481",
+    "title": "Panniantong / Agent-Reach",
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "metric": "★ 128,440",
     "extra": {
       "language": "Python",
-      "stars": "1,481",
-      "forks": "263",
-      "stars_today": "227 stars today"
+      "stars": "128,440",
+      "forks": "11,592",
+      "stars_today": "2,228 stars today"
     }
   },
   {
     "rank": 10,
-    "title": "HeyPuter / everything",
-    "url": "https://github.com/HeyPuter/everything",
-    "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-    "metric": "★ 15,503",
+    "title": "opendatalab / MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "metric": "★ 88,152",
     "extra": {
-      "language": "JavaScript",
-      "stars": "15,503",
-      "forks": "1,544",
-      "stars_today": "1,529 stars today"
+      "language": "Python",
+      "stars": "88,152",
+      "forks": "7,153",
+      "stars_today": "1,076 stars today"
     }
   },
   {
     "rank": 11,
-    "title": "agegr / pi-web",
-    "url": "https://github.com/agegr/pi-web",
-    "description": "Web UI for the pi coding agent",
-    "metric": "★ 9,674",
-    "extra": {
-      "language": "TypeScript",
-      "stars": "9,674",
-      "forks": "1,456",
-      "stars_today": "200 stars today"
-    }
-  },
-  {
-    "rank": 12,
-    "title": "lusor-ai / lusor",
-    "url": "https://github.com/lusor-ai/lusor",
-    "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-    "metric": "★ 2,085",
-    "extra": {
-      "language": "TypeScript",
-      "stars": "2,085",
-      "forks": "362",
-      "stars_today": "58 stars today"
-    }
-  },
-  {
-    "rank": 13,
-    "title": "NVIDIA / warp",
-    "url": "https://github.com/NVIDIA/warp",
-    "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-    "metric": "★ 8,366",
+    "title": "sergebulaev / linkedin-skills",
+    "url": "https://github.com/sergebulaev/linkedin-skills",
+    "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "metric": "★ 8,786",
     "extra": {
       "language": "Python",
-      "stars": "8,366",
-      "forks": "847",
-      "stars_today": "230 stars today"
+      "stars": "8,786",
+      "forks": "1,192",
+      "stars_today": "911 stars today"
     }
   }
 ]

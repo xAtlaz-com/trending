@@ -1,381 +1,439 @@
 {
   "source": "twitter",
-  "updated_at": "2026-12-28T08:48:39+00:00",
+  "updated_at": "2026-12-28T19:54:19+00:00",
   "count": 50,
   "items": [
     {
       "rank": 1,
-      "title": "キューバ",
-      "url": "https://twitter.com/search?q=%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%90",
+      "title": "Cuba",
+      "url": "https://twitter.com/search?q=Cuba",
+      "metric": "5.2M",
+      "extra": {
+        "raw_count": "5.2M"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Trump",
+      "url": "https://twitter.com/search?q=Trump",
+      "metric": "2.7M",
+      "extra": {
+        "raw_count": "2.7M"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Venezuela",
+      "url": "https://twitter.com/search?q=Venezuela",
+      "metric": "397K",
+      "extra": {
+        "raw_count": "397K"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Epstein",
+      "url": "https://twitter.com/search?q=Epstein",
+      "metric": "497K",
+      "extra": {
+        "raw_count": "497K"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "China",
+      "url": "https://twitter.com/search?q=China",
+      "metric": "400K",
+      "extra": {
+        "raw_count": "400K"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "EEUU",
+      "url": "https://twitter.com/search?q=EEUU",
+      "metric": "277K",
+      "extra": {
+        "raw_count": "277K"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Iran",
+      "url": "https://twitter.com/search?q=Iran",
+      "metric": "445K",
+      "extra": {
+        "raw_count": "445K"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "#FonzedeParasiniAlmadanBitmez",
+      "url": "https://twitter.com/search?q=%23FonzedeParasiniAlmadanBitmez",
+      "metric": "",
+      "extra": {}
+    },
+    {
+      "rank": 9,
+      "title": "Havana",
+      "url": "https://twitter.com/search?q=Havana",
+      "metric": "300K",
+      "extra": {
+        "raw_count": "300K"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "lana",
+      "url": "https://twitter.com/search?q=lana",
+      "metric": "119K",
+      "extra": {
+        "raw_count": "119K"
+      }
+    },
+    {
+      "rank": 11,
+      "title": "Globe Soccer Awards",
+      "url": "https://twitter.com/search?q=Globe%20Soccer%20Awards",
+      "metric": "69K",
+      "extra": {
+        "raw_count": "69K"
+      }
+    },
+    {
+      "rank": 12,
+      "title": "Castro",
+      "url": "https://twitter.com/search?q=Castro",
+      "metric": "289K",
+      "extra": {
+        "raw_count": "289K"
+      }
+    },
+    {
+      "rank": 13,
+      "title": "#GazzeyiHisset",
+      "url": "https://twitter.com/search?q=%23GazzeyiHisset",
+      "metric": "19K",
+      "extra": {
+        "raw_count": "19K"
+      }
+    },
+    {
+      "rank": 14,
+      "title": "Rubio",
+      "url": "https://twitter.com/search?q=Rubio",
+      "metric": "276K",
+      "extra": {
+        "raw_count": "276K"
+      }
+    },
+    {
+      "rank": 15,
+      "title": "#Copterbank",
+      "url": "https://twitter.com/search?q=%23Copterbank",
+      "metric": "314K",
+      "extra": {
+        "raw_count": "314K"
+      }
+    },
+    {
+      "rank": 16,
+      "title": "ethel",
+      "url": "https://twitter.com/search?q=ethel",
+      "metric": "55K",
+      "extra": {
+        "raw_count": "55K"
+      }
+    },
+    {
+      "rank": 17,
+      "title": "La Habana",
+      "url": "https://twitter.com/search?q=La%20Habana",
+      "metric": "214K",
+      "extra": {
+        "raw_count": "214K"
+      }
+    },
+    {
+      "rank": 18,
+      "title": "#TMSFiadetutarınıaçıkla",
+      "url": "https://twitter.com/search?q=%23TMSFiadetutar%C4%B1n%C4%B1a%C3%A7%C4%B1kla",
+      "metric": "",
+      "extra": {}
+    },
+    {
+      "rank": 19,
+      "title": "#socideveloper_com",
+      "url": "https://twitter.com/search?q=%23socideveloper_com",
+      "metric": "",
+      "extra": {}
+    },
+    {
+      "rank": 20,
+      "title": "The Greatest",
+      "url": "https://twitter.com/search?q=The%20Greatest",
+      "metric": "146K",
+      "extra": {
+        "raw_count": "146K"
+      }
+    },
+    {
+      "rank": 21,
+      "title": "Florida",
+      "url": "https://twitter.com/search?q=Florida",
+      "metric": "180K",
+      "extra": {
+        "raw_count": "180K"
+      }
+    },
+    {
+      "rank": 22,
+      "title": "Communist",
+      "url": "https://twitter.com/search?q=Communist",
+      "metric": "228K",
+      "extra": {
+        "raw_count": "228K"
+      }
+    },
+    {
+      "rank": 23,
+      "title": "Black Lives Matter",
+      "url": "https://twitter.com/search?q=Black%20Lives%20Matter",
+      "metric": "50K",
+      "extra": {
+        "raw_count": "50K"
+      }
+    },
+    {
+      "rank": 24,
+      "title": "Arda Güler",
+      "url": "https://twitter.com/search?q=Arda%20G%C3%BCler",
       "metric": "27K",
       "extra": {
         "raw_count": "27K"
       }
     },
     {
-      "rank": 2,
-      "title": "精密攻撃",
-      "url": "https://twitter.com/search?q=%E7%B2%BE%E5%AF%86%E6%94%BB%E6%92%83",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 3,
-      "title": "#パズドラ年末年始キャンペーン",
-      "url": "https://twitter.com/search?q=%23%E3%83%91%E3%82%BA%E3%83%89%E3%83%A9%E5%B9%B4%E6%9C%AB%E5%B9%B4%E5%A7%8B%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 4,
-      "title": "Sheikh Hasina",
-      "url": "https://twitter.com/search?q=Sheikh%20Hasina",
-      "metric": "53K",
+      "rank": 25,
+      "title": "Taiwan",
+      "url": "https://twitter.com/search?q=Taiwan",
+      "metric": "88K",
       "extra": {
-        "raw_count": "53K"
+        "raw_count": "88K"
       }
     },
     {
-      "rank": 5,
-      "title": "#My2026onX",
-      "url": "https://twitter.com/search?q=%23My2026onX",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 6,
-      "title": "शेख हसीना",
-      "url": "https://twitter.com/search?q=%E0%A4%B6%E0%A5%87%E0%A4%96%20%E0%A4%B9%E0%A4%B8%E0%A5%80%E0%A4%A8%E0%A4%BE",
-      "metric": "18K",
+      "rank": 26,
+      "title": "The US",
+      "url": "https://twitter.com/search?q=The%20US",
+      "metric": "440K",
       "extra": {
-        "raw_count": "18K"
+        "raw_count": "440K"
       }
     },
     {
-      "rank": 7,
-      "title": "トランプ大統領表明",
-      "url": "https://twitter.com/search?q=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E5%A4%A7%E7%B5%B1%E9%A0%98%E8%A1%A8%E6%98%8E",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 8,
-      "title": "#精神年齢診断",
-      "url": "https://twitter.com/search?q=%23%E7%B2%BE%E7%A5%9E%E5%B9%B4%E9%BD%A2%E8%A8%BA%E6%96%AD",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 9,
-      "title": "#2027KademeYılı",
-      "url": "https://twitter.com/search?q=%232027KademeY%C4%B1l%C4%B1",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 10,
-      "title": "#CTWxReeonnxBokBearxMhiiPraew",
-      "url": "https://twitter.com/search?q=%23CTWxReeonnxBokBearxMhiiPraew",
-      "metric": "11K",
-      "extra": {
-        "raw_count": "11K"
-      }
-    },
-    {
-      "rank": 11,
-      "title": "Port of Havana",
-      "url": "https://twitter.com/search?q=Port%20of%20Havana",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 12,
-      "title": "Küba",
-      "url": "https://twitter.com/search?q=K%C3%BCba",
-      "metric": "20K",
-      "extra": {
-        "raw_count": "20K"
-      }
-    },
-    {
-      "rank": 13,
-      "title": "Petrapole",
-      "url": "https://twitter.com/search?q=Petrapole",
-      "metric": "18K",
-      "extra": {
-        "raw_count": "18K"
-      }
-    },
-    {
-      "rank": 14,
-      "title": "Tom Blundell",
-      "url": "https://twitter.com/search?q=Tom%20Blundell",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 15,
-      "title": "كوبا",
-      "url": "https://twitter.com/search?q=%D9%83%D9%88%D8%A8%D8%A7",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 16,
-      "title": "死刑執行",
-      "url": "https://twitter.com/search?q=%E6%AD%BB%E5%88%91%E5%9F%B7%E8%A1%8C",
+      "rank": 27,
+      "title": "Rusia",
+      "url": "https://twitter.com/search?q=Rusia",
       "metric": "45K",
       "extra": {
         "raw_count": "45K"
       }
     },
     {
-      "rank": 17,
-      "title": "puerto de La Habana",
-      "url": "https://twitter.com/search?q=puerto%20de%20La%20Habana",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 18,
-      "title": "エリオス",
-      "url": "https://twitter.com/search?q=%E3%82%A8%E3%83%AA%E3%82%AA%E3%82%B9",
-      "metric": "11K",
-      "extra": {
-        "raw_count": "11K"
-      }
-    },
-    {
-      "rank": 19,
-      "title": "軍事作戦実施",
-      "url": "https://twitter.com/search?q=%E8%BB%8D%E4%BA%8B%E4%BD%9C%E6%88%A6%E5%AE%9F%E6%96%BD",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 20,
-      "title": "任命責任",
-      "url": "https://twitter.com/search?q=%E4%BB%BB%E5%91%BD%E8%B2%AC%E4%BB%BB",
-      "metric": "20K",
-      "extra": {
-        "raw_count": "20K"
-      }
-    },
-    {
-      "rank": 21,
-      "title": "軍事攻撃",
-      "url": "https://twitter.com/search?q=%E8%BB%8D%E4%BA%8B%E6%94%BB%E6%92%83",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 22,
-      "title": "トランプ米政権",
-      "url": "https://twitter.com/search?q=%E3%83%88%E3%83%A9%E3%83%B3%E3%83%97%E7%B1%B3%E6%94%BF%E6%A8%A9",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 23,
-      "title": "オフライン版",
-      "url": "https://twitter.com/search?q=%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E7%89%88",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 24,
-      "title": "三重高校",
-      "url": "https://twitter.com/search?q=%E4%B8%89%E9%87%8D%E9%AB%98%E6%A0%A1",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 25,
-      "title": "ノーベル平和賞",
-      "url": "https://twitter.com/search?q=%E3%83%8E%E3%83%BC%E3%83%99%E3%83%AB%E5%B9%B3%E5%92%8C%E8%B3%9E",
-      "metric": "",
-      "extra": {}
-    },
-    {
-      "rank": 26,
-      "title": "Cowboys",
-      "url": "https://twitter.com/search?q=Cowboys",
-      "metric": "47K",
-      "extra": {
-        "raw_count": "47K"
-      }
-    },
-    {
-      "rank": 27,
-      "title": "デレステ",
-      "url": "https://twitter.com/search?q=%E3%83%87%E3%83%AC%E3%82%B9%E3%83%86",
-      "metric": "25K",
-      "extra": {
-        "raw_count": "25K"
-      }
-    },
-    {
       "rank": 28,
-      "title": "兵器排除",
-      "url": "https://twitter.com/search?q=%E5%85%B5%E5%99%A8%E6%8E%92%E9%99%A4",
+      "title": "غلوب سوكر",
+      "url": "https://twitter.com/search?q=%D8%BA%D9%84%D9%88%D8%A8%20%D8%B3%D9%88%D9%83%D8%B1",
       "metric": "",
       "extra": {}
     },
     {
       "rank": 29,
-      "title": "Kedepan Lebih Baik",
-      "url": "https://twitter.com/search?q=Kedepan%20Lebih%20Baik",
-      "metric": "",
-      "extra": {}
+      "title": "Kylian Mbappé",
+      "url": "https://twitter.com/search?q=Kylian%20Mbapp%C3%A9",
+      "metric": "51K",
+      "extra": {
+        "raw_count": "51K"
+      }
     },
     {
       "rank": 30,
-      "title": "Truth Social",
-      "url": "https://twitter.com/search?q=Truth%20Social",
-      "metric": "",
-      "extra": {}
+      "title": "Kuba",
+      "url": "https://twitter.com/search?q=Kuba",
+      "metric": "120K",
+      "extra": {
+        "raw_count": "120K"
+      }
     },
     {
       "rank": 31,
-      "title": "反米路線の転換目指し",
-      "url": "https://twitter.com/search?q=%E5%8F%8D%E7%B1%B3%E8%B7%AF%E7%B7%9A%E3%81%AE%E8%BB%A2%E6%8F%9B%E7%9B%AE%E6%8C%87%E3%81%97",
-      "metric": "",
-      "extra": {}
+      "title": "América Latina",
+      "url": "https://twitter.com/search?q=Am%C3%A9rica%20Latina",
+      "metric": "60K",
+      "extra": {
+        "raw_count": "60K"
+      }
     },
     {
       "rank": 32,
-      "title": "ログイン不要",
-      "url": "https://twitter.com/search?q=%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E4%B8%8D%E8%A6%81",
-      "metric": "",
-      "extra": {}
+      "title": "حمدي شكري",
+      "url": "https://twitter.com/search?q=%D8%AD%D9%85%D8%AF%D9%8A%20%D8%B4%D9%83%D8%B1%D9%8A",
+      "metric": "57K",
+      "extra": {
+        "raw_count": "57K"
+      }
     },
     {
       "rank": 33,
-      "title": "ميناء هافانا",
-      "url": "https://twitter.com/search?q=%D9%85%D9%8A%D9%86%D8%A7%D8%A1%20%D9%87%D8%A7%D9%81%D8%A7%D9%86%D8%A7",
+      "title": "زيزو",
+      "url": "https://twitter.com/search?q=%D8%B2%D9%8A%D8%B2%D9%88",
       "metric": "",
       "extra": {}
     },
     {
       "rank": 34,
-      "title": "भारतीय राष्ट्रीय कांग्रेस",
-      "url": "https://twitter.com/search?q=%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%AF%20%E0%A4%95%E0%A4%BE%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8",
-      "metric": "",
-      "extra": {}
+      "title": "EFCC",
+      "url": "https://twitter.com/search?q=EFCC",
+      "metric": "15K",
+      "extra": {
+        "raw_count": "15K"
+      }
     },
     {
       "rank": 35,
-      "title": "ベネズエラ",
-      "url": "https://twitter.com/search?q=%E3%83%99%E3%83%8D%E3%82%BA%E3%82%A8%E3%83%A9",
-      "metric": "",
-      "extra": {}
+      "title": "Macron",
+      "url": "https://twitter.com/search?q=Macron",
+      "metric": "62K",
+      "extra": {
+        "raw_count": "62K"
+      }
     },
     {
       "rank": 36,
-      "title": "ヤンググランプリ",
-      "url": "https://twitter.com/search?q=%E3%83%A4%E3%83%B3%E3%82%B0%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%97%E3%83%AA",
-      "metric": "",
-      "extra": {}
+      "title": "Impeach",
+      "url": "https://twitter.com/search?q=Impeach",
+      "metric": "61K",
+      "extra": {
+        "raw_count": "61K"
+      }
     },
     {
       "rank": 37,
-      "title": "쿠바 공습",
-      "url": "https://twitter.com/search?q=%EC%BF%A0%EB%B0%94%20%EA%B3%B5%EC%8A%B5",
+      "title": "ONE LABEL EXPLAIN",
+      "url": "https://twitter.com/search?q=ONE%20LABEL%20EXPLAIN",
       "metric": "",
       "extra": {}
     },
     {
       "rank": 38,
-      "title": "IT HAS ENDED IN PRAISE",
-      "url": "https://twitter.com/search?q=IT%20HAS%20ENDED%20IN%20PRAISE",
+      "title": "JYPE INVESTIGATE YOUR STAFF",
+      "url": "https://twitter.com/search?q=JYPE%20INVESTIGATE%20YOUR%20STAFF",
       "metric": "",
       "extra": {}
     },
     {
       "rank": 39,
-      "title": "Happy New Week",
-      "url": "https://twitter.com/search?q=Happy%20New%20Week",
-      "metric": "14K",
+      "title": "LYKN COUNTDOWN ICONSIAM",
+      "url": "https://twitter.com/search?q=LYKN%20COUNTDOWN%20ICONSIAM",
+      "metric": "188K",
       "extra": {
-        "raw_count": "14K"
+        "raw_count": "188K"
       }
     },
     {
       "rank": 40,
-      "title": "KAY SHEA MAEnanatili",
-      "url": "https://twitter.com/search?q=KAY%20SHEA%20MAEnanatili",
-      "metric": "",
-      "extra": {}
+      "title": "Lamine Yamal",
+      "url": "https://twitter.com/search?q=Lamine%20Yamal",
+      "metric": "39K",
+      "extra": {
+        "raw_count": "39K"
+      }
     },
     {
       "rank": 41,
-      "title": "天気予報と庭の水やり",
-      "url": "https://twitter.com/search?q=%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1%E3%81%A8%E5%BA%AD%E3%81%AE%E6%B0%B4%E3%82%84%E3%82%8A",
+      "title": "Public Law 87-733",
+      "url": "https://twitter.com/search?q=Public%20Law%2087-733",
       "metric": "",
       "extra": {}
     },
     {
       "rank": 42,
-      "title": "先の見通し",
-      "url": "https://twitter.com/search?q=%E5%85%88%E3%81%AE%E8%A6%8B%E9%80%9A%E3%81%97",
-      "metric": "",
-      "extra": {}
+      "title": "Inocentes",
+      "url": "https://twitter.com/search?q=Inocentes",
+      "metric": "57K",
+      "extra": {
+        "raw_count": "57K"
+      }
     },
     {
       "rank": 43,
-      "title": "高校サッカー",
-      "url": "https://twitter.com/search?q=%E9%AB%98%E6%A0%A1%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC",
-      "metric": "",
-      "extra": {}
+      "title": "Joao Felix",
+      "url": "https://twitter.com/search?q=Joao%20Felix",
+      "metric": "16K",
+      "extra": {
+        "raw_count": "16K"
+      }
     },
     {
       "rank": 44,
-      "title": "Propoliz",
-      "url": "https://twitter.com/search?q=Propoliz",
-      "metric": "",
-      "extra": {}
+      "title": "Commie",
+      "url": "https://twitter.com/search?q=Commie",
+      "metric": "38K",
+      "extra": {
+        "raw_count": "38K"
+      }
     },
     {
       "rank": 45,
-      "title": "ハバナ港",
-      "url": "https://twitter.com/search?q=%E3%83%8F%E3%83%90%E3%83%8A%E6%B8%AF",
-      "metric": "",
-      "extra": {}
+      "title": "Canel",
+      "url": "https://twitter.com/search?q=Canel",
+      "metric": "108K",
+      "extra": {
+        "raw_count": "108K"
+      }
     },
     {
       "rank": 46,
-      "title": "ABD Başkanı Donald Trump",
-      "url": "https://twitter.com/search?q=ABD%20Ba%C5%9Fkan%C4%B1%20Donald%20Trump",
-      "metric": "",
-      "extra": {}
+      "title": "Ballon",
+      "url": "https://twitter.com/search?q=Ballon",
+      "metric": "24K",
+      "extra": {
+        "raw_count": "24K"
+      }
     },
     {
       "rank": 47,
-      "title": "サブステ",
-      "url": "https://twitter.com/search?q=%E3%82%B5%E3%83%96%E3%82%B9%E3%83%86",
+      "title": "فيصل ابراهيم",
+      "url": "https://twitter.com/search?q=%D9%81%D9%8A%D8%B5%D9%84%20%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85",
       "metric": "",
       "extra": {}
     },
     {
       "rank": 48,
-      "title": "रतन टाटा",
-      "url": "https://twitter.com/search?q=%E0%A4%B0%E0%A4%A4%E0%A4%A8%20%E0%A4%9F%E0%A4%BE%E0%A4%9F%E0%A4%BE",
-      "metric": "",
-      "extra": {}
+      "title": "Francia",
+      "url": "https://twitter.com/search?q=Francia",
+      "metric": "22K",
+      "extra": {
+        "raw_count": "22K"
+      }
     },
     {
       "rank": 49,
-      "title": "트리케라톱스",
-      "url": "https://twitter.com/search?q=%ED%8A%B8%EB%A6%AC%EC%BC%80%EB%9D%BC%ED%86%B1%EC%8A%A4",
-      "metric": "",
-      "extra": {}
+      "title": "Claudia Sheinbaum",
+      "url": "https://twitter.com/search?q=Claudia%20Sheinbaum",
+      "metric": "55K",
+      "extra": {
+        "raw_count": "55K"
+      }
     },
     {
       "rank": 50,
-      "title": "Kubę",
-      "url": "https://twitter.com/search?q=Kub%C4%99",
-      "metric": "",
-      "extra": {}
+      "title": "Dictadura",
+      "url": "https://twitter.com/search?q=Dictadura",
+      "metric": "310K",
+      "extra": {
+        "raw_count": "310K"
+      }
     }
   ]
 }
