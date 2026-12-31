@@ -1,210 +1,145 @@
 [
   {
     "rank": 1,
-    "title": "cursor / plugins",
-    "url": "https://github.com/cursor/plugins",
-    "description": "Cursor plugin specification and official plugins",
-    "metric": "★ 33,539",
+    "title": "0x0funky / agent-sprite-forge",
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "metric": "★ 15,744",
     "extra": {
-      "language": "TypeScript",
-      "stars": "33,539",
-      "forks": "3,562",
-      "stars_today": "2,574 stars today"
+      "language": "Python",
+      "stars": "15,744",
+      "forks": "1,277",
+      "stars_today": "1,251 stars today"
     }
   },
   {
     "rank": 2,
-    "title": "0x0funky / agent-sprite-forge",
-    "url": "https://github.com/0x0funky/agent-sprite-forge",
-    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-    "metric": "★ 15,372",
+    "title": "mattpocock / skills",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "metric": "★ 363,389",
     "extra": {
-      "language": "Python",
-      "stars": "15,372",
-      "forks": "1,237",
-      "stars_today": "2,326 stars today"
+      "language": "Shell",
+      "stars": "363,389",
+      "forks": "30,727",
+      "stars_today": "1,482 stars today"
     }
   },
   {
     "rank": 3,
-    "title": "mattpocock / skills",
-    "url": "https://github.com/mattpocock/skills",
-    "description": "Skills for Real Engineers. Straight from my .agents directory.",
-    "metric": "★ 362,953",
+    "title": "KeygraphHQ / shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "metric": "★ 55,877",
     "extra": {
-      "language": "Shell",
-      "stars": "362,953",
-      "forks": "30,688",
-      "stars_today": "1,689 stars today"
+      "language": "TypeScript",
+      "stars": "55,877",
+      "forks": "6,597",
+      "stars_today": "178 stars today"
     }
   },
   {
     "rank": 4,
-    "title": "OpenBMB / VoxCPM",
-    "url": "https://github.com/OpenBMB/VoxCPM",
-    "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-    "metric": "★ 47,037",
+    "title": "opendatalab / MinerU",
+    "url": "https://github.com/opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "metric": "★ 90,391",
     "extra": {
       "language": "Python",
-      "stars": "47,037",
-      "forks": "5,308",
-      "stars_today": "495 stars today"
+      "stars": "90,391",
+      "forks": "7,261",
+      "stars_today": "971 stars today"
     }
   },
   {
     "rank": 5,
-    "title": "pbakaus / impeccable",
-    "url": "https://github.com/pbakaus/impeccable",
-    "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-    "metric": "★ 134,394",
+    "title": "soxoj / maigret",
+    "url": "https://github.com/soxoj/maigret",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "metric": "★ 42,767",
     "extra": {
-      "language": "Rust",
-      "stars": "134,394",
-      "forks": "8,223",
-      "stars_today": "1,065 stars today"
+      "language": "Python",
+      "stars": "42,767",
+      "forks": "3,568",
+      "stars_today": "134 stars today"
     }
   },
   {
     "rank": 6,
-    "title": "BitterSecurity / Decepticon",
-    "url": "https://github.com/BitterSecurity/Decepticon",
-    "description": "Autonomous Hacking Agent for Red Team",
-    "metric": "★ 32,634",
+    "title": "firecrawl / firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "metric": "★ 227,133",
     "extra": {
-      "language": "Python",
-      "stars": "32,634",
-      "forks": "5,735",
-      "stars_today": "2,052 stars today"
+      "language": "TypeScript",
+      "stars": "227,133",
+      "forks": "11,842",
+      "stars_today": "1,192 stars today"
     }
   },
   {
     "rank": 7,
-    "title": "infiniflow / ragflow",
-    "url": "https://github.com/infiniflow/ragflow",
-    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-    "metric": "★ 97,414",
+    "title": "shinyobjectz / raea",
+    "url": "https://github.com/shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "metric": "★ 9,257",
     "extra": {
-      "language": "Go",
-      "stars": "97,414",
-      "forks": "11,939",
-      "stars_today": "635 stars today"
+      "language": "TypeScript",
+      "stars": "9,257",
+      "forks": "674",
+      "stars_today": "430 stars today"
     }
   },
   {
     "rank": 8,
-    "title": "thisnick / agent-wechat",
-    "url": "https://github.com/thisnick/agent-wechat",
-    "description": "Paused. Updates: thisnick.me/updates",
-    "metric": "★ 5,833",
+    "title": "hatchet-dev / hatchet",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "metric": "★ 8,677",
     "extra": {
-      "language": "HTML",
-      "stars": "5,833",
-      "forks": "2,356",
-      "stars_today": "1,024 stars today"
+      "language": "Go",
+      "stars": "8,677",
+      "forks": "591",
+      "stars_today": "22 stars today"
     }
   },
   {
     "rank": 9,
-    "title": "coreyhaines31 / marketingskills",
-    "url": "https://github.com/coreyhaines31/marketingskills",
-    "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-    "metric": "★ 70,241",
-    "extra": {
-      "language": "JavaScript",
-      "stars": "70,241",
-      "forks": "10,513",
-      "stars_today": "313 stars today"
-    }
-  },
-  {
-    "rank": 10,
-    "title": "opendatalab / MinerU",
-    "url": "https://github.com/opendatalab/MinerU",
-    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-    "metric": "★ 90,132",
+    "title": "bytedance / deer-flow",
+    "url": "https://github.com/bytedance/deer-flow",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "metric": "★ 88,142",
     "extra": {
       "language": "Python",
-      "stars": "90,132",
-      "forks": "7,249",
+      "stars": "88,142",
+      "forks": "12,637",
       "stars_today": "403 stars today"
     }
   },
   {
-    "rank": 11,
-    "title": "firecrawl / firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-    "metric": "★ 226,807",
-    "extra": {
-      "language": "TypeScript",
-      "stars": "226,807",
-      "forks": "11,825",
-      "stars_today": "515 stars today"
-    }
-  },
-  {
-    "rank": 12,
-    "title": "obra / superpowers",
-    "url": "https://github.com/obra/superpowers",
-    "description": "An agentic skills framework & software development methodology that works.",
-    "metric": "★ 346,378",
-    "extra": {
-      "language": "Shell",
-      "stars": "346,378",
-      "forks": "30,683",
-      "stars_today": "541 stars today"
-    }
-  },
-  {
-    "rank": 13,
+    "rank": 10,
     "title": "physicsdolphin / nv-uefi-unlocker",
     "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
     "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-    "metric": "★ 6,675",
+    "metric": "★ 7,440",
     "extra": {
       "language": "Rust",
-      "stars": "6,675",
-      "forks": "492",
-      "stars_today": "1,170 stars today"
+      "stars": "7,440",
+      "forks": "530",
+      "stars_today": "1,777 stars today"
     }
   },
   {
-    "rank": 14,
-    "title": "yushui2022 / Moltskin-Browser",
-    "url": "https://github.com/yushui2022/Moltskin-Browser",
-    "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-    "metric": "★ 3,047",
+    "rank": 11,
+    "title": "OpenBMB / MiniCPM-o",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "metric": "★ 27,954",
     "extra": {
       "language": "Python",
-      "stars": "3,047",
-      "forks": "448",
-      "stars_today": "520 stars today"
-    }
-  },
-  {
-    "rank": 15,
-    "title": "NousResearch / hermes-agent",
-    "url": "https://github.com/NousResearch/hermes-agent",
-    "description": "The agent that grows with you",
-    "metric": "★ 278,443",
-    "extra": {
-      "language": "Python",
-      "stars": "278,443",
-      "forks": "63,985",
-      "stars_today": "776 stars today"
-    }
-  },
-  {
-    "rank": 16,
-    "title": "togg53192-cmd / jailbreaks",
-    "url": "https://github.com/togg53192-cmd/jailbreaks",
-    "description": "LIST OF ALL MY JAILBREAKS",
-    "metric": "★ 33,488",
-    "extra": {
-      "language": null,
-      "stars": "33,488",
-      "forks": "6,885",
-      "stars_today": "1,164 stars today"
+      "stars": "27,954",
+      "forks": "2,196",
+      "stars_today": "208 stars today"
     }
   }
 ]
