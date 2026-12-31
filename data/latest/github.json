@@ -1,6 +1,6 @@
 {
   "source": "github",
-  "updated_at": "2026-12-31T17:46:25+00:00",
+  "updated_at": "2026-12-31T23:17:31+00:00",
   "count": 11,
   "items": [
     {
@@ -8,11 +8,11 @@
       "title": "0x0funky / agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "metric": "★ 15,744",
+      "metric": "★ 15,905",
       "extra": {
         "language": "Python",
-        "stars": "15,744",
-        "forks": "1,277",
+        "stars": "15,905",
+        "forks": "1,288",
         "stars_today": "1,251 stars today"
       }
     },
@@ -21,11 +21,11 @@
       "title": "mattpocock / skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "metric": "★ 363,389",
+      "metric": "★ 363,564",
       "extra": {
         "language": "Shell",
-        "stars": "363,389",
-        "forks": "30,727",
+        "stars": "363,564",
+        "forks": "30,738",
         "stars_today": "1,482 stars today"
       }
     },
@@ -34,11 +34,11 @@
       "title": "KeygraphHQ / shannon",
       "url": "https://github.com/KeygraphHQ/shannon",
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "metric": "★ 55,877",
+      "metric": "★ 55,980",
       "extra": {
         "language": "TypeScript",
-        "stars": "55,877",
-        "forks": "6,597",
+        "stars": "55,980",
+        "forks": "6,607",
         "stars_today": "178 stars today"
       }
     },
@@ -47,11 +47,11 @@
       "title": "opendatalab / MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "metric": "★ 90,391",
+      "metric": "★ 90,543",
       "extra": {
         "language": "Python",
-        "stars": "90,391",
-        "forks": "7,261",
+        "stars": "90,543",
+        "forks": "7,269",
         "stars_today": "971 stars today"
       }
     },
@@ -60,11 +60,11 @@
       "title": "soxoj / maigret",
       "url": "https://github.com/soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "metric": "★ 42,767",
+      "metric": "★ 42,892",
       "extra": {
         "language": "Python",
-        "stars": "42,767",
-        "forks": "3,568",
+        "stars": "42,892",
+        "forks": "3,573",
         "stars_today": "134 stars today"
       }
     },
@@ -73,11 +73,11 @@
       "title": "firecrawl / firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "metric": "★ 227,133",
+      "metric": "★ 227,322",
       "extra": {
         "language": "TypeScript",
-        "stars": "227,133",
-        "forks": "11,842",
+        "stars": "227,322",
+        "forks": "11,851",
         "stars_today": "1,192 stars today"
       }
     },
@@ -86,11 +86,11 @@
       "title": "shinyobjectz / raea",
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "metric": "★ 9,257",
+      "metric": "★ 9,511",
       "extra": {
         "language": "TypeScript",
-        "stars": "9,257",
-        "forks": "674",
+        "stars": "9,511",
+        "forks": "684",
         "stars_today": "430 stars today"
       }
     },
@@ -99,11 +99,11 @@
       "title": "hatchet-dev / hatchet",
       "url": "https://github.com/hatchet-dev/hatchet",
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
-      "metric": "★ 8,677",
+      "metric": "★ 8,740",
       "extra": {
         "language": "Go",
-        "stars": "8,677",
-        "forks": "591",
+        "stars": "8,740",
+        "forks": "597",
         "stars_today": "22 stars today"
       }
     },
@@ -112,11 +112,11 @@
       "title": "bytedance / deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "metric": "★ 88,142",
+      "metric": "★ 88,246",
       "extra": {
         "language": "Python",
-        "stars": "88,142",
-        "forks": "12,637",
+        "stars": "88,246",
+        "forks": "12,642",
         "stars_today": "403 stars today"
       }
     },
@@ -125,11 +125,11 @@
       "title": "physicsdolphin / nv-uefi-unlocker",
       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "metric": "★ 7,440",
+      "metric": "★ 7,711",
       "extra": {
         "language": "Rust",
-        "stars": "7,440",
-        "forks": "530",
+        "stars": "7,711",
+        "forks": "552",
         "stars_today": "1,777 stars today"
       }
     },
@@ -138,11 +138,11 @@
       "title": "OpenBMB / MiniCPM-o",
       "url": "https://github.com/OpenBMB/MiniCPM-o",
       "description": "See, listen, and speak while thinking and acting.",
-      "metric": "★ 27,954",
+      "metric": "★ 28,026",
       "extra": {
         "language": "Python",
-        "stars": "27,954",
-        "forks": "2,196",
+        "stars": "28,026",
+        "forks": "2,207",
         "stars_today": "208 stars today"
       }
     }
