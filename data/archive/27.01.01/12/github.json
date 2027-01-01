@@ -1,0 +1,197 @@
+[
+  {
+    "rank": 1,
+    "title": "physicsdolphin / nv-uefi-unlocker",
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "metric": "★ 8,476",
+    "extra": {
+      "language": "Rust",
+      "stars": "8,476",
+      "forks": "592",
+      "stars_today": "1,568 stars today"
+    }
+  },
+  {
+    "rank": 2,
+    "title": "mattpocock / skills",
+    "url": "https://github.com/mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "metric": "★ 364,115",
+    "extra": {
+      "language": "Shell",
+      "stars": "364,115",
+      "forks": "30,797",
+      "stars_today": "1,052 stars today"
+    }
+  },
+  {
+    "rank": 3,
+    "title": "firecrawl / firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "metric": "★ 227,808",
+    "extra": {
+      "language": "TypeScript",
+      "stars": "227,808",
+      "forks": "11,888",
+      "stars_today": "912 stars today"
+    }
+  },
+  {
+    "rank": 4,
+    "title": "t8y2 / motty",
+    "url": "https://github.com/t8y2/motty",
+    "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "metric": "★ 6,591",
+    "extra": {
+      "language": "Go",
+      "stars": "6,591",
+      "forks": "603",
+      "stars_today": "271 stars today"
+    }
+  },
+  {
+    "rank": 5,
+    "title": "AlexsJones / llmfit",
+    "url": "https://github.com/AlexsJones/llmfit",
+    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "metric": "★ 42,279",
+    "extra": {
+      "language": "Rust",
+      "stars": "42,279",
+      "forks": "2,802",
+      "stars_today": "37 stars today"
+    }
+  },
+  {
+    "rank": 6,
+    "title": "OpenBMB / MiniCPM-o",
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "metric": "★ 28,205",
+    "extra": {
+      "language": "Python",
+      "stars": "28,205",
+      "forks": "2,219",
+      "stars_today": "365 stars today"
+    }
+  },
+  {
+    "rank": 7,
+    "title": "KeygraphHQ / shannon",
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "metric": "★ 56,203",
+    "extra": {
+      "language": "TypeScript",
+      "stars": "56,203",
+      "forks": "6,628",
+      "stars_today": "450 stars today"
+    }
+  },
+  {
+    "rank": 8,
+    "title": "soxoj / maigret",
+    "url": "https://github.com/soxoj/maigret",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "metric": "★ 43,303",
+    "extra": {
+      "language": "Python",
+      "stars": "43,303",
+      "forks": "3,605",
+      "stars_today": "683 stars today"
+    }
+  },
+  {
+    "rank": 9,
+    "title": "google / osv-scanner",
+    "url": "https://github.com/google/osv-scanner",
+    "description": "Vulnerability scanner written in Go which uses the data provided byhttps://osv.dev",
+    "metric": "★ 12,401",
+    "extra": {
+      "language": "Go",
+      "stars": "12,401",
+      "forks": "968",
+      "stars_today": "358 stars today"
+    }
+  },
+  {
+    "rank": 10,
+    "title": "LadybirdBrowser / ladybird",
+    "url": "https://github.com/LadybirdBrowser/ladybird",
+    "description": "Truly independent web browser",
+    "metric": "★ 73,411",
+    "extra": {
+      "language": "Rust",
+      "stars": "73,411",
+      "forks": "3,552",
+      "stars_today": "303 stars today"
+    }
+  },
+  {
+    "rank": 11,
+    "title": "unslothai / unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+    "metric": "★ 86,354",
+    "extra": {
+      "language": "Python",
+      "stars": "86,354",
+      "forks": "8,113",
+      "stars_today": "336 stars today"
+    }
+  },
+  {
+    "rank": 12,
+    "title": "huggingface / speech-to-speech",
+    "url": "https://github.com/huggingface/speech-to-speech",
+    "description": "Build voice agents with open-source models",
+    "metric": "★ 14,460",
+    "extra": {
+      "language": "Python",
+      "stars": "14,460",
+      "forks": "1,791",
+      "stars_today": "258 stars today"
+    }
+  },
+  {
+    "rank": 13,
+    "title": "hatchet-dev / hatchet",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "metric": "★ 8,914",
+    "extra": {
+      "language": "Go",
+      "stars": "8,914",
+      "forks": "607",
+      "stars_today": "313 stars today"
+    }
+  },
+  {
+    "rank": 14,
+    "title": "NVIDIA / SkillEvaluator",
+    "url": "https://github.com/NVIDIA/SkillEvaluator",
+    "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "metric": "★ 5,425",
+    "extra": {
+      "language": "Python",
+      "stars": "5,425",
+      "forks": "487",
+      "stars_today": "153 stars today"
+    }
+  },
+  {
+    "rank": 15,
+    "title": "DavidHDev / react-bits",
+    "url": "https://github.com/DavidHDev/react-bits",
+    "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+    "metric": "★ 56,139",
+    "extra": {
+      "language": "JavaScript",
+      "stars": "56,139",
+      "forks": "2,932",
+      "stars_today": "374 stars today"
+    }
+  }
+]
