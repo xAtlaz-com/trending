@@ -4,14 +4,14 @@
 <title>Trending Pages — V2EX</title>
 <link>https://xatlaz-com.github.io/trending/#v2ex</link>
 <description>V2EX, refreshed every 30 minutes.</description>
-<lastBuildDate>Fri, 01 Jan 2027 12:25:34 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 20:19:07 +0000</lastBuildDate>
 <atom:link href="https://xatlaz-com.github.io/trending/#v2ex" rel="self" type="application/rss+xml" />
 <item>
 <title>[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！</title>
 <link>https://www.v2ex.com/t/1269262</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1269262</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#1 | 63 回复 | 感谢各位 V 友一直以来的支持！
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#1 | 136 回复 | 感谢各位 V 友一直以来的支持！
 新年到来之际，为回馈社区，特意准备了一波元旦限时福利：
 🎁 元旦专属福利
 免费体验 Claude Opus 5.6
@@ -29,64 +29,43 @@
 <title>下单近 200 次肯德基外送在今年最后一天被拉黑</title>
 <link>https://www.v2ex.com/t/1269250</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1269250</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#2 | 47 回复 | 今年 6,7 月份长期定时点炸全鸡或者炸全鸡加可乐套餐，有好几次漏可乐致电过去店员一开始不相信那我说查监控吧，核实后确实少了也不致歉轻飘飘一句反正你也经常点下次补你嘛，后续了解到因为我备注都是“需要番茄酱和吸管”，导致店员记住了我，我也就同意了。
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#2 | 63 回复 | 今年 6,7 月份长期定时点炸全鸡或者炸全鸡加可乐套餐，有好几次漏可乐致电过去店员一开始不相信那我说查监控吧，核实后确实少了也不致歉轻飘飘一句反正你也经常点下次补你嘛，后续了解到因为我备注都是“需要番茄酱和吸管”，导致店员记住了我，我也就同意了。
 后面看视频看到评论区有人说肯德基服务挺好的漏餐还会主动送小食之类的，之后有次漏餐我就提了一句能送杯可乐吗？对方迟疑了一会最后同意了，后面点餐过程中偶有几次出现少了我购买的料包（0.9 元的那个），料包给错，撒了可乐，出餐超时的情况，对方没有第一时间致歉我都主动询问能否补偿可乐，但我认为这应该由店员主动提出更为合</description>
 </item>
 <item>
 <title>昨天看了 2 小时罗胖演讲。还在强调学习</title>
 <link>https://www.v2ex.com/t/1269199</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1269199</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#3 | 37 回复 | 当然，我知道其实他在搞广子，搞用户。
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#3 | 44 回复 | 当然，我知道其实他在搞广子，搞用户。
 实话说，学习无用，睡觉中的幻想或者梦境，或许还有点用</description>
-</item>
-<item>
-<title>Grok 5 开启测试</title>
-<link>https://www.v2ex.com/t/1269213</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1269213</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#4 | 27 回复 | 看官方的评分，基本可以说全面超越 Opus5.6 和 GPT-6.3 Astra，见官方说明：https://spacexsi.com/news/grok-5
-
-看起来是要站起来了</description>
 </item>
 <item>
 <title>之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File</title>
 <link>https://www.v2ex.com/t/1269231</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1269231</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#5 | 23 回复 | 用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#4 | 31 回复 | 用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。
 后来想明白了，网盘分享和本地同步本来就是两码事。所以我们干脆把同步盘从钛盘里彻底拆了出来，和钛盘解除绑定，单独做成了现在的 t.File（ https://www.tfile.app ）。底层同步核心用 Rust 从头重写了一遍，客户端 UI 也整个推倒重做到了现在的 2.0 版本。
 
 简单说，现在选好一个本地文件夹，它就能在你的电脑、手机和 NAS 之间自动同步。文件只保存在你自己的硬</description>
 </item>
 <item>
-<title>兄弟们，9 点重置</title>
-<link>https://www.v2ex.com/t/1269197</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1269197</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#6 | 16 回复 | 继续蹬爆它</description>
-</item>
-<item>
-<title>在犹豫要不要把 ios 从 16 升级到 27</title>
-<link>https://www.v2ex.com/t/1269201</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1269201</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#7 | 16 回复 | 平时做一些 app 自用</description>
-</item>
-<item>
-<title>KYC 需要地址证明，但是我们获取到地址证明，上面没有公司地址，只有公司名称，统一社会信用代码，但是对方要求要有地址，万能的 V 友，有没有解决的方法能获取到合格的证明文件啊</title>
-<link>https://www.v2ex.com/t/1269206</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1269206</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#8 | 16 回复</description>
+<title>Grok 5 开启测试</title>
+<link>https://www.v2ex.com/t/1269213</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1269213</guid>
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#5 | 29 回复 | 看官方的评分，基本可以说全面超越 Opus5.6 和 GPT-6.3 Astra，见官方说明：https://spacexsi.com/news/grok-5
+
+看起来是要站起来了</description>
 </item>
 <item>
 <title>即使 AI 和大多数人都认为你错了，你也要坚持自己的判断</title>
 <link>https://www.v2ex.com/t/1269256</link>
 <guid isPermaLink="false">https://www.v2ex.com/t/1269256</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#9 | 12 回复 | AI 大多数时候是对的，正如其他人大多数时候也是对的。
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#6 | 22 回复 | AI 大多数时候是对的，正如其他人大多数时候也是对的。
 
 
 如果大多数人在大多数事情上都是错的（当然，这些事情也包括中午该吃午饭、傍晚该吃晚饭之类的日常琐事），那么人类恐怕早就灭亡了。同样，如果 AI 在大多数事情上都是错的，它也不可能发展到今天这样的程度。
@@ -101,11 +80,33 @@
 你只活一次。</description>
 </item>
 <item>
-<title>有没有觉得各个大厂的 personal agent 有点像在蒸馏</title>
-<link>https://www.v2ex.com/t/1269207</link>
-<guid isPermaLink="false">https://www.v2ex.com/t/1269207</guid>
-<pubDate>Fri, 01 Jan 2027 12:25:34 +0000</pubDate>
-<description>#10 | 11 回复 | 各个厂家都在做这个 personal agent，我们还要花钱使用，这个 personal agent 把我们的使用习惯数据全都给拿去，把大家都给蒸馏了，有没有这种感觉～～～</description>
+<title>KYC 需要地址证明，但是我们获取到地址证明，上面没有公司地址，只有公司名称，统一社会信用代码，但是对方要求要有地址，万能的 V 友，有没有解决的方法能获取到合格的证明文件啊</title>
+<link>https://www.v2ex.com/t/1269206</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1269206</guid>
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#7 | 19 回复</description>
+</item>
+<item>
+<title>在犹豫要不要把 ios 从 16 升级到 27</title>
+<link>https://www.v2ex.com/t/1269201</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1269201</guid>
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#8 | 17 回复 | 平时做一些 app 自用</description>
+</item>
+<item>
+<title>昨天下班水杯没盖严，漏水导致 Macbook 进水了，今天找师傅到家维修花了 1850，靠谱吗？</title>
+<link>https://www.v2ex.com/t/1269336</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1269336</guid>
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#9 | 16 回复 | 昨天下班水杯没盖严，漏水导致 Macbook 进水了（电脑型号：Macbook Pro 2019，16 英寸），应该漏得不多，只是侧边的插孔接触到一点水，回家后发现电脑无法开机，赶忙去朝阳大悦城的官方店维修，当时已经 21 点多，工作人员说维修人员已经下班了。需要预约一下支持，于是预约了今天下午的，今天下午再去朝阳大悦城的官方店维修，维修人员说还不清楚具体问题，可能要换主板、数据也可能丢了，他们修的话可能要七千多，我当时就傻了，想到电脑里面那么多资料，必须要想办法修好，但是这个价格实在是接受不了。
+随后我就离开了，开始在高德上搜『苹果电脑维修』，问了一些</description>
+</item>
+<item>
+<title>兄弟们，9 点重置</title>
+<link>https://www.v2ex.com/t/1269197</link>
+<guid isPermaLink="false">https://www.v2ex.com/t/1269197</guid>
+<pubDate>Fri, 01 Jan 2027 20:19:07 +0000</pubDate>
+<description>#10 | 16 回复 | 继续蹬爆它</description>
 </item>
 </channel>
 </rss>
