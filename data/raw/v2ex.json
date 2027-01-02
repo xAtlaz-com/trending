@@ -4,13 +4,13 @@
     "title": "[免费送福利] GPT Astra 6.3 API 免费领取 $100 额度，邀请好友再赚 $100",
     "url": "https://www.v2ex.com/t/1269448",
     "description": "新用户注册即可获得 $100 API 额度。可用 GPT 最新系列模型\n邀请好友注册，自己还能额外获得 $100 额度。\n实测 Codex CLI 可以正常使用。\n实测 Codex Desktop 也可以正常使用。\n平时喜欢折腾 AI、玩 Codex、写代码的朋友可以冲一波。\n不需要花钱，白嫖的额度不用白不用，赶紧薅起来！\n领取入口\nhttps://yuetongapi.com\n回帖 ID 再送 100 刀额度\nID 在右上角顶部\n注意：域名邮箱和 outlook 不参与赠送",
-    "metric": "56 回复",
-    "metric_value": 56,
+    "metric": "73 回复",
+    "metric_value": 73,
     "extra": {
       "node": "推广",
       "node_name": "promotions",
       "author": "leikaiwei",
-      "last_touched": 1798903816
+      "last_touched": 1798917794
     }
   },
   {
@@ -29,6 +29,20 @@
   },
   {
     "rank": 3,
+    "title": "想做跑付生意的人别相信 “国内大厂蒸馏”",
+    "url": "https://www.v2ex.com/t/1269386",
+    "description": "首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。\n真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号？你是黄乐吗就帮大厂打工？n 道贩子只是看你好骗想拿你的号接他们的号台而已。",
+    "metric": "38 回复",
+    "metric_value": 38,
+    "extra": {
+      "node": "Claude",
+      "node_name": "claude",
+      "author": "383394544",
+      "last_touched": 1798907975
+    }
+  },
+  {
+    "rank": 4,
     "title": "京东 app 遇到无限验证码弹窗,如何解决",
     "url": "https://www.v2ex.com/t/1269361",
     "description": "解决不了就只能注销账户了 这个京东实在是恶心\n设备是红米 turbo5 用应用分身里面的不会有验证码 问这个京东客服也问不出来 也不知道碰到了京东的什么点",
@@ -42,73 +56,59 @@
     }
   },
   {
-    "rank": 4,
-    "title": "想做跑付生意的人别相信 “国内大厂蒸馏”",
-    "url": "https://www.v2ex.com/t/1269386",
-    "description": "首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。\n真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号？你是黄乐吗就帮大厂打工？n 道贩子只是看你好骗想拿你的号接他们的号台而已。",
-    "metric": "32 回复",
-    "metric_value": 32,
-    "extra": {
-      "node": "Claude",
-      "node_name": "claude",
-      "author": "383394544",
-      "last_touched": 1798896496
-    }
-  },
-  {
     "rank": 5,
     "title": "不工作以后太无聊了怎么办",
     "url": "https://www.v2ex.com/t/1269422",
     "description": "做了个人需求的几个小项目后也没有动力继续往下做了，因为要带娃所以空闲时间基本和上班族是错开的，导致也没办法和朋友们一起玩耍。平时送完娃就开始刷抖音、看 B 站。然后接娃带娃日复一日。",
-    "metric": "31 回复",
-    "metric_value": 31,
+    "metric": "36 回复",
+    "metric_value": 36,
     "extra": {
       "node": "程序员",
       "node_name": "programmer",
       "author": "t0m1sacat",
-      "last_touched": 1798901250
+      "last_touched": 1798920465
     }
   },
   {
     "rank": 6,
-    "title": "程序员转行教培怎么样？",
-    "url": "https://www.v2ex.com/t/1269400",
-    "description": "本人双非硕士学历\n本科：电气工程及其自动化\n硕士：控制工程\n干了 3 年软件开发，现在已经彻底失业，行业也没了。。。\n有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？\n或者失业的程序员你们都转行去哪里了？？？",
-    "metric": "25 回复",
-    "metric_value": 25,
-    "extra": {
-      "node": "问与答",
-      "node_name": "qna",
-      "author": "KleinBrey",
-      "last_touched": 1798896219
-    }
-  },
-  {
-    "rank": 7,
-    "title": "8-Zip 比 7-zip 快一点",
-    "url": "https://www.v2ex.com/t/1269404",
-    "description": "笔者搞大模型 经常计算 GGUF 的 sha-256 值,7zip 有点慢\n\n软件名称\n8-Zip 压缩软件\n一句简介\n基于 7-Zip 26.07 的增强版，集成 quichash 的 BLAKE3 哈希引擎，计算大文件哈希值的速度显著提高，实测约 8 倍。\n应用平台\n\nWindows（x64 安装包，带资源管理器右键菜单）\nLinux x64、macOS x64 / arm64（命令行版 7zz）\n\n推荐类型\n[开发者自荐]\n是否收费\n免费（开源）\n应用简介\n8-Zip 是 7-Zip 26.07 的修改版，主要解决大文件算哈希慢的问题。\n同一份 20 GB 文件做 SHA-256 校验：",
-    "metric": "24 回复",
-    "metric_value": 24,
-    "extra": {
-      "node": "分享创造",
-      "node_name": "create",
-      "author": "xinyana",
-      "last_touched": 1798903987
-    }
-  },
-  {
-    "rank": 8,
     "title": "中国的泛互联网大中小知名厂，应该认真考虑做公共电子邮箱了",
     "url": "https://www.v2ex.com/t/1269426",
     "description": "目前处于垄断地位的腾讯，恨不能把网页版关掉，而且注册就和 QQ 或微信绑定，封号随时箭在弦上，\n勉强算是对手的网易系，完全不思进取了，访问起来都不稳定，还处处和腾讯学，体验也非常差，\n第三集团的运营商邮箱，和手机号绑定，没有就用不了，其他更是连服务的稳定性都达不到了，都是路边一条，\n中国国内很多注册，并不允许使用国外邮箱，甚至也歧视国内小众邮箱，所以哪怕很少用，有个还是有必要的，\n市场早已经空出了很久，AI 时代入口垄断也渐退潮，知名厂家做一个简洁好用的网页版，迅速占领市场问题不大，\n邮箱相比其他服务，耗费资源极少，虽然带不来什么直接收益，但却是很好的企业长期稳定性广告，机不可失。",
-    "metric": "24 回复",
-    "metric_value": 24,
+    "metric": "29 回复",
+    "metric_value": 29,
     "extra": {
       "node": "分享发现",
       "node_name": "share",
       "author": "wtdd",
-      "last_touched": 1798903739
+      "last_touched": 1798909644
+    }
+  },
+  {
+    "rank": 7,
+    "title": "程序员转行教培怎么样？",
+    "url": "https://www.v2ex.com/t/1269400",
+    "description": "本人双非硕士学历\n本科：电气工程及其自动化\n硕士：控制工程\n干了 3 年软件开发，现在已经彻底失业，行业也没了。。。\n有没有程序员已经转行教培的老哥聊聊好不好转，有哪些坑？\n或者失业的程序员你们都转行去哪里了？？？",
+    "metric": "26 回复",
+    "metric_value": 26,
+    "extra": {
+      "node": "问与答",
+      "node_name": "qna",
+      "author": "KleinBrey",
+      "last_touched": 1798908131
+    }
+  },
+  {
+    "rank": 8,
+    "title": "8-Zip 比 7-zip 快一点",
+    "url": "https://www.v2ex.com/t/1269404",
+    "description": "笔者搞大模型 经常计算 GGUF 的 sha-256 值,7zip 有点慢\n\n软件名称\n8-Zip 压缩软件\n一句简介\n基于 7-Zip 26.07 的增强版，集成 quichash 的 BLAKE3 哈希引擎，计算大文件哈希值的速度显著提高，实测约 8 倍。\n应用平台\n\nWindows（x64 安装包，带资源管理器右键菜单）\nLinux x64、macOS x64 / arm64（命令行版 7zz）\n\n推荐类型\n[开发者自荐]\n是否收费\n免费（开源）\n应用简介\n8-Zip 是 7-Zip 26.07 的修改版，主要解决大文件算哈希慢的问题。\n同一份 20 GB 文件做 SHA-256 校验：",
+    "metric": "26 回复",
+    "metric_value": 26,
+    "extra": {
+      "node": "分享创造",
+      "node_name": "create",
+      "author": "xinyana",
+      "last_touched": 1798912163
     }
   },
   {
@@ -127,16 +127,16 @@
   },
   {
     "rank": 10,
-    "title": "gmail 验证发出的手机短信验证码， iPhone 收不到，以前是可以收到的",
-    "url": "https://www.v2ex.com/t/1269382",
-    "description": "不知道是跟升级系统有关系（https://www.v2ex.com/t/1269201?p=1#reply18）\n+86 的 电信和移动都收不到。还是说最近风控严了？",
-    "metric": "16 回复",
-    "metric_value": 16,
+    "title": "codex 额度消耗那么快吗",
+    "url": "https://www.v2ex.com/t/1269417",
+    "description": "200 刀的 Pro 俩小时就用了 15%，我记得以前没那么不耐用啊。",
+    "metric": "19 回复",
+    "metric_value": 19,
     "extra": {
       "node": "程序员",
       "node_name": "programmer",
-      "author": "jiuzhougege",
-      "last_touched": 1798894609
+      "author": "young1",
+      "last_touched": 1798921853
     }
   }
 ]
